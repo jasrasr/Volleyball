@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4 — 2026-12-31
+- Add visible subtitles and descriptive titles for standings and schedule columns.
+- Document each public column in the README.
+
 ## 0.1.3 — 2026-12-31
 - Remove the featured-team tile, special team highlighting and hard-coded default team.
 - Explain Elo in the standings and forecasts; league rankings still use game winning percentage.

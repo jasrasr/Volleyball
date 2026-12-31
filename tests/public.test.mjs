@@ -20,3 +20,11 @@ test('all teams have equal public presentation and Elo is explained',()=>{
  const js=read('deploy/volleyball/app.js');assert.ok(!js.includes('Featured team'));assert.ok(!js.includes('season.featuredTeam'));assert.ok(js.includes('Elo is used for forecasts, not official standings.'));
  const css=read('deploy/volleyball/styles.css');assert.ok(!css.includes('.metric.feature'));assert.ok(!css.includes('tr.featured'));assert.ok(css.includes('grid-template-columns:repeat(4,1fr)'));
 });
+
+test('column subtitles and detailed explanations are published',()=>{
+ const js=read('deploy/volleyball/app.js'),css=read('deploy/volleyball/styles.css'),docs=read('README.md');
+ for(const caption of ['Division position','Number & name','Games played','Games won','Games lost','Win rate','Strength rating','Qualify chance','Game night','Opponents','Season stage','Fixture state','Game scores']){
+  assert.ok(js.includes(caption),caption);assert.ok(docs.includes(caption),caption);
+ }
+ assert.ok(js.includes('scope="col"'));assert.ok(css.includes('.col-subtitle'));assert.ok(js.includes('standingsHead'));assert.ok(js.includes('fixtureHead'));
+});

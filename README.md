@@ -1,6 +1,33 @@
 # Volleyball 2027
 
-Season tracker for 54 teams across seven divisions, with equal presentation for every team. Version 0.1.3 is a standalone, responsive, dependency-free web application suitable for shared hosting or GitHub Pages.
+Season tracker for 54 teams across seven divisions, with equal presentation for every team. Version 0.1.4 is a standalone, responsive, dependency-free web application suitable for shared hosting or GitHub Pages.
+
+## Dashboard column guide
+
+### Standings and forecasts
+
+| Column | Subtitle | Meaning |
+|---|---|---|
+| Rank | Division position | Official position by regular-season game winning percentage. Equal percentages share a rank until tiebreakers are confirmed. |
+| Team | Number & name | League team number and team name. |
+| GP | Games played | Completed regular-season individual games, W + L. |
+| W | Games won | Number of regular-season individual games won. |
+| L | Games lost | Number of regular-season individual games lost. |
+| Win % | Win rate | W / GP × 100; undefined before any games are played. |
+| Elo | Strength rating | Forecast-only team strength rating, starting at 1,500. Updated according to results relative to expected performance; never used for official standings. |
+| Playoff | Qualify chance | Estimated probability of finishing in the qualifying half of the division; 50% neutral baseline before results and schedule. |
+
+A dash means a value is unavailable. Forecasts are estimates, not official standings.
+
+### Schedule & results
+
+| Column | Subtitle | Meaning |
+|---|---|---|
+| Date | Game night | Date and scheduled start time. |
+| Teams | Opponents | Home and away teams playing the fixture. |
+| Phase | Season stage | Regular season, semifinal or final. |
+| Status | Fixture state | Scheduled, completed, postponed or cancelled. |
+| Results | Game scores | Individual game scores in home–away order. A dash means no recorded scores. |
 
 ## Run locally
 
