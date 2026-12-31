@@ -1,6 +1,7 @@
 # Changelog
 
 ## 0.1.4 — 2026-12-31
+- Deployment documentation update: standalone manual upload only; retire the redundant website sync script. No application version change.
 - Add visible subtitles and descriptive titles for standings and schedule columns.
 - Document each public column in the README.
 

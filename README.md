@@ -91,20 +91,15 @@ allowlist and uses ordinary .js module extensions for shared web hosting.
 Never upload the entire repo or source rosters. A manual upload needs no webhook;
 GitHub Actions with narrowly scoped SFTP credentials can automate publication later.
 
-## Website mirror
+## Deployment workflow
 
-The public-only bundle is mirrored to [jasrasr/website/volleyball](https://github.com/jasrasr/website/tree/main/volleyball) by reviewed commits/PRs, allowing its existing Hostinger deployment to publish at [jasr.me/github/volleyball/](https://jasr.me/github/volleyball/). The user may later copy it to /volleyball/ manually. The Volleyball repo remains the source of truth; rebuild and sync the public bundle whenever source or results change. No new webhook or automated cross-repo credential is configured. Do not copy the editor, launcher or draft into website.
-
-For subsequent local syncs, from the Volleyball checkout (PowerShell example):
-
-```powershell
-node .\scripts\sync-website.mjs ..\website
-```
-
-The script verifies the destination Git remote, refuses uncommitted changes under
-`volleyball/`, rebuilds the public bundle, and copies only the five published files.
-It does not commit, push, or overwrite the website mirror's project metadata.
-Review the diff and open a website PR to trigger the normal deployment after merge.
+The standalone [Volleyball site](https://jasr.me/volleyball/) is the only
+public deployment. Rebuild and test the public bundle, then manually upload
+the five files under `deploy/volleyball/` to the standalone directory on
+Hostinger. The source repository remains the sole source of truth. The
+`jasrasr/website` repository contains only a catalogue entry and redirect
+for the old /github/volleyball/ URL; do not mirror application files there.
+No additional webhook or cross-repository sync is needed.
 
 Launcher integration test:
 
