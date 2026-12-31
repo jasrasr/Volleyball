@@ -14,3 +14,9 @@ test('deploy folder is a read-only shell with relative assets and fresh baseline
  const {_header,...published}=JSON.parse(read('deploy/volleyball/data/season.json'));assert.equal(_header['File Name'],'volleyball/data/season.json');assert.deepEqual(published,publicSeason(JSON.parse(read('data/season.json'))));
  assert.ok(read('deploy/volleyball/app.js').includes("if(publicMode)throw Error('Public dashboard is read-only')"));
 });
+
+test('all teams have equal public presentation and Elo is explained',()=>{
+ const data=JSON.parse(read('deploy/volleyball/data/season.json'));assert.equal(data.featuredTeam,undefined);
+ const js=read('deploy/volleyball/app.js');assert.ok(!js.includes('Featured team'));assert.ok(!js.includes('season.featuredTeam'));assert.ok(js.includes('Elo is used for forecasts, not official standings.'));
+ const css=read('deploy/volleyball/styles.css');assert.ok(!css.includes('.metric.feature'));assert.ok(!css.includes('tr.featured'));assert.ok(css.includes('grid-template-columns:repeat(4,1fr)'));
+});

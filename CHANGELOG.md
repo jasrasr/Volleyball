@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3 — 2026-12-31
+- Remove the featured-team tile, special team highlighting and hard-coded default team.
+- Explain Elo in the standings and forecasts; league rankings still use game winning percentage.
+
 ## 0.1.2 — 2026-12-31
 - Added a loopback-only local launcher with OS-selected free port and automatic browser opening.
 - Persisted local draft outside the repository across random ports.

@@ -1,6 +1,6 @@
 # Volleyball 2027
 
-Season tracker for 54 teams across seven divisions, highlighting Acing I.T. (#32, B #1). Version 0.1.2 is a standalone, responsive, dependency-free web application suitable for shared hosting or GitHub Pages.
+Season tracker for 54 teams across seven divisions, with equal presentation for every team. Version 0.1.3 is a standalone, responsive, dependency-free web application suitable for shared hosting or GitHub Pages.
 
 ## Run locally
 
@@ -29,7 +29,7 @@ The Data page is a local editing utility, not an authenticated multi-user admin 
 - Bye weeks need no fixture. Postponed fixtures remain pending; canceled fixtures are excluded.
 - Top half of divisions qualify (27 spots). Best-of-five single-elimination playoff series. Bracket/seeding rules pending, so championship probabilities are **not** fabricated.
 - Seven divisions, 54 numbered teams and six venues. Team labels are preliminary transcriptions; unclear labels use team numbers. Team #32 is verified. No player names, contact information, or source roster PDFs are included.
-- No previous-season results: each team starts on equal Elo 1500. Before a complete schedule, show neutral preseason probabilities only; after any results but before the complete schedule, placement forecasts are unavailable.
+- No previous-season results: each team starts on equal Elo 1500. Elo estimates relative strength for forecasts only; rankings still use official winning percentage. Before a complete schedule, show neutral preseason probabilities only; after any results but before the complete schedule, placement forecasts are unavailable.
 - Once schedule is complete, run seeded 10,000-trial Monte Carlo per selected division with Elo probabilities and a modest shared nightly-form adjustment. Ties during simulation are randomized until the league publishes tiebreakers. Elo uses one batch update per night to avoid overcounting correlated games; K=24 is a tunable initial assumption. This is a model estimate, not official standings or a guarantee.
 - Bounds are win-percentage extremes given remaining games, not mathematically proven playoff clinches. Official bracket simulation, detailed strength of schedule, weekly comparison chart, calibrated prediction accuracy, and authentication are future improvements.
 
