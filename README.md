@@ -1,16 +1,16 @@
 # Volleyball 2027
 
-Season tracker for 54 teams across seven divisions, highlighting Acing I.T. (#32, B #1). Version 0.1.0 is a standalone, responsive, dependency-free web application suitable for shared hosting or GitHub Pages.
+Season tracker for 54 teams across seven divisions, highlighting Acing I.T. (#32, B #1). Version 0.1.2 is a standalone, responsive, dependency-free web application suitable for shared hosting or GitHub Pages.
 
 ## Run locally
 
 From this directory:
 
 ```sh
-python -m http.server 8000
+python scripts/launch-local.py
 ```
 
-Open http://localhost:8000. Run calculation tests with `node --test` (Node 20+). No npm installation required.
+The launcher binds to loopback and selects a free port automatically, prints the URL, and opens the browser. Add `--no-open` to disable automatic browser launch. Stop with Ctrl+C. Run calculation tests with `node --test` (Node 20+). No npm installation required.
 
 ## Updating the league
 
@@ -18,7 +18,7 @@ Open http://localhost:8000. Run calculation tests with `node --test` (Node 20+).
 2. Mark a fixture completed to enter each game score. The regular-season night must have four games. A playoff series ends immediately when one side wins three.
 3. Choose Data and check **Complete regular-season schedule verified** only after all remaining fixtures across the league are entered.
 4. After each weekly results update, save a snapshot. Export season JSON and replace `data/season.json` in the repository with the reviewed export. This publishes shared data on the next deployment.
-5. Browser drafts persist locally; after a new shared dataset is published, export any outstanding edits before resetting local changes. Import/export supports transferring data between devices.
+5. Drafts saved by the launcher persist in `~/.volleyball/season-draft.json` across random ports. Existing fixed-port browser drafts must be exported from the old browser session and imported once into the new editor; after a new shared dataset is published, export any outstanding edits before resetting local changes. Import/export supports transferring data between devices.
 
 The Data page is a local editing utility, not an authenticated multi-user admin system. Public viewers can change their own browser copy but cannot change the repository. No public upload endpoint or secrets are included.
 
@@ -63,3 +63,24 @@ Commit the generated files after review. The build uses an explicit public data
 allowlist and uses ordinary .js module extensions for shared web hosting.
 Never upload the entire repo or source rosters. A manual upload needs no webhook;
 GitHub Actions with narrowly scoped SFTP credentials can automate publication later.
+
+## Website mirror
+
+The public-only bundle is mirrored to [jasrasr/website/volleyball](https://github.com/jasrasr/website/tree/main/volleyball) by reviewed commits/PRs, allowing its existing Hostinger deployment to publish at [jasr.me/github/volleyball/](https://jasr.me/github/volleyball/). The user may later copy it to /volleyball/ manually. The Volleyball repo remains the source of truth; rebuild and sync the public bundle whenever source or results change. No new webhook or automated cross-repo credential is configured. Do not copy the editor, launcher or draft into website.
+
+For subsequent local syncs, from the Volleyball checkout (PowerShell example):
+
+```powershell
+node .\scripts\sync-website.mjs ..\website
+```
+
+The script verifies the destination Git remote, refuses uncommitted changes under
+`volleyball/`, rebuilds the public bundle, and copies only the five published files.
+It does not commit, push, or overwrite the website mirror's project metadata.
+Review the diff and open a website PR to trigger the normal deployment after merge.
+
+Launcher integration test:
+
+```powershell
+python -m unittest discover -s tests -p 'test_*.py'
+```

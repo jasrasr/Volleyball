@@ -1,3 +1,12 @@
+/*
+File Name: volleyball/engine.js
+Author: Jason Lamb (with help from ChatGPT)
+Description: Standings and forecast calculations
+Revision: 1.0.0
+Created Date: 2026-12-31
+Modified Date: 2026-12-31
+Changelog: Rev 1.0.0 - Initial public website mirror.
+*/
 // League calculations are independent of the UI. No historical season inputs.
 export const BASE_ELO=1500;
 export const K=24;

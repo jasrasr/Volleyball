@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2 — 2026-12-31
+- Added a loopback-only local launcher with OS-selected free port and automatic browser opening.
+- Persisted local draft outside the repository across random ports.
+- Documented reviewed public-only mirror to website/volleyball.
+
 ## 0.1.1 — 2026-12-31
 - Added deploy/volleyball/ with upload-ready, read-only public website files.
 - Added a deterministic public build script with a public-data allowlist.
