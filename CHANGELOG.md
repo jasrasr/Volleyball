@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 — 2026-12-31
+- Added deploy/volleyball/ with upload-ready, read-only public website files.
+- Added a deterministic public build script with a public-data allowlist.
+- Documented jasr.me subdirectory deployment; no server-side admin or automatic deployment configured.
+
 ## 0.1.0 — 2026-12-31
 - Seed 2027 league divisions, team numbers, venue list and confirmed rules.
 - Standings, featured team, placement/playoff forecasts and best-of-five simulator.

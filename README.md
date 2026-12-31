@@ -40,3 +40,26 @@ The Data page is a local editing utility, not an authenticated multi-user admin 
 - `index.html`, `app.mjs`, `styles.css`: responsive dashboard and local data editor
 - `tests/engine.test.mjs`: calculation tests
 - `CHANGELOG.md`: release notes
+
+## Deploy to jasr.me/volleyball/
+
+Upload the **contents** of [deploy/volleyball/](deploy/volleyball/) to the site's
+document-root subdirectory named `volleyball` (for example, `public_html/volleyball/`
+if that is the correct document root for jasr.me). Keep the `data/` directory intact.
+
+The deployment folder is a read-only public dashboard. Browser-local editing,
+fixture entry and the Data navigation are disabled; it reads the published JSON.
+The separate source application remains the local editor. This is not yet a
+server-side authenticated admin panel.
+
+To regenerate the upload folder when the source or season data changes:
+
+```powershell
+node .\scripts\build-public.mjs
+node --test
+```
+
+Commit the generated files after review. The build uses an explicit public data
+allowlist and uses ordinary .js module extensions for shared web hosting.
+Never upload the entire repo or source rosters. A manual upload needs no webhook;
+GitHub Actions with narrowly scoped SFTP credentials can automate publication later.
