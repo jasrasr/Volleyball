@@ -28,3 +28,61 @@ test('column subtitles and detailed explanations are published',()=>{
  }
  assert.ok(js.includes('scope="col"'));assert.ok(css.includes('.col-subtitle'));assert.ok(js.includes('standingsHead'));assert.ok(js.includes('fixtureHead'));
 });
+
+test('public export publishes captain names but no captain contact details',()=>{
+ const s=JSON.parse(read('data/season.json'));Object.assign(s.teams[0],{captain:'Pat Example',captainEmail:'private@example.com',captainPhone:'private'});
+ const t=publicSeason(s).teams[0];assert.equal(t.captain,'Pat E.');assert.equal(t.captainEmail,undefined);assert.equal(t.captainPhone,undefined);
+});
+
+test('public export publishes sub names and divisions only',()=>{
+ const s=JSON.parse(read('data/season.json'));s.subs=[{name:'Pat Example',division:'C',gender:'M',phone:'private',email:'private@example.com'}];
+ assert.deepEqual(publicSeason(s).subs,[{name:'Pat E.',division:'C',gender:'M'}]);
+});
+
+test('public export publishes roster names',()=>{
+ const s=JSON.parse(read('data/season.json'));s.teams[0].players=[{name:'Pat Example',gender:'F',phone:'private'}];
+ assert.deepEqual(publicSeason(s).teams[0].players,[{name:'Pat E.',gender:'F'}]);
+});
+test('committed and published names carry a last initial only',()=>{
+ for(const p of ['data/season.json','deploy/volleyball/data/season.json']){
+  const s=JSON.parse(read(p)),names=[...s.subs.map(x=>x.name),...s.teams.flatMap(t=>[...(t.players??[]).map(x=>x.name),...(t.captain?[t.captain]:[])])];
+  assert.ok(names.length>300);for(const n of names)assert.match(n,/^\S+ \p{Lu}\.( (Jr|Sr)\.)?$/u,p);
+ }
+});
+test('release version matches the changelog, page footer and README',()=>{
+ const version=read('CHANGELOG.md').match(/^## (\d+\.\d+\.\d+)/m)[1];
+ assert.ok(read('index.html').includes('v'+version));assert.ok(read('deploy/volleyball/index.html').includes('v'+version));assert.ok(read('README.md').includes('Version '+version));
+});
+test('public export keeps results and history with short names only',()=>{
+ const s=JSON.parse(read('data/season.json'));
+ s.matches=[{id:'a',date:'2027-01-07',home:32,away:27,phase:'regular',status:'completed',games:[],wins:[3,1]}];
+ s.history={2026:{updated:'2026-05-01',divisions:[{id:'B #1',teams:[{number:1,name:'Team',captain:'Pat Example',phone:'private',wins:1,losses:3}]}],matches:[]}};
+ const out=publicSeason(s);assert.deepEqual(out.matches[0].wins,[3,1]);
+ assert.deepEqual(out.history[2026].divisions[0].teams[0],{number:1,name:'Team',wins:1,losses:3,captain:'Pat E.'});
+});
+test('committed 2026 history: match results add up to the final standings',()=>{
+ const h=JSON.parse(read('data/season.json')).history[2026];
+ for(const d of h.divisions)for(const t of d.teams){
+  assert.match(t.captain,/^\S+ \p{Lu}\.( (Jr|Sr)\.)?$/u);
+  const won=h.matches.filter(m=>m.phase==='regular').reduce((a,m)=>a+(m.home===t.number?m.wins[0]:m.away===t.number?m.wins[1]:0),0);
+  assert.equal(won,t.wins,'team '+t.number);
+ }
+});
+test('past champions are published and 2026 agrees with the playoff results',()=>{
+ const s=JSON.parse(read('data/season.json')),out=publicSeason(s);
+ assert.deepEqual(Object.keys(out.champions),['2023','2024','2025','2026']);
+ const h=s.history[2026],names={uBB:'uBB',BB1:'BB #1',BB2:'BB #2',B1:'B #1',B2:'B #2','C+':'C+'};
+ for(const [label,id] of Object.entries(names)){
+  const teams=h.divisions.find(d=>d.id===id).teams,own=new Set(teams.map(t=>t.number));
+  const f=h.matches.filter(m=>m.phase!=='regular'&&own.has(m.home)&&own.has(m.away)).at(-1),winner=teams.find(t=>t.number===(f.wins[0]>f.wins[1]?f.home:f.away)).name;
+  assert.equal(out.champions[2026][label],winner,label);
+ }
+});
+test('public export keeps the captain gender',()=>{
+ const s=JSON.parse(read('data/season.json'));s.teams[0].captainGender='F';assert.equal(publicSeason(s).teams[0].captainGender,'F');
+});
+
+test('public export keeps venue driving miles',()=>{
+ const s=JSON.parse(read('data/season.json'));s.venues=[{name:'A',address:'1 Main',miles:{B:2.5},minutes:{B:7},contact:'private'}];
+ assert.deepEqual(publicSeason(s).venues,[{name:'A',address:'1 Main',miles:{B:2.5},minutes:{B:7}}]);
+});

@@ -1,6 +1,6 @@
 # Volleyball 2027
 
-Season tracker for 54 teams across seven divisions, with equal presentation for every team. Version 0.1.4 is a standalone, responsive, dependency-free web application suitable for shared hosting or GitHub Pages.
+Season tracker for 54 teams across seven divisions, with equal presentation for every team. Version 0.1.31 is a standalone, responsive, dependency-free web application suitable for shared hosting or GitHub Pages.
 
 ## Dashboard column guide
 
@@ -9,7 +9,7 @@ Season tracker for 54 teams across seven divisions, with equal presentation for 
 | Column | Subtitle | Meaning |
 |---|---|---|
 | Rank | Division position | Official position by regular-season game winning percentage. Equal percentages share a rank until tiebreakers are confirmed. |
-| Team | Number & name | League team number and team name. |
+| Team | Number & name | League team number and team name. Hover to see the captain, when one is recorded. |
 | GP | Games played | Completed regular-season individual games, W + L. |
 | W | Games won | Number of regular-season individual games won. |
 | L | Games lost | Number of regular-season individual games lost. |
@@ -28,6 +28,26 @@ A dash means a value is unavailable. Forecasts are estimates, not official stand
 | Phase | Season stage | Regular season, semifinal or final. |
 | Status | Fixture state | Scheduled, completed, postponed or cancelled. |
 | Results | Game scores | Individual game scores in home–away order. A dash means no recorded scores. |
+
+## Find a sub
+
+Pick a team to see two lists. The sub list shows names from the team's own division or lower (uBB, BB, B, C+, C from highest to lowest; #1 and #2 are the same level, and a sub listed for two levels is available at either). The second shows the players on other teams in the same division or lower that are not playing at an overlapping time (games last 80 minutes) with the team's next posted game. Teams with no game that night are listed only once the schedule is marked complete. Teams from churches other than Grace show only the captain because their players are not known. No contact details are stored or published. Other teams open with your division level first, then each lower level in turn. Within a level the order is same location, then shortest drive time to your game, then later start times before earlier ones; players not playing that night come right after same location at your level, and last at lower levels. Driving miles and estimated drive minutes (no traffic) between venues are stored in `data/season.json` (`venues[].miles`, `minutes`); the order uses drive time. After adding or moving a venue, run `python scripts/venue-distances.py` (it sends venue addresses and coordinates to public Census and OpenStreetMap services), then rebuild; you can also edit a value by hand. Click any column heading in either list to sort it, and again to reverse. The Preferred priority button restores the default order of other teams. The boxes under the headings filter each column (names by any part, other columns by value), and filters combine. Add sub names on the Data page.
+
+## 2026 history and loading 2027
+
+The History page lists 2023–2026 division champions (from gracecma.org/volleyball; edit `champions` in `data/season.json` to add a year) and shows final standings, the division playoff champion, the combined BB or B league final and every counted result for the selected division. It does not change 2027 ratings.
+
+Load the league's "Standings" workbook (same layout as 2026) with:
+
+```powershell
+uv run --with openpyxl python scripts/import-workbook.py "C:\path\Standings 2027 VB.xlsx" --check
+uv run --with openpyxl python scripts/import-workbook.py "C:\path\Standings 2027 VB.xlsx"
+node scripts/build-public.mjs
+```
+
+`--check` only reports. A 2027 workbook fills team names, the schedule and games won; importing again replaces the earlier imported rows and keeps fixtures typed in by hand. Rosters and captains are not changed. Afterwards, mark the schedule complete on the Data page once every remaining fixture is in, and reset the local draft so it does not hide the import.
+
+The address records the page, division and team, so refreshing or bookmarking returns to the same view.
 
 ## Run locally
 
@@ -51,11 +71,11 @@ The Data page is a local editing utility, not an authenticated multi-user admin 
 
 ## Rules and source limitations
 
-- Season starts January 7, 2027. Thursdays 6:30, 7:50 or 9:10 PM; last two weeks of April season reserved for semifinals/finals (exact dates pending).
+- Season starts January 7, 2027. Thursdays 6:30, 7:50 or 9:10 PM; last two weeks of April season reserved for semifinals/finals (exact dates pending). The dashboard shows "Season starts Jan 7" through January 7, then "Next game" with the coming Thursday and a countdown, and "Season complete" after April. It assumes a game every Thursday and does not read fixtures, so skipped weeks are not reflected.
 - Four games/night against the same team; official ranking by individual-game winning percentage, not nightly record. Equal percentages share displayed rank; official tiebreakers pending.
 - Bye weeks need no fixture. Postponed fixtures remain pending; canceled fixtures are excluded.
 - Top half of divisions qualify (27 spots). Best-of-five single-elimination playoff series. Bracket/seeding rules pending, so championship probabilities are **not** fabricated.
-- Seven divisions, 54 numbered teams and six venues. Team labels are preliminary transcriptions; unclear labels use team numbers. Team #32 is verified. No player names, contact information, or source roster PDFs are included.
+- Seven divisions, 54 numbered teams and six venues. Team names come from the league's 2027 teams listing. Seven teams from other churches have a captain but no roster. Team captain names are optional, entered on the Data page and published on the public dashboard. Team rosters and the sub list come from the 2027 team listing and hold first names and last initials only. Rosters list the captain first, then players A–Z by first name, each marked (M) male or (F) female, as are subs; each captain is shown in bold blue. No contact information or source roster PDFs are included.
 - No previous-season results: each team starts on equal Elo 1500. Elo estimates relative strength for forecasts only; rankings still use official winning percentage. Before a complete schedule, show neutral preseason probabilities only; after any results but before the complete schedule, placement forecasts are unavailable.
 - Once schedule is complete, run seeded 10,000-trial Monte Carlo per selected division with Elo probabilities and a modest shared nightly-form adjustment. Ties during simulation are randomized until the league publishes tiebreakers. Elo uses one batch update per night to avoid overcounting correlated games; K=24 is a tunable initial assumption. This is a model estimate, not official standings or a guarantee.
 - Bounds are win-percentage extremes given remaining games, not mathematically proven playoff clinches. Official bracket simulation, detailed strength of schedule, weekly comparison chart, calibrated prediction accuracy, and authentication are future improvements.
@@ -85,6 +105,8 @@ To regenerate the upload folder when the source or season data changes:
 node .\scripts\build-public.mjs
 node --test
 ```
+
+For every change, bump the version in `index.html` and this file, add a `CHANGELOG.md` entry, and add a line to the file history in `scripts/build-public.mjs` for each published file that changed.
 
 Commit the generated files after review. The build uses an explicit public data
 allowlist and uses ordinary .js module extensions for shared web hosting.

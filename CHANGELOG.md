@@ -1,5 +1,97 @@
 # Changelog
 
+## 0.1.31 — 2027-01-01
+- Add league links to the schedule sheet, standings sheet and Grace Church volleyball.
+
+## 0.1.30 — 2027-01-01
+- Add a Preferred priority button that restores the default order of other teams.
+
+## 0.1.29 — 2026-12-31
+- Your division level now ranks ahead of every lower level, before location or drive time.
+
+## 0.1.28 — 2026-12-31
+- Rank players not playing that night right after same location, unless they are from a lower division.
+
+## 0.1.27 — 2026-12-31
+- Note that teams from churches other than Grace show only the captain.
+
+## 0.1.26 — 2026-12-31
+- Filter each column in both sub finder lists, with a row count and Clear filters.
+
+## 0.1.25 — 2026-12-31
+- Remove straight-line miles from the sub finder and the saved venue data.
+
+## 0.1.24 — 2026-12-31
+- Order other teams by drive time instead of driving miles.
+
+## 0.1.23 — 2026-12-31
+- Show estimated drive minutes and straight-line miles beside driving miles.
+
+## 0.1.22 — 2026-12-31
+- Players from other teams: after same location, the shortest drive to the game comes next, then later and earlier start times. Driving miles are shown.
+- Store driving miles between the six venues; `scripts/venue-distances.py` refreshes them.
+- Add `HANDOFF.md`.
+
+## 0.1.21 — 2026-12-31
+- Preferred order for other teams: same location, then later games before earlier ones.
+
+## 0.1.20 — 2026-12-31
+- Players from other teams open sorted by preference: same location, then closest start time.
+
+## 0.1.19 — 2026-12-31
+- Record gender for the seven captains whose teams have no roster.
+
+## 0.1.18 — 2026-12-31
+- Update all 54 team names from the 2027 teams listing.
+- Add captains for the seven teams from other churches, shown where there is no roster.
+
+## 0.1.17 — 2026-12-31
+- Find a sub: sort either list by any column, including M/F.
+- "Players from other teams" now lists each player, not just the team and captain.
+
+## 0.1.16 — 2026-12-31
+- Refreshing keeps the current page, division and team.
+
+## 0.1.15 — 2026-12-31
+- Subs listed for two levels (for example C+/C) are now offered to teams at the lower level too.
+
+## 0.1.14 — 2026-12-31
+- Correct the 2026 C+ team name to Pleasant Valley Church in history.
+
+## 0.1.13 — 2026-12-31
+- History page lists 2023–2026 division champions; the tab is now named History.
+
+## 0.1.12 — 2026-12-31
+- 2026 history shows the combined league final alongside the division champion.
+
+## 0.1.11 — 2026-12-31
+- Add a 2026 history page: final standings, playoff champion and results by division.
+- Add scripts/import-workbook.py to load team names, schedule and results from the league workbook.
+- Accept results recorded as games won, and offer the later start times.
+
+## 0.1.10 — 2026-12-31
+- Sub finder: teams whose game overlaps (for example 8:15 against 7:50) are no longer listed as free.
+
+## 0.1.9 — 2026-12-31
+- Select team #32 by default when Division B #1 is shown.
+
+## 0.1.8 — 2026-12-31
+- Standings footnote explains that hovering on a team shows its captain.
+
+## 0.1.7 — 2026-12-31
+- Show gender as (M) or (F), with a footnote on rosters and the sub list.
+
+## 0.1.6 — 2026-12-31
+- Show M/F on rosters and the sub list, and ask for it when adding a sub.
+
+## 0.1.5 — 2026-12-31
+- Replace "Season starts" with "Next game" and a day countdown from January 8; show "Season complete" after April.
+- Add team rosters: captain first in bold blue, then players A–Z by first name, with captain hover on team names.
+- Store and publish first names and last initials only.
+- Add a Find a sub view: the sub list and free teams from the same level or lower. No contact details.
+- Default to Division B #1.
+- Fix lint findings (unused variables and imports, test import spacing).
+
 ## 0.1.4 — 2026-12-31
 - Deployment documentation update: standalone manual upload only; retire the redundant website sync script. No application version change.
 - Add visible subtitles and descriptive titles for standings and schedule columns.

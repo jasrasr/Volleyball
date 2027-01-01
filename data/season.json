@@ -46,355 +46,6920 @@
   "teams": [
     {
       "id": 1,
-      "name": "Team 1",
+      "name": "Order on the Court",
       "division": "uBB",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Rachel F.",
+      "players": [
+        {
+          "name": "Chris F.",
+          "gender": "M"
+        },
+        {
+          "name": "Rachel F.",
+          "gender": "F"
+        },
+        {
+          "name": "Bradley L.",
+          "gender": "M"
+        },
+        {
+          "name": "Mike P.",
+          "gender": "M"
+        },
+        {
+          "name": "Roman T.",
+          "gender": "M"
+        },
+        {
+          "name": "Eli V.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 2,
       "name": "Court Jesters",
       "division": "uBB",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Grace L.",
+      "players": [
+        {
+          "name": "Tony B.",
+          "gender": "M"
+        },
+        {
+          "name": "Evan H.",
+          "gender": "M"
+        },
+        {
+          "name": "Grace L.",
+          "gender": "F"
+        },
+        {
+          "name": "Andrew O.",
+          "gender": "M"
+        },
+        {
+          "name": "Phillip S.",
+          "gender": "M"
+        },
+        {
+          "name": "Xavior S.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 3,
       "name": "The God Squad",
       "division": "uBB",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Pasha H.",
+      "players": [
+        {
+          "name": "Nora C.",
+          "gender": "F"
+        },
+        {
+          "name": "Pasha H.",
+          "gender": "M"
+        },
+        {
+          "name": "Logan M.",
+          "gender": "M"
+        },
+        {
+          "name": "Alex S.",
+          "gender": "M"
+        },
+        {
+          "name": "Tony S.",
+          "gender": "M"
+        },
+        {
+          "name": "Steven Y.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 4,
-      "name": "Team 4",
+      "name": "Please Dink Responsibly",
       "division": "uBB",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Jeff P.",
+      "players": [
+        {
+          "name": "Logan B.",
+          "gender": "M"
+        },
+        {
+          "name": "Maksym I.",
+          "gender": "M"
+        },
+        {
+          "name": "Tim K.",
+          "gender": "M"
+        },
+        {
+          "name": "Jeff P.",
+          "gender": "M"
+        },
+        {
+          "name": "Anton S.",
+          "gender": "M"
+        },
+        {
+          "name": "Winnie W.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 5,
-      "name": "At Your Service",
+      "name": "At your Service",
       "division": "uBB",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Jake P.",
+      "players": [
+        {
+          "name": "Alanna B.",
+          "gender": "F"
+        },
+        {
+          "name": "Dominic G.",
+          "gender": "M"
+        },
+        {
+          "name": "Daria I.",
+          "gender": "F"
+        },
+        {
+          "name": "Medo J.",
+          "gender": "M"
+        },
+        {
+          "name": "Jake P.",
+          "gender": "M"
+        },
+        {
+          "name": "Mark P.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 6,
       "name": "Kill Shot",
       "division": "uBB",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Nathan W.",
+      "players": [
+        {
+          "name": "Dominic F.",
+          "gender": "M"
+        },
+        {
+          "name": "Jaime I.",
+          "gender": "M"
+        },
+        {
+          "name": "Kelly R.",
+          "gender": "F"
+        },
+        {
+          "name": "Grace N.",
+          "gender": "F"
+        },
+        {
+          "name": "Eli W.",
+          "gender": "M"
+        },
+        {
+          "name": "Nathan W.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 7,
-      "name": "Pancake Party",
+      "name": "Pancake Party!",
       "division": "uBB",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Jayme P.",
+      "players": [
+        {
+          "name": "Sebastian F.",
+          "gender": "M"
+        },
+        {
+          "name": "Jared M.",
+          "gender": "M"
+        },
+        {
+          "name": "Michael P.",
+          "gender": "M"
+        },
+        {
+          "name": "Jayme P.",
+          "gender": "M"
+        },
+        {
+          "name": "Adam R.",
+          "gender": "M"
+        },
+        {
+          "name": "Victoria R.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 8,
-      "name": "Team 8",
+      "name": "The A Team",
       "division": "uBB",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Anna K.",
+      "players": [
+        {
+          "name": "Roman B.",
+          "gender": "M"
+        },
+        {
+          "name": "Ryan J.",
+          "gender": "M"
+        },
+        {
+          "name": "John K.",
+          "gender": "M"
+        },
+        {
+          "name": "Anna K.",
+          "gender": "F"
+        },
+        {
+          "name": "Mark N.",
+          "gender": "M"
+        },
+        {
+          "name": "Joshua S.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 9,
-      "name": "Team 9",
+      "name": "Notorious D.I.G.",
       "division": "BB #1",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Brandon B.",
+      "players": [
+        {
+          "name": "Adam B.",
+          "gender": "M"
+        },
+        {
+          "name": "Brandon B.",
+          "gender": "M"
+        },
+        {
+          "name": "Jeanette H.",
+          "gender": "F"
+        },
+        {
+          "name": "Sam H.",
+          "gender": "M"
+        },
+        {
+          "name": "Diane J.",
+          "gender": "F"
+        },
+        {
+          "name": "Wesley W.",
+          "gender": "M"
+        },
+        {
+          "name": "Karen W.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 10,
       "name": "Empire Spikes Back",
       "division": "BB #1",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Jeff H.",
+      "players": [
+        {
+          "name": "Fabrice D.",
+          "gender": "M"
+        },
+        {
+          "name": "Brenna H.",
+          "gender": "F"
+        },
+        {
+          "name": "Jeff H.",
+          "gender": "M"
+        },
+        {
+          "name": "Daniel L.",
+          "gender": "M"
+        },
+        {
+          "name": "David L.",
+          "gender": "M"
+        },
+        {
+          "name": "Ana M.",
+          "gender": "F"
+        },
+        {
+          "name": "Edmundo S.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 11,
       "name": "Sonic Boom",
       "division": "BB #1",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Kristina Z.",
+      "players": [
+        {
+          "name": "Liz D.",
+          "gender": "F"
+        },
+        {
+          "name": "Maksim H.",
+          "gender": "M"
+        },
+        {
+          "name": "Serhii K.",
+          "gender": "M"
+        },
+        {
+          "name": "Mike L.",
+          "gender": "M"
+        },
+        {
+          "name": "Viktor L.",
+          "gender": "M"
+        },
+        {
+          "name": "Haley M.",
+          "gender": "F"
+        },
+        {
+          "name": "Kristina Z.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 12,
       "name": "Defying Gravity",
       "division": "BB #1",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Leah J.",
+      "players": [
+        {
+          "name": "Kevin C.",
+          "gender": "M"
+        },
+        {
+          "name": "Jim D.",
+          "gender": "M"
+        },
+        {
+          "name": "Leah J.",
+          "gender": "F"
+        },
+        {
+          "name": "David K.",
+          "gender": "M"
+        },
+        {
+          "name": "Brad T.",
+          "gender": "M"
+        },
+        {
+          "name": "Amanda Z.",
+          "gender": "F"
+        },
+        {
+          "name": "Bria Z.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 13,
-      "name": "Team 13",
+      "name": "Crossfires",
       "division": "BB #1",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Jon Z.",
+      "players": [
+        {
+          "name": "Nicole C.",
+          "gender": "F"
+        },
+        {
+          "name": "Ella D.",
+          "gender": "F"
+        },
+        {
+          "name": "Terry J.",
+          "gender": "M"
+        },
+        {
+          "name": "Melanie R.",
+          "gender": "F"
+        },
+        {
+          "name": "Chip S.",
+          "gender": "M"
+        },
+        {
+          "name": "Orlando V.",
+          "gender": "M"
+        },
+        {
+          "name": "Jon Z.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 14,
       "name": "Lights Out",
       "division": "BB #1",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Shawn W.",
+      "players": [
+        {
+          "name": "Dylan B.",
+          "gender": "M"
+        },
+        {
+          "name": "Daniel B.",
+          "gender": "M"
+        },
+        {
+          "name": "Riley F.",
+          "gender": "F"
+        },
+        {
+          "name": "Khloe M.",
+          "gender": "F"
+        },
+        {
+          "name": "Benjamin W.",
+          "gender": "M"
+        },
+        {
+          "name": "Shawn W.",
+          "gender": "M"
+        },
+        {
+          "name": "Audrey Y.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 15,
       "name": "Mission: Unblockable",
       "division": "BB #1",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Brandon B. Jr.",
+      "players": [
+        {
+          "name": "Alison A.",
+          "gender": "F"
+        },
+        {
+          "name": "Jessica A.",
+          "gender": "F"
+        },
+        {
+          "name": "Brandon B. Jr.",
+          "gender": "M"
+        },
+        {
+          "name": "Ben C.",
+          "gender": "M"
+        },
+        {
+          "name": "Andrew E.",
+          "gender": "M"
+        },
+        {
+          "name": "Nick R.",
+          "gender": "M"
+        },
+        {
+          "name": "Sydney S.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 16,
       "name": "EZ Pass",
       "division": "BB #1",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Johnny M.",
+      "players": [
+        {
+          "name": "Jenna K.",
+          "gender": "F"
+        },
+        {
+          "name": "Jerry K.",
+          "gender": "M"
+        },
+        {
+          "name": "Joseph L.",
+          "gender": "M"
+        },
+        {
+          "name": "Johnny M.",
+          "gender": "M"
+        },
+        {
+          "name": "Rylie M.",
+          "gender": "F"
+        },
+        {
+          "name": "Melena Q.",
+          "gender": "F"
+        },
+        {
+          "name": "Eliot T.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 17,
       "name": "Setting Ducks",
       "division": "BB #1",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Shannon M.",
+      "players": [
+        {
+          "name": "Kyle B.",
+          "gender": "M"
+        },
+        {
+          "name": "Nathan B.",
+          "gender": "M"
+        },
+        {
+          "name": "Nick B.",
+          "gender": "M"
+        },
+        {
+          "name": "Jackson G.",
+          "gender": "M"
+        },
+        {
+          "name": "Lexi M.",
+          "gender": "F"
+        },
+        {
+          "name": "Shannon M.",
+          "gender": "F"
+        },
+        {
+          "name": "Andreea N.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 18,
       "name": "Block Party",
       "division": "BB #1",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Ben C.",
+      "players": [
+        {
+          "name": "Shannon B.",
+          "gender": "F"
+        },
+        {
+          "name": "David C.",
+          "gender": "M"
+        },
+        {
+          "name": "Ben C.",
+          "gender": "M"
+        },
+        {
+          "name": "Logan D.",
+          "gender": "M"
+        },
+        {
+          "name": "Scott D.",
+          "gender": "M"
+        },
+        {
+          "name": "Gianna L.",
+          "gender": "F"
+        },
+        {
+          "name": "John N.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 19,
       "name": "United For Christ (UFC)",
       "division": "BB #2",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Vitaliy E.",
+      "players": [
+        {
+          "name": "Ruvym B.",
+          "gender": "M"
+        },
+        {
+          "name": "Valentyna B.",
+          "gender": "F"
+        },
+        {
+          "name": "Vitaliy E.",
+          "gender": "M"
+        },
+        {
+          "name": "Kelsey P.",
+          "gender": "F"
+        },
+        {
+          "name": "Alex T.",
+          "gender": "M"
+        },
+        {
+          "name": "Ben T.",
+          "gender": "M"
+        },
+        {
+          "name": "David T.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 20,
       "name": "Dig da Lord",
       "division": "BB #2",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Heather F.",
+      "players": [
+        {
+          "name": "Mara B.",
+          "gender": "F"
+        },
+        {
+          "name": "Tim B.",
+          "gender": "M"
+        },
+        {
+          "name": "Josh C.",
+          "gender": "M"
+        },
+        {
+          "name": "Michael D.",
+          "gender": "M"
+        },
+        {
+          "name": "Heather F.",
+          "gender": "F"
+        },
+        {
+          "name": "Jason H.",
+          "gender": "M"
+        },
+        {
+          "name": "Maher W.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 21,
-      "name": "Team 21",
+      "name": "Writers Block",
       "division": "BB #2",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "David M.",
+      "players": [
+        {
+          "name": "Julia B.",
+          "gender": "F"
+        },
+        {
+          "name": "Alex K.",
+          "gender": "M"
+        },
+        {
+          "name": "Yana K.",
+          "gender": "F"
+        },
+        {
+          "name": "Bogdan K.",
+          "gender": "M"
+        },
+        {
+          "name": "David M.",
+          "gender": "M"
+        },
+        {
+          "name": "Danny O.",
+          "gender": "M"
+        },
+        {
+          "name": "Oleksandr V.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 22,
       "name": "Hidden Volley Ranch",
       "division": "BB #2",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "David K.",
+      "players": [
+        {
+          "name": "David K.",
+          "gender": "M"
+        },
+        {
+          "name": "Peter L.",
+          "gender": "M"
+        },
+        {
+          "name": "Natalya S.",
+          "gender": "F"
+        },
+        {
+          "name": "Pasha S.",
+          "gender": "M"
+        },
+        {
+          "name": "Ruvym S.",
+          "gender": "M"
+        },
+        {
+          "name": "David T.",
+          "gender": "M"
+        },
+        {
+          "name": "Jessica Y.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 23,
       "name": "Serves You Right",
       "division": "BB #2",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Dan A.",
+      "captainGender": "M"
     },
     {
       "id": 24,
       "name": "Wright Stuff",
       "division": "BB #2",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Matt W.",
+      "players": [
+        {
+          "name": "Savannah B.",
+          "gender": "F"
+        },
+        {
+          "name": "Lynn F.",
+          "gender": "F"
+        },
+        {
+          "name": "Amy W.",
+          "gender": "F"
+        },
+        {
+          "name": "Colton W.",
+          "gender": "M"
+        },
+        {
+          "name": "Grady W.",
+          "gender": "M"
+        },
+        {
+          "name": "Jaremy W.",
+          "gender": "M"
+        },
+        {
+          "name": "Matt W.",
+          "gender": "M"
+        },
+        {
+          "name": "Vince W.",
+          "gender": "M"
+        },
+        {
+          "name": "Whitney W.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 25,
       "name": "Hallelujah Hustle",
       "division": "BB #2",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Maryana K.",
+      "captainGender": "F"
     },
     {
       "id": 26,
       "name": "Heavenly Hustlers",
       "division": "BB #2",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Kelsey S.",
+      "players": [
+        {
+          "name": "Elissa C.",
+          "gender": "F"
+        },
+        {
+          "name": "Daria H.",
+          "gender": "F"
+        },
+        {
+          "name": "Franklin R.",
+          "gender": "M"
+        },
+        {
+          "name": "Alex R.",
+          "gender": "M"
+        },
+        {
+          "name": "Kelsey S.",
+          "gender": "F"
+        },
+        {
+          "name": "Anthony S.",
+          "gender": "M"
+        },
+        {
+          "name": "Alex Z.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 27,
       "name": "White Hawks",
       "division": "B #1",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Igor M.",
+      "players": [
+        {
+          "name": "Kelila B.",
+          "gender": "F"
+        },
+        {
+          "name": "Wayne G.",
+          "gender": "M"
+        },
+        {
+          "name": "Lina K.",
+          "gender": "F"
+        },
+        {
+          "name": "Nazar K.",
+          "gender": "M"
+        },
+        {
+          "name": "Sergey K.",
+          "gender": "M"
+        },
+        {
+          "name": "Carenna L.",
+          "gender": "F"
+        },
+        {
+          "name": "Igor M.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 28,
       "name": "Net Ninjas",
       "division": "B #1",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Joshua C.",
+      "players": [
+        {
+          "name": "Joshua C.",
+          "gender": "M"
+        },
+        {
+          "name": "Paul C.",
+          "gender": "M"
+        },
+        {
+          "name": "Denali E.",
+          "gender": "F"
+        },
+        {
+          "name": "Jason H.",
+          "gender": "M"
+        },
+        {
+          "name": "Kyle M.",
+          "gender": "M"
+        },
+        {
+          "name": "Sandi M.",
+          "gender": "F"
+        },
+        {
+          "name": "Ariana M.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 29,
       "name": "How to Kill a Blocking Nerd",
       "division": "B #1",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Gregg C.",
+      "players": [
+        {
+          "name": "Casey B.",
+          "gender": "F"
+        },
+        {
+          "name": "Gregg C.",
+          "gender": "M"
+        },
+        {
+          "name": "Allison K.",
+          "gender": "F"
+        },
+        {
+          "name": "Walker K.",
+          "gender": "M"
+        },
+        {
+          "name": "Patrick M.",
+          "gender": "M"
+        },
+        {
+          "name": "John R.",
+          "gender": "M"
+        },
+        {
+          "name": "Sophia V.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 30,
-      "name": "Team 30",
+      "name": "Trend Setters",
       "division": "B #1",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Chris H.",
+      "players": [
+        {
+          "name": "Chris H.",
+          "gender": "M"
+        },
+        {
+          "name": "Piper K.",
+          "gender": "F"
+        },
+        {
+          "name": "Wade K.",
+          "gender": "M"
+        },
+        {
+          "name": "Victoria K.",
+          "gender": "F"
+        },
+        {
+          "name": "Brandon K.",
+          "gender": "M"
+        },
+        {
+          "name": "Tiffany M.",
+          "gender": "F"
+        },
+        {
+          "name": "Jorge R.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 31,
-      "name": "Set It Up",
+      "name": "Set it up",
       "division": "B #1",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Hallie S.",
+      "players": [
+        {
+          "name": "Rebecca E.",
+          "gender": "F"
+        },
+        {
+          "name": "John L.",
+          "gender": "M"
+        },
+        {
+          "name": "Arina P.",
+          "gender": "F"
+        },
+        {
+          "name": "Yuriy P.",
+          "gender": "M"
+        },
+        {
+          "name": "Hallie S.",
+          "gender": "F"
+        },
+        {
+          "name": "Matt S.",
+          "gender": "M"
+        },
+        {
+          "name": "Yevhenii T.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 32,
       "name": "Acing I.T.",
       "division": "B #1",
-      "nameNeedsVerification": false
+      "nameNeedsVerification": false,
+      "captain": "Jason L.",
+      "players": [
+        {
+          "name": "John F.",
+          "gender": "M"
+        },
+        {
+          "name": "Mariya F.",
+          "gender": "F"
+        },
+        {
+          "name": "Mike K.",
+          "gender": "M"
+        },
+        {
+          "name": "Jason L.",
+          "gender": "M"
+        },
+        {
+          "name": "Leah M.",
+          "gender": "F"
+        },
+        {
+          "name": "Kirk S.",
+          "gender": "M"
+        },
+        {
+          "name": "Tiffany W.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 33,
       "name": "Revenge of the Spikes",
       "division": "B #1",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Oksana Z.",
+      "players": [
+        {
+          "name": "Nika H.",
+          "gender": "F"
+        },
+        {
+          "name": "Oleg H.",
+          "gender": "M"
+        },
+        {
+          "name": "Nikita K.",
+          "gender": "M"
+        },
+        {
+          "name": "Ivan L.",
+          "gender": "M"
+        },
+        {
+          "name": "Max M.",
+          "gender": "M"
+        },
+        {
+          "name": "Veronika P.",
+          "gender": "F"
+        },
+        {
+          "name": "Oksana Z.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 34,
       "name": "Hit Me",
       "division": "B #1",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Galina S.",
+      "players": [
+        {
+          "name": "Andrew D.",
+          "gender": "M"
+        },
+        {
+          "name": "Jay K.",
+          "gender": "M"
+        },
+        {
+          "name": "Nick M.",
+          "gender": "M"
+        },
+        {
+          "name": "Emma R.",
+          "gender": "F"
+        },
+        {
+          "name": "Lana S.",
+          "gender": "F"
+        },
+        {
+          "name": "Roman S.",
+          "gender": "M"
+        },
+        {
+          "name": "Galina S.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 35,
       "name": "How I set your mother",
       "division": "B #1",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Daniel R.",
+      "players": [
+        {
+          "name": "Madelynn B.",
+          "gender": "F"
+        },
+        {
+          "name": "Nadia C.",
+          "gender": "F"
+        },
+        {
+          "name": "Gaven G.",
+          "gender": "M"
+        },
+        {
+          "name": "Roman M.",
+          "gender": "M"
+        },
+        {
+          "name": "Daniel R.",
+          "gender": "M"
+        },
+        {
+          "name": "Carissa S.",
+          "gender": "F"
+        },
+        {
+          "name": "Addison S.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 36,
       "name": "The Great Unknown",
       "division": "B #1",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Sara H.",
+      "players": [
+        {
+          "name": "Natalie E.",
+          "gender": "F"
+        },
+        {
+          "name": "Sara H.",
+          "gender": "F"
+        },
+        {
+          "name": "Justin P.",
+          "gender": "M"
+        },
+        {
+          "name": "Allie R.",
+          "gender": "F"
+        },
+        {
+          "name": "Ryan R.",
+          "gender": "M"
+        },
+        {
+          "name": "Edward S.",
+          "gender": "M"
+        },
+        {
+          "name": "Andrew V.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 37,
-      "name": "Team 37",
+      "name": "Noel-It-Alls",
       "division": "B #2",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Heidi C.",
+      "captainGender": "F"
     },
     {
       "id": 38,
-      "name": "Ukraine Block Party",
+      "name": "Ukrainian Block Party",
       "division": "B #2",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Bogdan V.",
+      "players": [
+        {
+          "name": "Oscar B.",
+          "gender": "M"
+        },
+        {
+          "name": "Oleg B.",
+          "gender": "M"
+        },
+        {
+          "name": "Vadim B.",
+          "gender": "M"
+        },
+        {
+          "name": "Andrey K.",
+          "gender": "M"
+        },
+        {
+          "name": "Liliya K.",
+          "gender": "F"
+        },
+        {
+          "name": "Bogdan V.",
+          "gender": "M"
+        },
+        {
+          "name": "Allison Y.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 39,
       "name": "Peaky Blockers",
       "division": "B #2",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Zachary S.",
+      "players": [
+        {
+          "name": "Shweta B.",
+          "gender": "F"
+        },
+        {
+          "name": "Tyler F.",
+          "gender": "M"
+        },
+        {
+          "name": "Carly H.",
+          "gender": "F"
+        },
+        {
+          "name": "Angel J. Jr.",
+          "gender": "M"
+        },
+        {
+          "name": "Charlie L.",
+          "gender": "M"
+        },
+        {
+          "name": "Hannah P.",
+          "gender": "F"
+        },
+        {
+          "name": "Zachary S.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 40,
-      "name": "Oui Oui Oui",
+      "name": "Our Hits Don't Lie",
       "division": "B #2",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Julianna M.",
+      "players": [
+        {
+          "name": "Macie H.",
+          "gender": "F"
+        },
+        {
+          "name": "Candice J.",
+          "gender": "F"
+        },
+        {
+          "name": "Thomas K.",
+          "gender": "M"
+        },
+        {
+          "name": "Nick M.",
+          "gender": "M"
+        },
+        {
+          "name": "Julianna M.",
+          "gender": "F"
+        },
+        {
+          "name": "Andrew S.",
+          "gender": "M"
+        },
+        {
+          "name": "Austin T.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 41,
       "name": "Block Ness Monsters",
       "division": "B #2",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Brandon B. Sr.",
+      "players": [
+        {
+          "name": "Terah B.",
+          "gender": "F"
+        },
+        {
+          "name": "Brandon B. Sr.",
+          "gender": "M"
+        },
+        {
+          "name": "Aleksa D.",
+          "gender": "F"
+        },
+        {
+          "name": "John F.",
+          "gender": "M"
+        },
+        {
+          "name": "Toby M.",
+          "gender": "M"
+        },
+        {
+          "name": "John S.",
+          "gender": "M"
+        },
+        {
+          "name": "Kristina T.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 42,
       "name": "Setting Stones",
       "division": "B #2",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Lara H.",
+      "captainGender": "F"
     },
     {
       "id": 43,
-      "name": "Team 43",
+      "name": "DCuZ",
       "division": "B #2",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Kyle S.",
+      "captainGender": "M"
     },
     {
       "id": 44,
-      "name": "Team 44",
+      "name": "Spike Wazowski",
       "division": "B #2",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Peter S.",
+      "captainGender": "M"
     },
     {
       "id": 45,
       "name": "Strike Force",
       "division": "C+",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Santosh A.",
+      "players": [
+        {
+          "name": "Santosh A.",
+          "gender": "F"
+        },
+        {
+          "name": "Subhash A.",
+          "gender": "M"
+        },
+        {
+          "name": "Alyssa B.",
+          "gender": "F"
+        },
+        {
+          "name": "Scott M.",
+          "gender": "M"
+        },
+        {
+          "name": "Hannah N.",
+          "gender": "F"
+        },
+        {
+          "name": "Phillip R.",
+          "gender": "M"
+        },
+        {
+          "name": "Chad S.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 46,
       "name": "Rise Up",
       "division": "C+",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Tom V.",
+      "players": [
+        {
+          "name": "Sara B.",
+          "gender": "F"
+        },
+        {
+          "name": "Clara G.",
+          "gender": "F"
+        },
+        {
+          "name": "David G.",
+          "gender": "M"
+        },
+        {
+          "name": "Eli H.",
+          "gender": "M"
+        },
+        {
+          "name": "Natalie S.",
+          "gender": "F"
+        },
+        {
+          "name": "Liz V.",
+          "gender": "F"
+        },
+        {
+          "name": "Tom V.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 47,
       "name": "Savvy Servers",
       "division": "C+",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Jacob P.",
+      "players": [
+        {
+          "name": "Elizabeth K.",
+          "gender": "F"
+        },
+        {
+          "name": "Lori K.",
+          "gender": "F"
+        },
+        {
+          "name": "Tom K.",
+          "gender": "M"
+        },
+        {
+          "name": "Lucille P.",
+          "gender": "F"
+        },
+        {
+          "name": "Jacob P.",
+          "gender": "M"
+        },
+        {
+          "name": "Josh R.",
+          "gender": "M"
+        },
+        {
+          "name": "Liliia V.",
+          "gender": "F"
+        },
+        {
+          "name": "Jeff W.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 48,
       "name": "Block Lobsters",
       "division": "C+",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Ryan H.",
+      "players": [
+        {
+          "name": "Amber B.",
+          "gender": "F"
+        },
+        {
+          "name": "Hannah D.",
+          "gender": "F"
+        },
+        {
+          "name": "Julia F.",
+          "gender": "F"
+        },
+        {
+          "name": "Ryan H.",
+          "gender": "M"
+        },
+        {
+          "name": "Alex M.",
+          "gender": "M"
+        },
+        {
+          "name": "Aviva P.",
+          "gender": "F"
+        },
+        {
+          "name": "Mark S.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 49,
       "name": "Onward Christian Setters",
       "division": "C+",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Anthony F.",
+      "captainGender": "M"
     },
     {
       "id": 50,
       "name": "Slippery When Set",
       "division": "C+",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Matthew H.",
+      "players": [
+        {
+          "name": "Robert A.",
+          "gender": "M"
+        },
+        {
+          "name": "Michelle D.",
+          "gender": "F"
+        },
+        {
+          "name": "Matthew H.",
+          "gender": "M"
+        },
+        {
+          "name": "Aaron K.",
+          "gender": "M"
+        },
+        {
+          "name": "Karli K.",
+          "gender": "F"
+        },
+        {
+          "name": "Solomiya V.",
+          "gender": "F"
+        },
+        {
+          "name": "Christy W.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 51,
       "name": "Free Birds",
       "division": "C",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Joshua J.",
+      "players": [
+        {
+          "name": "Chris C.",
+          "gender": "F"
+        },
+        {
+          "name": "Jordan C.",
+          "gender": "F"
+        },
+        {
+          "name": "David E.",
+          "gender": "M"
+        },
+        {
+          "name": "Joshua J.",
+          "gender": "M"
+        },
+        {
+          "name": "Elizabeth L.",
+          "gender": "F"
+        },
+        {
+          "name": "Giju O.",
+          "gender": "M"
+        },
+        {
+          "name": "Mikel R.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 52,
       "name": "Cross Fire",
       "division": "C",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Michael Z.",
+      "players": [
+        {
+          "name": "Alex H.",
+          "gender": "M"
+        },
+        {
+          "name": "Mark H.",
+          "gender": "M"
+        },
+        {
+          "name": "Emmalee H.",
+          "gender": "F"
+        },
+        {
+          "name": "Glenda Y.",
+          "gender": "F"
+        },
+        {
+          "name": "Micah Y.",
+          "gender": "M"
+        },
+        {
+          "name": "Michael Z.",
+          "gender": "M"
+        }
+      ]
     },
     {
       "id": 53,
       "name": "Net Dominance",
       "division": "C",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Wendi E.",
+      "players": [
+        {
+          "name": "Joshua C.",
+          "gender": "M"
+        },
+        {
+          "name": "Wendi E.",
+          "gender": "F"
+        },
+        {
+          "name": "Kristin K.",
+          "gender": "F"
+        },
+        {
+          "name": "Dean K.",
+          "gender": "M"
+        },
+        {
+          "name": "Prerak P.",
+          "gender": "M"
+        },
+        {
+          "name": "Anna S.",
+          "gender": "F"
+        },
+        {
+          "name": "Julie Z.",
+          "gender": "F"
+        }
+      ]
     },
     {
       "id": 54,
       "name": "Net Positive",
       "division": "C",
-      "nameNeedsVerification": true
+      "nameNeedsVerification": false,
+      "captain": "Stephen W.",
+      "players": [
+        {
+          "name": "Sam K.",
+          "gender": "M"
+        },
+        {
+          "name": "Cindy K.",
+          "gender": "F"
+        },
+        {
+          "name": "Elizabeth L.",
+          "gender": "F"
+        },
+        {
+          "name": "Luke R.",
+          "gender": "M"
+        },
+        {
+          "name": "Stephen W.",
+          "gender": "M"
+        },
+        {
+          "name": "Molly Y.",
+          "gender": "F"
+        }
+      ]
     }
   ],
   "venues": [
     {
       "name": "Grace Church",
-      "address": "7393 Pearl Rd., Middleburg Heights, OH"
+      "address": "7393 Pearl Rd., Middleburg Heights, OH",
+      "miles": {
+        "Cross of Hope Church": 4.9,
+        "Christ Church": 7.6,
+        "Parma Park Church of God": 3.1,
+        "Royal Redeemer Lutheran Church": 6.3,
+        "North Olmsted Evangelical Friends Church": 10.6
+      },
+      "minutes": {
+        "Cross of Hope Church": 10,
+        "Christ Church": 14,
+        "Parma Park Church of God": 8,
+        "Royal Redeemer Lutheran Church": 11,
+        "North Olmsted Evangelical Friends Church": 17
+      }
     },
     {
       "name": "Cross of Hope Church",
-      "address": "8971 W. Ridgewood Dr., Parma Heights, OH"
+      "address": "8971 W. Ridgewood Dr., Parma Heights, OH",
+      "miles": {
+        "Grace Church": 4.9,
+        "Christ Church": 12.4,
+        "Parma Park Church of God": 1.9,
+        "Royal Redeemer Lutheran Church": 7.7,
+        "North Olmsted Evangelical Friends Church": 11.2
+      },
+      "minutes": {
+        "Grace Church": 10,
+        "Christ Church": 24,
+        "Parma Park Church of God": 5,
+        "Royal Redeemer Lutheran Church": 13,
+        "North Olmsted Evangelical Friends Church": 19
+      }
     },
     {
       "name": "Christ Church",
-      "address": "23080 Royalton Rd., Columbia Station, OH"
+      "address": "23080 Royalton Rd., Columbia Station, OH",
+      "miles": {
+        "Grace Church": 7.7,
+        "Cross of Hope Church": 12.6,
+        "Parma Park Church of God": 10.8,
+        "Royal Redeemer Lutheran Church": 5.5,
+        "North Olmsted Evangelical Friends Church": 8.8
+      },
+      "minutes": {
+        "Grace Church": 14,
+        "Cross of Hope Church": 24,
+        "Parma Park Church of God": 22,
+        "Royal Redeemer Lutheran Church": 12,
+        "North Olmsted Evangelical Friends Church": 17
+      }
     },
     {
       "name": "Parma Park Church of God",
-      "address": "12000 Huffman Rd., Parma Heights, OH"
+      "address": "12000 Huffman Rd., Parma Heights, OH",
+      "miles": {
+        "Grace Church": 3.1,
+        "Cross of Hope Church": 1.9,
+        "Christ Church": 10.7,
+        "Royal Redeemer Lutheran Church": 6.6,
+        "North Olmsted Evangelical Friends Church": 9.5
+      },
+      "minutes": {
+        "Grace Church": 8,
+        "Cross of Hope Church": 5,
+        "Christ Church": 22,
+        "Royal Redeemer Lutheran Church": 15,
+        "North Olmsted Evangelical Friends Church": 15
+      }
     },
     {
       "name": "Royal Redeemer Lutheran Church",
-      "address": "11680 Royalton Rd., North Royalton, OH"
+      "address": "11680 Royalton Rd., North Royalton, OH",
+      "miles": {
+        "Grace Church": 5.7,
+        "Cross of Hope Church": 7.7,
+        "Christ Church": 5.5,
+        "Parma Park Church of God": 6.6,
+        "North Olmsted Evangelical Friends Church": 15.3
+      },
+      "minutes": {
+        "Grace Church": 10,
+        "Cross of Hope Church": 13,
+        "Christ Church": 12,
+        "Parma Park Church of God": 15,
+        "North Olmsted Evangelical Friends Church": 22
+      }
     },
     {
       "name": "North Olmsted Evangelical Friends Church",
-      "address": "5665 Great Northern Blvd., North Olmsted, OH"
+      "address": "5665 Great Northern Blvd., North Olmsted, OH",
+      "miles": {
+        "Grace Church": 9.8,
+        "Cross of Hope Church": 10.7,
+        "Christ Church": 8.8,
+        "Parma Park Church of God": 9.0,
+        "Royal Redeemer Lutheran Church": 14.7
+      },
+      "minutes": {
+        "Grace Church": 16,
+        "Cross of Hope Church": 18,
+        "Christ Church": 17,
+        "Parma Park Church of God": 15,
+        "Royal Redeemer Lutheran Church": 21
+      }
     }
   ],
   "matches": [],
-  "snapshots": []
+  "snapshots": [],
+  "subs": [
+    {
+      "name": "Josh A.",
+      "division": "uBB",
+      "gender": "M"
+    },
+    {
+      "name": "Pradeep P.",
+      "division": "uBB",
+      "gender": "M"
+    },
+    {
+      "name": "Isabella O.",
+      "division": "uBB",
+      "gender": "F"
+    },
+    {
+      "name": "Isaac J.",
+      "division": "uBB",
+      "gender": "M"
+    },
+    {
+      "name": "Leo L.",
+      "division": "BB/uBB",
+      "gender": "M"
+    },
+    {
+      "name": "Aaron A.",
+      "division": "BB",
+      "gender": "M"
+    },
+    {
+      "name": "Sarah H.",
+      "division": "BB",
+      "gender": "F"
+    },
+    {
+      "name": "Brenden M.",
+      "division": "BB",
+      "gender": "M"
+    },
+    {
+      "name": "Alex W.",
+      "division": "BB",
+      "gender": "F"
+    },
+    {
+      "name": "Grace H.",
+      "division": "B/BB",
+      "gender": "F"
+    },
+    {
+      "name": "Noah P.",
+      "division": "B",
+      "gender": "M"
+    },
+    {
+      "name": "Jared Z.",
+      "division": "B",
+      "gender": "M"
+    },
+    {
+      "name": "Sue D.",
+      "division": "C+/C",
+      "gender": "F"
+    }
+  ],
+  "history": {
+    "2026": {
+      "updated": "2026-04-30",
+      "divisions": [
+        {
+          "id": "uBB",
+          "teams": [
+            {
+              "number": 3,
+              "name": "Don't Dink and Dive",
+              "captain": "Pasha H.",
+              "wins": 41,
+              "losses": 15
+            },
+            {
+              "number": 4,
+              "name": "Please Dink Responsibly",
+              "captain": "Jeff P.",
+              "wins": 31,
+              "losses": 25
+            },
+            {
+              "number": 1,
+              "name": "Order on the Court",
+              "captain": "Rachel F.",
+              "wins": 29,
+              "losses": 27
+            },
+            {
+              "number": 7,
+              "name": "Righteous sets",
+              "captain": "Logan B.",
+              "wins": 28,
+              "losses": 28
+            },
+            {
+              "number": 6,
+              "name": "Kill Shot",
+              "captain": "Nathan W.",
+              "wins": 25,
+              "losses": 31
+            },
+            {
+              "number": 8,
+              "name": "Holy Blockamole",
+              "captain": "Samuel K.",
+              "wins": 25,
+              "losses": 31
+            },
+            {
+              "number": 2,
+              "name": "Go Net It",
+              "captain": "Russ P.",
+              "wins": 23,
+              "losses": 33
+            },
+            {
+              "number": 5,
+              "name": "High Jumps, Questionable Spikes",
+              "captain": "Tony B.",
+              "wins": 22,
+              "losses": 34
+            }
+          ]
+        },
+        {
+          "id": "BB #1",
+          "teams": [
+            {
+              "number": 15,
+              "name": "Blockbusters",
+              "captain": "Sam H.",
+              "wins": 33,
+              "losses": 19
+            },
+            {
+              "number": 17,
+              "name": "Mission: Unblockable",
+              "captain": "Brandon B. Jr.",
+              "wins": 32,
+              "losses": 20
+            },
+            {
+              "number": 10,
+              "name": "Empire Spikes Back",
+              "captain": "Jeff H.",
+              "wins": 32,
+              "losses": 20
+            },
+            {
+              "number": 13,
+              "name": "Block Party",
+              "captain": "Gianna L.",
+              "wins": 31,
+              "losses": 21
+            },
+            {
+              "number": 9,
+              "name": "Notorious D.I.G.",
+              "captain": "Brandon B.",
+              "wins": 29,
+              "losses": 23
+            },
+            {
+              "number": 18,
+              "name": "EZ Pass",
+              "captain": "Johnny M.",
+              "wins": 28,
+              "losses": 24
+            },
+            {
+              "number": 12,
+              "name": "Sonic Boom",
+              "captain": "Rus Z.",
+              "wins": 23,
+              "losses": 29
+            },
+            {
+              "number": 14,
+              "name": "Defying Gravity",
+              "captain": "Leah J.",
+              "wins": 22,
+              "losses": 30
+            },
+            {
+              "number": 11,
+              "name": "One Swing to Rule Them All",
+              "captain": "Rachel P.",
+              "wins": 21,
+              "losses": 31
+            },
+            {
+              "number": 16,
+              "name": "Lights Out",
+              "captain": "Shawn W.",
+              "wins": 9,
+              "losses": 43
+            }
+          ]
+        },
+        {
+          "id": "BB #2",
+          "teams": [
+            {
+              "number": 20,
+              "name": "One Hit Wonders",
+              "captain": "Evan H.",
+              "wins": 44,
+              "losses": 12
+            },
+            {
+              "number": 23,
+              "name": "Writers Block",
+              "captain": "David M.",
+              "wins": 35,
+              "losses": 21
+            },
+            {
+              "number": 25,
+              "name": "Hidden Volley Ranch",
+              "captain": "David K.",
+              "wins": 35,
+              "losses": 21
+            },
+            {
+              "number": 19,
+              "name": "United For Christ (UFC)",
+              "captain": "Alex V.",
+              "wins": 33,
+              "losses": 23
+            },
+            {
+              "number": 21,
+              "name": "Dig da Lord",
+              "captain": "Heather F.",
+              "wins": 28,
+              "losses": 28
+            },
+            {
+              "number": 24,
+              "name": "Crossfires",
+              "captain": "Jon Z.",
+              "wins": 24,
+              "losses": 32
+            },
+            {
+              "number": 26,
+              "name": "Goofballs",
+              "captain": "Jared H.",
+              "wins": 14,
+              "losses": 42
+            },
+            {
+              "number": 22,
+              "name": "Net Ninjas",
+              "captain": "Chris S.",
+              "wins": 11,
+              "losses": 45
+            }
+          ]
+        },
+        {
+          "id": "B #1",
+          "teams": [
+            {
+              "number": 36,
+              "name": "Wright Stuff",
+              "captain": "Matt W.",
+              "wins": 37,
+              "losses": 15
+            },
+            {
+              "number": 32,
+              "name": "Acing I.T.",
+              "captain": "Jason L.",
+              "wins": 33,
+              "losses": 19
+            },
+            {
+              "number": 29,
+              "name": "How to Kill a Blocking Nerd",
+              "captain": "Gregg C.",
+              "wins": 31,
+              "losses": 21
+            },
+            {
+              "number": 30,
+              "name": "Trend Setters",
+              "captain": "Chris H.",
+              "wins": 29,
+              "losses": 23
+            },
+            {
+              "number": 28,
+              "name": "The Spike-taculars",
+              "captain": "Mariya F.",
+              "wins": 28,
+              "losses": 24
+            },
+            {
+              "number": 35,
+              "name": "How I set your mother",
+              "captain": "Daniel R.",
+              "wins": 27,
+              "losses": 25
+            },
+            {
+              "number": 31,
+              "name": "Set it up",
+              "captain": "Hallie S.",
+              "wins": 25,
+              "losses": 27
+            },
+            {
+              "number": 27,
+              "name": "Spikalogical warfare",
+              "captain": "Igor M.",
+              "wins": 22,
+              "losses": 30
+            },
+            {
+              "number": 34,
+              "name": "Hit Me",
+              "captain": "Galina S.",
+              "wins": 17,
+              "losses": 35
+            },
+            {
+              "number": 33,
+              "name": "Dig it",
+              "captain": "Edward S.",
+              "wins": 11,
+              "losses": 41
+            }
+          ]
+        },
+        {
+          "id": "B #2",
+          "teams": [
+            {
+              "number": 39,
+              "name": "Serves You Right",
+              "captain": "Dan A.",
+              "wins": 49,
+              "losses": 7
+            },
+            {
+              "number": 37,
+              "name": "Noel-It-Alls",
+              "captain": "Heidi C.",
+              "wins": 41,
+              "losses": 15
+            },
+            {
+              "number": 40,
+              "name": "Come Get Psalm",
+              "captain": "Noah P.",
+              "wins": 31,
+              "losses": 25
+            },
+            {
+              "number": 44,
+              "name": "Block Ness Monsters",
+              "captain": "Brandon B. Sr.",
+              "wins": 28,
+              "losses": 28
+            },
+            {
+              "number": 42,
+              "name": "Our Hits Don't Lie",
+              "captain": "Julianna J.",
+              "wins": 27,
+              "losses": 29
+            },
+            {
+              "number": 38,
+              "name": "Ukrainian Block Party",
+              "captain": "Bogdan V.",
+              "wins": 22,
+              "losses": 34
+            },
+            {
+              "number": 41,
+              "name": "Spikers and Bikers",
+              "captain": "Mike K.",
+              "wins": 19,
+              "losses": 37
+            },
+            {
+              "number": 43,
+              "name": "The Great Unknown",
+              "captain": "Sara H.",
+              "wins": 7,
+              "losses": 49
+            }
+          ]
+        },
+        {
+          "id": "C+",
+          "teams": [
+            {
+              "number": 50,
+              "name": "DCuZ",
+              "captain": "Kyle S.",
+              "wins": 49,
+              "losses": 7
+            },
+            {
+              "number": 46,
+              "name": "Rise Up",
+              "captain": "Tom V.",
+              "wins": 40,
+              "losses": 16
+            },
+            {
+              "number": 48,
+              "name": "Setting Stones (Good Shepherd)",
+              "captain": "Lara H.",
+              "wins": 38,
+              "losses": 18
+            },
+            {
+              "number": 51,
+              "name": "Pleasant Valley Church",
+              "captain": "Tim F.",
+              "wins": 33,
+              "losses": 23
+            },
+            {
+              "number": 52,
+              "name": "Slippery When Set",
+              "captain": "Matt H.",
+              "wins": 21,
+              "losses": 35
+            },
+            {
+              "number": 49,
+              "name": "Setting Ducks",
+              "captain": "Scott P.",
+              "wins": 17,
+              "losses": 39
+            },
+            {
+              "number": 47,
+              "name": "Savvy Servers",
+              "captain": "Jacob P.",
+              "wins": 15,
+              "losses": 41
+            },
+            {
+              "number": 45,
+              "name": "Strike Force",
+              "captain": "Santosh A.",
+              "wins": 11,
+              "losses": 45
+            }
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "date": "2026-01-08",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 4,
+          "away": 5,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-08",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 3,
+          "away": 6,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-08",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 1,
+          "away": 8,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-08",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 2,
+          "away": 7,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 39,
+          "away": 42,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 19,
+          "away": 26,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 3,
+          "away": 4,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 8,
+          "away": 6,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 45,
+          "away": 52,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 46,
+          "away": 51,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 12,
+          "away": 15,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 20,
+          "away": 25,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 31,
+          "away": 32,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 2,
+          "away": 5,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 40,
+          "away": 41,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 47,
+          "away": 50,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "19:50",
+          "venue": "Parma Park Church of God",
+          "home": 38,
+          "away": 43,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 10,
+          "away": 17,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 9,
+          "away": 18,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 13,
+          "away": 14,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 21,
+          "away": 24,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 29,
+          "away": 34,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 7,
+          "away": 1,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 30,
+          "away": 33,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 48,
+          "away": 49,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "21:10",
+          "venue": "Parma Park Church of God",
+          "home": 37,
+          "away": 44,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 11,
+          "away": 16,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-15",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 22,
+          "away": 23,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 25,
+          "away": 19,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 51,
+          "away": 45,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 28,
+          "away": 31,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 8,
+          "away": 4,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 18,
+          "away": 14,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 46,
+          "away": 49,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 26,
+          "away": 24,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 47,
+          "away": 48,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 29,
+          "away": 30,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 7,
+          "away": 5,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 27,
+          "away": 34,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 52,
+          "away": 50,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "19:50",
+          "venue": "Parma Park Church of God",
+          "home": 43,
+          "away": 37,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 17,
+          "away": 15,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 10,
+          "away": 13,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "20:15",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 35,
+          "away": 33,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 39,
+          "away": 40,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 20,
+          "away": 23,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 2,
+          "away": 3,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 1,
+          "away": 6,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 38,
+          "away": 41,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 21,
+          "away": 22,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "21:10",
+          "venue": "Parma Park Church of God",
+          "home": 44,
+          "away": 42,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 9,
+          "away": 16,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 11,
+          "away": 12,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-01-22",
+          "time": "21:40",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 36,
+          "away": 32,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 8,
+          "away": 2,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 38,
+          "away": 39,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 33,
+          "away": 29,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 19,
+          "away": 24,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 45,
+          "away": 50,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 13,
+          "away": 9,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 6,
+          "away": 4,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 44,
+          "away": 40,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 32,
+          "away": 30,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 51,
+          "away": 49,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 43,
+          "away": 41,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 46,
+          "away": 47,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "19:50",
+          "venue": "Parma Park Church of God",
+          "home": 31,
+          "away": 27,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 16,
+          "away": 10,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 26,
+          "away": 22,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "20:15",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 34,
+          "away": 28,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 7,
+          "away": 3,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 5,
+          "away": 1,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 25,
+          "away": 23,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 52,
+          "away": 48,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 15,
+          "away": 11,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 14,
+          "away": 12,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "21:10",
+          "venue": "Parma Park Church of God",
+          "home": 37,
+          "away": 42,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 17,
+          "away": 18,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 20,
+          "away": 21,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-01-29",
+          "time": "21:40",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 35,
+          "away": 36,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 26,
+          "away": 20,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 14,
+          "away": 15,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 33,
+          "away": 27,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 49,
+          "away": 45,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 50,
+          "away": 48,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 7,
+          "away": 8,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 42,
+          "away": 40,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 11,
+          "away": 18,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 44,
+          "away": 38,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 51,
+          "away": 47,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 1,
+          "away": 4,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 5,
+          "away": 3,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "19:50",
+          "venue": "Parma Park Church of God",
+          "home": 41,
+          "away": 37,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 25,
+          "away": 21,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 23,
+          "away": 19,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "20:15",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 36,
+          "away": 30,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 43,
+          "away": 39,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 12,
+          "away": 17,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 28,
+          "away": 29,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 52,
+          "away": 46,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 13,
+          "away": 16,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 6,
+          "away": 2,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "21:10",
+          "venue": "Parma Park Church of God",
+          "home": 35,
+          "away": 31,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 9,
+          "away": 10,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 24,
+          "away": 22,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-05",
+          "time": "21:40",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 34,
+          "away": 32,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-12",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 41,
+          "away": 39,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-12",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 45,
+          "away": 48,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-02-12",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 27,
+          "away": 28,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-12",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 29,
+          "away": 36,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-02-12",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 31,
+          "away": 34,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-12",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 49,
+          "away": 47,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-12",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 42,
+          "away": 38,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-12",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 28,
+          "away": 35,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-12",
+          "time": "19:50",
+          "venue": "Parma Park Church of God",
+          "home": 32,
+          "away": 33,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-02-12",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 19,
+          "away": 22,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-12",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 24,
+          "away": 20,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-02-12",
+          "time": "20:15",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 9,
+          "away": 18,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-12",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 51,
+          "away": 52,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-12",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 50,
+          "away": 46,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-12",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 43,
+          "away": 44,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-02-12",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 30,
+          "away": 35,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-12",
+          "time": "21:10",
+          "venue": "Parma Park Church of God",
+          "home": 37,
+          "away": 40,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-12",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 23,
+          "away": 21,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-12",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 25,
+          "away": 26,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-12",
+          "time": "21:40",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 10,
+          "away": 17,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 39,
+          "away": 37,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 23,
+          "away": 26,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 29,
+          "away": 34,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 6,
+          "away": 7,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 12,
+          "away": 15,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 49,
+          "away": 52,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 40,
+          "away": 38,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 24,
+          "away": 25,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 28,
+          "away": 35,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 4,
+          "away": 2,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 41,
+          "away": 44,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 50,
+          "away": 51,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "19:50",
+          "venue": "Parma Park Church of God",
+          "home": 47,
+          "away": 45,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "20:15",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 27,
+          "away": 36,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 31,
+          "away": 32,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 13,
+          "away": 14,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 5,
+          "away": 8,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 3,
+          "away": 1,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 30,
+          "away": 33,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 11,
+          "away": 16,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "21:10",
+          "venue": "Parma Park Church of God",
+          "home": 48,
+          "away": 46,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-02-19",
+          "time": "21:40",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 42,
+          "away": 43,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 5,
+          "away": 6,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 4,
+          "away": 7,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 21,
+          "away": 26,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 47,
+          "away": 52,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 17,
+          "away": 9,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 49,
+          "away": 50,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 39,
+          "away": 44,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 3,
+          "away": 8,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 19,
+          "away": 20,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 48,
+          "away": 51,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 35,
+          "away": 27,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 45,
+          "away": 46,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "19:50",
+          "venue": "Parma Park Church of God",
+          "home": 37,
+          "away": 38,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 10,
+          "away": 15,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 23,
+          "away": 24,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "20:15",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 30,
+          "away": 31,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 40,
+          "away": 43,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 1,
+          "away": 2,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 29,
+          "away": 32,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 22,
+          "away": 25,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 41,
+          "away": 42,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 11,
+          "away": 14,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "21:10",
+          "venue": "Parma Park Church of God",
+          "home": 28,
+          "away": 33,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 18,
+          "away": 16,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 12,
+          "away": 13,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-02-26",
+          "time": "21:40",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 36,
+          "away": 34,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 39,
+          "away": 42,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 9,
+          "away": 16,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 28,
+          "away": 31,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 4,
+          "away": 5,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 20,
+          "away": 25,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 45,
+          "away": 52,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 48,
+          "away": 49,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 17,
+          "away": 15,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 29,
+          "away": 30,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 2,
+          "away": 7,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 35,
+          "away": 33,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 47,
+          "away": 50,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "19:50",
+          "venue": "Parma Park Church of God",
+          "home": 27,
+          "away": 34,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 11,
+          "away": 12,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 21,
+          "away": 24,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "20:15",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 36,
+          "away": 32,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 46,
+          "away": 51,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 18,
+          "away": 14,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 1,
+          "away": 8,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 3,
+          "away": 6,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 40,
+          "away": 41,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 19,
+          "away": 26,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "21:10",
+          "venue": "Parma Park Church of God",
+          "home": 37,
+          "away": 44,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 10,
+          "away": 13,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 22,
+          "away": 23,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-05",
+          "time": "21:40",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 38,
+          "away": 43,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 39,
+          "away": 40,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 46,
+          "away": 49,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 28,
+          "away": 29,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 2,
+          "away": 5,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 18,
+          "away": 12,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 52,
+          "away": 50,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 16,
+          "away": 14,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 51,
+          "away": 45,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 33,
+          "away": 27,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 8,
+          "away": 6,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 38,
+          "away": 41,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 47,
+          "away": 48,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "19:50",
+          "venue": "Parma Park Church of God",
+          "home": 43,
+          "away": 37,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 10,
+          "away": 11,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 26,
+          "away": 24,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "20:15",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 44,
+          "away": 42,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 17,
+          "away": 13,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 21,
+          "away": 22,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 3,
+          "away": 4,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 7,
+          "away": 1,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 34,
+          "away": 32,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 15,
+          "away": 9,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "21:10",
+          "venue": "Parma Park Church of God",
+          "home": 35,
+          "away": 31,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 25,
+          "away": 19,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 20,
+          "away": 23,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-12",
+          "time": "21:40",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 36,
+          "away": 30,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 7,
+          "away": 5,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 8,
+          "away": 4,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 15,
+          "away": 13,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 26,
+          "away": 22,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 46,
+          "away": 47,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 45,
+          "away": 50,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 44,
+          "away": 40,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 2,
+          "away": 3,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 16,
+          "away": 12,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 9,
+          "away": 14,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 34,
+          "away": 30,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 51,
+          "away": 49,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "19:50",
+          "venue": "Parma Park Church of God",
+          "home": 27,
+          "away": 32,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 17,
+          "away": 11,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 19,
+          "away": 24,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "19:50",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 36,
+          "away": 28,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 38,
+          "away": 39,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 1,
+          "away": 6,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 35,
+          "away": 29,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 20,
+          "away": 21,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 43,
+          "away": 41,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 52,
+          "away": 48,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "21:10",
+          "venue": "Parma Park Church of God",
+          "home": 37,
+          "away": 42,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 18,
+          "away": 10,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 25,
+          "away": 23,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-03-19",
+          "time": "21:10",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 33,
+          "away": 31,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 43,
+          "away": 39,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 23,
+          "away": 19,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 44,
+          "away": 38,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 13,
+          "away": 9,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 6,
+          "away": 4,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 50,
+          "away": 48,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "18:30",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 31,
+          "away": 27,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 42,
+          "away": 40,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 51,
+          "away": 47,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 33,
+          "away": 29,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 14,
+          "away": 12,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 7,
+          "away": 3,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 52,
+          "away": 46,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "19:50",
+          "venue": "Parma Park Church of God",
+          "home": 41,
+          "away": 37,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 16,
+          "away": 10,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 25,
+          "away": 21,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "19:50",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 27,
+          "away": 36,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 49,
+          "away": 45,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 24,
+          "away": 22,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 32,
+          "away": 30,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 15,
+          "away": 11,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 5,
+          "away": 1,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 8,
+          "away": 2,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "21:10",
+          "venue": "Parma Park Church of God",
+          "home": 34,
+          "away": 28,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 17,
+          "away": 18,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 26,
+          "away": 20,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-03-26",
+          "time": "21:10",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 35,
+          "away": 36,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 41,
+          "away": 39,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 13,
+          "away": 11,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 14,
+          "away": 10,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 21,
+          "away": 19,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 6,
+          "away": 2,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 50,
+          "away": 46,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 43,
+          "away": 44,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 51,
+          "away": 52,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 23,
+          "away": 21,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 19,
+          "away": 22,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 5,
+          "away": 3,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 49,
+          "away": 47,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "19:50",
+          "venue": "Parma Park Church of God",
+          "home": 37,
+          "away": 40,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "19:00",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 16,
+          "away": 17,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 15,
+          "away": 18,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 45,
+          "away": 48,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 25,
+          "away": 26,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 24,
+          "away": 20,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 1,
+          "away": 4,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 7,
+          "away": 8,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "21:10",
+          "venue": "Parma Park Church of God",
+          "home": 42,
+          "away": 38,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-02",
+          "time": "20:30",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 9,
+          "away": 12,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 5,
+          "away": 8,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 6,
+          "away": 7,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 13,
+          "away": 18,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 24,
+          "away": 25,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 23,
+          "away": 26,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 50,
+          "away": 51,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "18:30",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 30,
+          "away": 28,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 39,
+          "away": 37,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 4,
+          "away": 2,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 33,
+          "away": 34,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 14,
+          "away": 17,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 42,
+          "away": 43,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 47,
+          "away": 45,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "19:50",
+          "venue": "Parma Park Church of God",
+          "home": 48,
+          "away": 46,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 11,
+          "away": 9,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 20,
+          "away": 22,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "19:50",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 31,
+          "away": 36,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 40,
+          "away": 38,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 3,
+          "away": 1,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 29,
+          "away": 27,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 15,
+          "away": 16,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 41,
+          "away": 44,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 21,
+          "away": 19,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "21:10",
+          "venue": "Parma Park Church of God",
+          "home": 49,
+          "away": 52,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 12,
+          "away": 10,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 22,
+          "away": 20,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-09",
+          "time": "21:10",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 32,
+          "away": 35,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 23,
+          "away": 24,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 45,
+          "away": 46,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 31,
+          "away": 29,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 5,
+          "away": 6,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 34,
+          "away": 35,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 19,
+          "away": 20,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 40,
+          "away": 43,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 47,
+          "away": 52,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 22,
+          "away": 25,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 3,
+          "away": 8,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 41,
+          "away": 42,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 48,
+          "away": 51,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "19:50",
+          "venue": "Parma Park Church of God",
+          "home": 27,
+          "away": 30,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 9,
+          "away": 10,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "20:15",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 13,
+          "away": 16,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "19:00",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 33,
+          "away": 36,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 39,
+          "away": 44,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 12,
+          "away": 17,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 1,
+          "away": 2,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 4,
+          "away": 7,
+          "phase": "regular",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 21,
+          "away": 26,
+          "phase": "regular",
+          "wins": [
+            4,
+            0
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 49,
+          "away": 50,
+          "phase": "regular",
+          "wins": [
+            0,
+            4
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "21:10",
+          "venue": "Parma Park Church of God",
+          "home": 37,
+          "away": 38,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 11,
+          "away": 18,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "21:35",
+          "venue": "Royal Redeemer Lutheran Church",
+          "home": 14,
+          "away": 15,
+          "phase": "regular",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-16",
+          "time": "20:30",
+          "venue": "North Olmsted Evangelical Friends Church",
+          "home": 32,
+          "away": 28,
+          "phase": "regular",
+          "wins": [
+            2,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-23",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 20,
+          "away": 21,
+          "phase": "semifinal",
+          "wins": [
+            3,
+            0
+          ]
+        },
+        {
+          "date": "2026-04-23",
+          "time": "18:30",
+          "venue": "Cross of Hope Church",
+          "home": 23,
+          "away": 25,
+          "phase": "semifinal",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-23",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 29,
+          "away": 35,
+          "phase": "semifinal",
+          "wins": [
+            3,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-23",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 30,
+          "away": 28,
+          "phase": "semifinal",
+          "wins": [
+            0,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-23",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 10,
+          "away": 18,
+          "phase": "semifinal",
+          "wins": [
+            0,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-23",
+          "time": "18:30",
+          "venue": "Christ Church",
+          "home": 13,
+          "away": 9,
+          "phase": "semifinal",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-23",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 39,
+          "away": 44,
+          "phase": "semifinal",
+          "wins": [
+            3,
+            0
+          ]
+        },
+        {
+          "date": "2026-04-23",
+          "time": "19:50",
+          "venue": "Cross of Hope Church",
+          "home": 37,
+          "away": 40,
+          "phase": "semifinal",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-23",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 3,
+          "away": 7,
+          "phase": "semifinal",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-23",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 4,
+          "away": 1,
+          "phase": "semifinal",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-23",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 50,
+          "away": 51,
+          "phase": "semifinal",
+          "wins": [
+            0,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-23",
+          "time": "19:50",
+          "venue": "Christ Church",
+          "home": 46,
+          "away": 48,
+          "phase": "semifinal",
+          "wins": [
+            3,
+            2
+          ]
+        },
+        {
+          "date": "2026-04-23",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 39,
+          "away": 40,
+          "phase": "semifinal",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-23",
+          "time": "21:10",
+          "venue": "Cross of Hope Church",
+          "home": 20,
+          "away": 25,
+          "phase": "semifinal",
+          "wins": [
+            3,
+            0
+          ]
+        },
+        {
+          "date": "2026-04-23",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 36,
+          "away": 28,
+          "phase": "semifinal",
+          "wins": [
+            3,
+            0
+          ]
+        },
+        {
+          "date": "2026-04-23",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 32,
+          "away": 29,
+          "phase": "semifinal",
+          "wins": [
+            3,
+            0
+          ]
+        },
+        {
+          "date": "2026-04-23",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 15,
+          "away": 18,
+          "phase": "semifinal",
+          "wins": [
+            2,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-23",
+          "time": "21:10",
+          "venue": "Christ Church",
+          "home": 17,
+          "away": 9,
+          "phase": "semifinal",
+          "wins": [
+            2,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-30",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 9,
+          "away": 18,
+          "phase": "final",
+          "wins": [
+            3,
+            1
+          ]
+        },
+        {
+          "date": "2026-04-30",
+          "time": "18:30",
+          "venue": "Grace Church",
+          "home": 36,
+          "away": 32,
+          "phase": "final",
+          "wins": [
+            1,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-30",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 3,
+          "away": 4,
+          "phase": "final",
+          "wins": [
+            3,
+            0
+          ]
+        },
+        {
+          "date": "2026-04-30",
+          "time": "19:50",
+          "venue": "Grace Church",
+          "home": 46,
+          "away": 51,
+          "phase": "final",
+          "wins": [
+            0,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-30",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 9,
+          "away": 20,
+          "phase": "final",
+          "wins": [
+            2,
+            3
+          ]
+        },
+        {
+          "date": "2026-04-30",
+          "time": "21:10",
+          "venue": "Grace Church",
+          "home": 32,
+          "away": 39,
+          "phase": "final",
+          "wins": [
+            1,
+            3
+          ]
+        }
+      ]
+    }
+  },
+  "champions": {
+    "2023": {
+      "uBB": "Serves You Right",
+      "BB": "The Islanders",
+      "B1": "United for Christ",
+      "B2": "Setting Stones",
+      "C": "Fox"
+    },
+    "2024": {
+      "uBB": "Fox",
+      "BB": "Lights Out",
+      "B1": "Block and Roll",
+      "B2": "Islanders",
+      "C": "Death Volley"
+    },
+    "2025": {
+      "uBB": "Spike It Like It’s Hot",
+      "BB": "Empire Spikes Back",
+      "B1": "Set It Up",
+      "B2": "Serves You Right",
+      "C+": "Ascensioon",
+      "C": "Gospel Guardians"
+    },
+    "2026": {
+      "uBB": "Don't Dink and Dive",
+      "BB1": "Notorious D.I.G.",
+      "BB2": "One Hit Wonders",
+      "B1": "Acing I.T.",
+      "B2": "Serves You Right",
+      "C+": "Pleasant Valley Church"
+    }
+  }
 }
