@@ -6,6 +6,7 @@
 # Modified Date: 2026-12-31
 # Changelog: 1.0.0 - Random port, browser launch and persistent local draft.
 import argparse
+import importlib.util
 import json
 import mimetypes
 import os
@@ -18,10 +19,16 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DRAFT = Path.home() / ".volleyball" / "season-draft.json"
 API = "/__volleyball/draft"
+PUBLISH = "/__volleyball/publish"
 LIMIT = 16 * 1024 * 1024
+
+_spec = importlib.util.spec_from_file_location("publish", ROOT / "scripts" / "publish.py")
+publisher = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(publisher)
 
 def create_server(draft=DRAFT):
     lock = threading.Lock()
+    publishing = threading.Lock()
     class Handler(SimpleHTTPRequestHandler):
         def __init__(self, *args, **kwargs):
             super().__init__(*args, directory=str(ROOT), **kwargs)
@@ -79,6 +86,28 @@ def create_server(draft=DRAFT):
             finally:
                 if temp is not None:
                     temp.unlink(missing_ok=True)
+        def do_POST(self):
+            if self.path != PUBLISH or not self.authorized():
+                return self.reply(403, {"error": "Local editor only"})
+            try:
+                length = int(self.headers.get("Content-Length", "-1"))
+                if not 0 < length <= 1024 or self.headers.get_content_type() != "application/json":
+                    return self.reply(400, {"error": "Invalid request"})
+                token = json.loads(self.rfile.read(length)).get("token")
+            except (ValueError, AttributeError):
+                return self.reply(400, {"error": "Invalid request"})
+            if not publishing.acquire(blocking=False):
+                return self.reply(409, {"error": "A publish is already running"})
+            try:
+                if token is None:
+                    return self.reply(200, publisher.preview(ROOT, draft))
+                return self.reply(200, publisher.publish(ROOT, draft, token))
+            except publisher.PublishError as error:
+                return self.reply(400, {"error": str(error)})
+            except (OSError, ValueError, KeyError) as error:
+                return self.reply(500, {"error": f"Publish failed: {error}"})
+            finally:
+                publishing.release()
         def do_DELETE(self):
             if self.path != API or not self.authorized():
                 return self.reply(403, {"error": "Local editor only"})

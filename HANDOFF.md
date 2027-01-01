@@ -4,30 +4,21 @@ Updated 2027-01-01 Eastern
 
 ## State
 
-Version 0.1.32. Node tests (36) and Python tests (3) pass; ESLint and ruff clean.
-**Nothing since v0.1.4 is committed, pushed or uploaded.** The live site is still v0.1.4.
-
-Added since v0.1.4 (detail in `CHANGELOG.md`): next-game countdown, captains and
-rosters with (M)/(F), sub finder with sortable, filterable lists, default Division B #1 and
-team #32, 2026 history and past champions, refresh keeps the page, workbook
-importer for 2027, drive-time ordering with driving miles.
+See `CHANGELOG.md` for the current version. Publishing from the local Data page
+works (first real run: 0.1.36 on 2027-01-01). Committed and pushed up to 0.1.32;
+later work may still be uncommitted, so check `git status`.
 
 ## Next
 
-- Create the `jasr.me/vb-grace` redirect; the site already links to it.
-1. Remove the test games from the local draft (below) before using Export.
-2. Check the venue mileage against local knowledge.
-3. Commit, then upload `deploy/volleyball/` to jasr.me/volleyball/.
+1. Restart the local editor and Publish, so visitors get 0.1.39 or later (the server kept a
+   stale compressed page; see CHANGELOG 0.1.39). The test game is already removed.
+2. Commit.
+3. Check the venue mileage against local knowledge.
 4. When the 2027 schedule arrives: `uv run --with openpyxl python scripts/import-workbook.py file.xlsx --check`, then run without `--check`.
 
-## Local test data
-
 The local draft `~/.volleyball/season-draft.json` overrides `data/season.json` in
-the local editor and currently holds 2026 games shifted to 2027 as test data.
-`season-draft.before-test.json` beside it is the backup. It is older than the
-2027 team names and captains, so restoring it brings back the old labels.
-Deleting only the matches whose id starts with `test-` (and setting
-`rules.scheduleComplete` to false) keeps the newer labels.
+the local editor. Its 2026 test games were removed on 2027-01-01; a copy with
+them is `season-draft.with-test-games.json` beside it.
 
 ## Rules
 
@@ -39,6 +30,8 @@ Deleting only the matches whose id starts with `test-` (and setting
 - `deploy/volleyball/docs/` is for files uploaded by hand. It is public once uploaded.
 
 ## Commands
+
+- Publish: **Publish to jasr.me** on the local Data page (`scripts/publish.py`).
 
 - Local editor: `python scripts/launch-local.py`
 - Public preview: `python -m http.server 8000 --bind 127.0.0.1 --directory deploy/volleyball`

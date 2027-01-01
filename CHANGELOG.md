@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.1.40 — 2027-01-01
+- Publish league data: other league data changed.
+
+## 0.1.39 — 2027-01-01
+- Fix Publish leaving visitors on the old page: uploaded files now carry the current date.
+
+## 0.1.38 — 2027-01-01
+- Publish league data: games removed.
+
+## 0.1.37 — 2027-01-01
+- Fix the live site showing old styles after a publish: script and style addresses now carry a fingerprint.
+
+## 0.1.36 — 2027-01-01
+- Publish league data: games added.
+
+## 0.1.35 — 2027-01-01
+- Add a Publish button to the local Data page: saves the data, rebuilds, tests and uploads the site files.
+
+## 0.1.34 — 2027-01-01
+- Ask for confirmation before removing a sub.
+
+## 0.1.33 — 2027-01-01
+- Add a Dark mode switch, remembered in each browser; follows the device setting until used.
+
 ## 0.1.32 — 2027-01-01
 - Add `deploy/volleyball/docs/` for team review files; git ignores everything in it except `.gitkeep`.
 

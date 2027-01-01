@@ -1,6 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync,readdirSync} from 'node:fs';
+import {createHash} from 'node:crypto';
 import {publicSeason} from '../scripts/public-season.mjs';
 const root=new URL('../',import.meta.url);
 const read=p=>readFileSync(new URL(p,root),'utf8');
@@ -10,7 +11,7 @@ test('public export drops private properties and raw snapshots',()=>{
 });
 test('deploy folder is a read-only shell with relative assets and fresh baseline data',()=>{
  assert.deepEqual(readdirSync(new URL('deploy/volleyball/',root)).filter(x=>x!=='docs').sort(),['app.js','data','engine.js','index.html','styles.css']);
- const html=read('deploy/volleyball/index.html');assert.ok(html.includes('data-mode="public"'));assert.ok(!html.includes('data-view="data"'));assert.ok(html.includes('src="./app.js"'));
+ const html=read('deploy/volleyball/index.html');assert.ok(html.includes('data-mode="public"'));assert.ok(!html.includes('data-view="data"'));assert.ok(html.includes('src="./app.js?v='));
  const {_header,...published}=JSON.parse(read('deploy/volleyball/data/season.json'));assert.equal(_header['File Name'],'volleyball/data/season.json');assert.deepEqual(published,publicSeason(JSON.parse(read('data/season.json'))));
  assert.ok(read('deploy/volleyball/app.js').includes("if(publicMode)throw Error('Public dashboard is read-only')"));
 });
@@ -85,4 +86,18 @@ test('public export keeps the captain gender',()=>{
 test('public export keeps venue driving miles',()=>{
  const s=JSON.parse(read('data/season.json'));s.venues=[{name:'A',address:'1 Main',miles:{B:2.5},minutes:{B:7},contact:'private'}];
  assert.deepEqual(publicSeason(s).venues,[{name:'A',address:'1 Main',miles:{B:2.5},minutes:{B:7}}]);
+});
+test('dark mode switch is published and applied before the page paints',()=>{
+ const html=read('deploy/volleyball/index.html');
+ assert.match(html,/<input type="checkbox" role="switch" id="theme">/);
+ assert.ok(html.indexOf('volleyball-theme')<html.indexOf('styles.css'));
+ assert.ok(read('deploy/volleyball/app.js').includes("setItem('volleyball-theme'"));
+ assert.ok(read('deploy/volleyball/styles.css').includes(':root[data-theme=dark]'));
+});
+test('asset addresses carry a fingerprint, so a cached old copy is never used',()=>{
+ const stamp=f=>createHash('sha256').update(read('deploy/volleyball/'+f)).digest('hex').slice(0,8);
+ const html=read('deploy/volleyball/index.html');
+ assert.ok(html.includes('href="./styles.css?v='+stamp('styles.css')+'"'));
+ assert.ok(html.includes('src="./app.js?v='+stamp('app.js')+'"'));
+ assert.ok(read('deploy/volleyball/app.js').includes("'./engine.js?v="+stamp('engine.js')+"'"));
 });

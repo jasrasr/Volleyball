@@ -1,6 +1,6 @@
 # Volleyball 2027
 
-Season tracker for 54 teams across seven divisions, with equal presentation for every team. Version 0.1.32 is a standalone, responsive, dependency-free web application suitable for shared hosting or GitHub Pages.
+Season tracker for 54 teams across seven divisions, with equal presentation for every team. Version 0.1.40 is a standalone, responsive, dependency-free web application suitable for shared hosting or GitHub Pages.
 
 ## Dashboard column guide
 
@@ -49,6 +49,15 @@ node scripts/build-public.mjs
 
 The address records the page, division and team, so refreshing or bookmarking returns to the same view.
 
+The **Dark mode** switch in the header is remembered in each browser. Until it is used, the page follows the device setting.
+
+## Publish changes
+
+1. Run `python scripts/launch-local.py` and make your changes.
+2. On the **Data** page, click **Publish to jasr.me**, review the list and confirm.
+
+Publish saves your draft to `data/season.json`, rebuilds `deploy/volleyball/`, runs the tests and uploads the five site files over SSH. When the data changed, it also bumps the version, changelog and file history. It refuses while test games are in the draft, and it never deletes anything on the server or touches `docs/`. It needs Node, and key login for the `hostinger` SSH alias. Commit afterwards to keep GitHub current; the repository is public.
+
 ## Run locally
 
 From this directory:
@@ -64,7 +73,7 @@ The launcher binds to loopback and selects a free port automatically, prints the
 1. Choose the division. In Schedule & results, add the official fixtures with date, time, venue and teams.
 2. Mark a fixture completed to enter each game score. The regular-season night must have four games. A playoff series ends immediately when one side wins three.
 3. Choose Data and check **Complete regular-season schedule verified** only after all remaining fixtures across the league are entered.
-4. After each weekly results update, save a snapshot. Export season JSON and replace `data/season.json` in the repository with the reviewed export. This publishes shared data on the next deployment.
+4. After each weekly results update, save a snapshot. Then use **Publish** (above). Export season JSON is still there for backups and moving data between computers.
 5. Drafts saved by the launcher persist in `~/.volleyball/season-draft.json` across random ports. Existing fixed-port browser drafts must be exported from the old browser session and imported once into the new editor; after a new shared dataset is published, export any outstanding edits before resetting local changes. Import/export supports transferring data between devices.
 
 The Data page is a local editing utility, not an authenticated multi-user admin system. Public viewers can change their own browser copy but cannot change the repository. No public upload endpoint or secrets are included.

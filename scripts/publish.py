@@ -1,0 +1,192 @@
+"""Publish the local draft: save data, rebuild, check and upload the site files.
+
+Used by the Publish button in the local editor. Only SITE_FILES are replaced on
+the server; nothing is deleted, so hand-uploaded folders there are left alone.
+"""
+import hashlib
+import io
+import json
+import re
+import subprocess
+import tarfile
+import time
+from datetime import date
+from pathlib import Path
+
+HOST = "hostinger"  # alias in ~/.ssh/config; key login only
+REMOTE = "domains/jasr.me/public_html/volleyball"
+URL = "https://jasr.me/volleyball/"
+SITE_FILES = ("index.html", "app.js", "engine.js", "styles.css", "data/season.json")
+TRACKED = ("data/season.json", "index.html", "README.md", "CHANGELOG.md", "scripts/build-public.mjs")
+
+
+class PublishError(Exception):
+    pass
+
+
+def command(args, root, stdin=None):
+    try:
+        done = subprocess.run(args, cwd=root, input=stdin, capture_output=True, timeout=180, check=False)
+    except (OSError, subprocess.TimeoutExpired) as error:
+        raise PublishError(f"Could not run {args[0]}: {error}") from error
+    if done.returncode:
+        detail = (done.stderr or done.stdout).decode("utf-8", "replace").strip()
+        raise PublishError(f"{args[0]} failed: {detail[-600:]}")
+    return done.stdout.decode("utf-8", "replace")
+
+
+def check_season(root, season):
+    script = ("import('./engine.mjs').then(async m=>{let t='';for await(const c of process.stdin)t+=c;"
+              "m.validate(JSON.parse(t))}).catch(e=>{console.error(e.message);process.exit(1)})")
+    command(["node", "-e", script], root, json.dumps(season).encode())
+
+
+def build_and_test(root):
+    command(["node", "scripts/build-public.mjs"], root)
+    command(["node", "--test", "tests/engine.test.mjs", "tests/public.test.mjs"], root)
+
+
+def candidate(root, draft):
+    """Return (published data, data to publish)."""
+    base = json.loads((root / "data/season.json").read_bytes())
+    season = json.loads(Path(draft).read_text(encoding="utf-8")) if Path(draft).exists() else dict(base)
+    # These come from imports and scripts, so an older draft must not undo them.
+    for key in ("history", "champions"):
+        if key in base:
+            season[key] = base[key]
+    venues = {venue["name"]: venue for venue in base["venues"]}
+    season["venues"] = [{**venue, **venues.get(venue["name"], {})} for venue in season["venues"]]
+    return base, season
+
+
+def changes(base, season):
+    lines = []
+    old_teams = {team["id"]: team for team in base["teams"]}
+    for team in season["teams"]:
+        if team != old_teams.get(team["id"]):
+            lines.append(f"Team changed: #{team['id']} {team['name']}")
+
+    def subs(data):
+        return {f"{p['name']} ({p['division']}{', ' + p['gender'] if p.get('gender') else ''})" for p in data.get("subs", [])}
+
+    lines += [f"Sub added: {p}" for p in sorted(subs(season) - subs(base))]
+    lines += [f"Sub removed: {p}" for p in sorted(subs(base) - subs(season))]
+    old = {m["id"]: m for m in base["matches"]}
+    new = {m["id"]: m for m in season["matches"]}
+    for label, count in (("added", len(new.keys() - old.keys())),
+                         ("removed", len(old.keys() - new.keys())),
+                         ("changed", sum(old[k] != new[k] for k in old.keys() & new.keys()))):
+        if count:
+            lines.append(f"Games {label}: {count}")
+    if base["rules"].get("scheduleComplete") != season["rules"].get("scheduleComplete"):
+        lines.append(f"Schedule verified: {'yes' if season['rules'].get('scheduleComplete') else 'no'}")
+    if not lines and base != season:
+        lines.append("Other league data changed")
+    return lines
+
+
+def preview(root, draft, validate=check_season):
+    base, season = candidate(root, draft)
+    problems = []
+    tests = sum(str(m.get("id", "")).startswith("test-") for m in season["matches"])
+    if tests:
+        problems.append(f"{tests} test games are still in your draft. Remove them before publishing.")
+    else:
+        validate(root, season)
+    token = hashlib.sha256(json.dumps([base, season], sort_keys=True).encode()).hexdigest()
+    return {"token": token, "changes": changes(base, season), "problems": problems,
+            "files": list(SITE_FILES), "target": URL}
+
+
+def version(root):
+    found = re.search(r"^## (\d+\.\d+\.\d+)", (root / "CHANGELOG.md").read_text(encoding="utf-8"), re.MULTILINE)
+    return found.group(1)
+
+
+def replace(path, pattern, repl):
+    text, count = re.subn(pattern, repl, path.read_bytes().decode("utf-8"), count=1, flags=re.MULTILINE)
+    if not count:
+        raise PublishError(f"Could not update the version in {path.name}")
+    path.write_bytes(text.encode("utf-8"))
+
+
+def bump(root, lines):
+    """Record a data publish the same way as any other release."""
+    old = version(root)
+    major, minor, patch = old.split(".")
+    new = f"{major}.{minor}.{int(patch) + 1}"
+    today = date.today().isoformat()
+    # Counts only: names do not belong in the changelog.
+    kinds = {}
+    for line in lines:
+        kind = line.split(":")[0].lower()
+        kinds[kind] = kinds.get(kind, 0) + 1
+    summary = ", ".join(f"{kind} ({count})" if count > 1 else kind for kind, count in kinds.items())
+    nl = "\r\n" if b"\r\n" in (root / "CHANGELOG.md").read_bytes() else "\n"
+    replace(root / "CHANGELOG.md", rf"^## {re.escape(old)}", f"## {new} — {today}{nl}- Publish league data: {summary}.{nl}{nl}## {old}")
+    replace(root / "index.html", rf"v{re.escape(old)} · Updated \d{{4}}-\d\d-\d\d", f"v{new} · Updated {today}")
+    replace(root / "README.md", rf"Version {re.escape(old)}", f"Version {new}")
+    for name in ("index.html", "data/season.json"):
+        replace(root / "scripts/build-public.mjs", rf"^( '{re.escape(name)}':\[.*?)(\],?\r?)$",
+                lambda m: f"{m[1]},['{today}','Publish league data for {new}.']{m[2]}")
+    return new
+
+
+def remote_script():
+    files = " ".join(SITE_FILES)
+    return (f"set -e; cd '{REMOTE}'; t=$(mktemp -d .publish.XXXXXX); trap 'rm -rf \"$t\"' EXIT; "
+            f"tar -xf - -C \"$t\"; mkdir -p data; for f in {files}; do mv -f \"$t/$f\" \"$f\"; done; "
+            f"sha256sum {files}")
+
+
+def site_archive(root):
+    """Return a tar of the site files and the checksum expected for each."""
+    folder = root / "deploy" / "volleyball"
+    buffer = io.BytesIO()
+    expected = {}
+    # The web server rebuilds its compressed copy only when a file's date changes.
+    now = int(time.time())
+    with tarfile.open(fileobj=buffer, mode="w") as archive:
+        for name in SITE_FILES:
+            data = (folder / name).read_bytes()
+            expected[name] = hashlib.sha256(data).hexdigest()
+            info = tarfile.TarInfo(name)
+            info.size, info.mode, info.mtime = len(data), 0o644, now
+            archive.addfile(info, io.BytesIO(data))
+    return buffer.getvalue(), expected
+
+
+def upload_files(root):
+    archive, expected = site_archive(root)
+    output = command(["ssh", "-o", "BatchMode=yes", "-o", "ConnectTimeout=20", HOST, remote_script()], root, archive)
+    actual = {line.split()[1].lstrip("*"): line.split()[0] for line in output.splitlines() if line.strip()}
+    if actual != expected:
+        raise PublishError("The files on the server do not match the local build. Publish again.")
+
+
+def publish(root, draft, token, run=build_and_test, upload=upload_files, validate=check_season):
+    result = preview(root, draft, validate)
+    if result["problems"]:
+        raise PublishError(result["problems"][0])
+    if result["token"] != token:
+        raise PublishError("The data changed after you reviewed it. Click Publish again.")
+    base, season = candidate(root, draft)
+    original = {name: (root / name).read_bytes() for name in TRACKED}
+    try:
+        if season != base:
+            text = json.dumps(season, indent=2, ensure_ascii=False) + "\n"
+            if b"\r\n" in original["data/season.json"]:
+                text = text.replace("\n", "\r\n")
+            (root / "data/season.json").write_bytes(text.encode("utf-8"))
+            bump(root, result["changes"])
+        run(root)
+    except Exception:
+        for name, data in original.items():
+            (root / name).write_bytes(data)
+        run(root)
+        raise
+    try:
+        upload(root)
+    except PublishError as error:
+        raise PublishError(f"Saved and rebuilt, but the upload failed. Click Publish again. {error}") from error
+    return {"version": version(root), "target": URL}

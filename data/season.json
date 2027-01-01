@@ -1923,7 +1923,3327 @@
     }
   ],
   "matches": [],
-  "snapshots": [],
+  "snapshots": [
+    {
+      "date": "2027-01-01T07:41:01.158Z",
+      "divisions": [
+        {
+          "id": "uBB",
+          "standings": [
+            {
+              "id": 1,
+              "name": "Order on the Court",
+              "division": "uBB",
+              "nameNeedsVerification": false,
+              "captain": "Rachel F.",
+              "players": [
+                {
+                  "name": "Chris F.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Rachel F.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Bradley L.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Mike P.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Roman T.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Eli V.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 2,
+              "name": "Court Jesters",
+              "division": "uBB",
+              "nameNeedsVerification": false,
+              "captain": "Grace L.",
+              "players": [
+                {
+                  "name": "Tony B.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Evan H.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Grace L.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Andrew O.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Phillip S.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Xavior S.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 3,
+              "name": "The God Squad",
+              "division": "uBB",
+              "nameNeedsVerification": false,
+              "captain": "Pasha H.",
+              "players": [
+                {
+                  "name": "Nora C.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Pasha H.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Logan M.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Alex S.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Tony S.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Steven Y.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 4,
+              "name": "Please Dink Responsibly",
+              "division": "uBB",
+              "nameNeedsVerification": false,
+              "captain": "Jeff P.",
+              "players": [
+                {
+                  "name": "Logan B.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Maksym I.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Tim K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Jeff P.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Anton S.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Winnie W.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 5,
+              "name": "At your Service",
+              "division": "uBB",
+              "nameNeedsVerification": false,
+              "captain": "Jake P.",
+              "players": [
+                {
+                  "name": "Alanna B.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Dominic G.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Daria I.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Medo J.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Jake P.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Mark P.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 6,
+              "name": "Kill Shot",
+              "division": "uBB",
+              "nameNeedsVerification": false,
+              "captain": "Nathan W.",
+              "players": [
+                {
+                  "name": "Dominic F.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Jaime I.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Kelly R.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Grace N.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Eli W.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Nathan W.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 7,
+              "name": "Pancake Party!",
+              "division": "uBB",
+              "nameNeedsVerification": false,
+              "captain": "Jayme P.",
+              "players": [
+                {
+                  "name": "Sebastian F.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Jared M.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Michael P.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Jayme P.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Adam R.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Victoria R.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 8,
+              "name": "The A Team",
+              "division": "uBB",
+              "nameNeedsVerification": false,
+              "captain": "Anna K.",
+              "players": [
+                {
+                  "name": "Roman B.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Ryan J.",
+                  "gender": "M"
+                },
+                {
+                  "name": "John K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Anna K.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Mark N.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Joshua S.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            }
+          ],
+          "forecast": {
+            "mode": "baseline",
+            "iterations": 0,
+            "teams": [
+              {
+                "id": 1,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 2,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 3,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 4,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 5,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 6,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 7,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 8,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "BB #1",
+          "standings": [
+            {
+              "id": 9,
+              "name": "Notorious D.I.G.",
+              "division": "BB #1",
+              "nameNeedsVerification": false,
+              "captain": "Brandon B.",
+              "players": [
+                {
+                  "name": "Adam B.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Brandon B.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Jeanette H.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Sam H.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Diane J.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Wesley W.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Karen W.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 10,
+              "name": "Empire Spikes Back",
+              "division": "BB #1",
+              "nameNeedsVerification": false,
+              "captain": "Jeff H.",
+              "players": [
+                {
+                  "name": "Fabrice D.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Brenna H.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Jeff H.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Daniel L.",
+                  "gender": "M"
+                },
+                {
+                  "name": "David L.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Ana M.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Edmundo S.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 11,
+              "name": "Sonic Boom",
+              "division": "BB #1",
+              "nameNeedsVerification": false,
+              "captain": "Kristina Z.",
+              "players": [
+                {
+                  "name": "Liz D.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Maksim H.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Serhii K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Mike L.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Viktor L.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Haley M.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Kristina Z.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 12,
+              "name": "Defying Gravity",
+              "division": "BB #1",
+              "nameNeedsVerification": false,
+              "captain": "Leah J.",
+              "players": [
+                {
+                  "name": "Kevin C.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Jim D.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Leah J.",
+                  "gender": "F"
+                },
+                {
+                  "name": "David K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Brad T.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Amanda Z.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Bria Z.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 13,
+              "name": "Crossfires",
+              "division": "BB #1",
+              "nameNeedsVerification": false,
+              "captain": "Jon Z.",
+              "players": [
+                {
+                  "name": "Nicole C.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Ella D.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Terry J.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Melanie R.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Chip S.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Orlando V.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Jon Z.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 14,
+              "name": "Lights Out",
+              "division": "BB #1",
+              "nameNeedsVerification": false,
+              "captain": "Shawn W.",
+              "players": [
+                {
+                  "name": "Dylan B.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Daniel B.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Riley F.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Khloe M.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Benjamin W.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Shawn W.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Audrey Y.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 15,
+              "name": "Mission: Unblockable",
+              "division": "BB #1",
+              "nameNeedsVerification": false,
+              "captain": "Brandon B. Jr.",
+              "players": [
+                {
+                  "name": "Alison A.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Jessica A.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Brandon B. Jr.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Ben C.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Andrew E.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Nick R.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Sydney S.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 16,
+              "name": "EZ Pass",
+              "division": "BB #1",
+              "nameNeedsVerification": false,
+              "captain": "Johnny M.",
+              "players": [
+                {
+                  "name": "Jenna K.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Jerry K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Joseph L.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Johnny M.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Rylie M.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Melena Q.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Eliot T.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 17,
+              "name": "Setting Ducks",
+              "division": "BB #1",
+              "nameNeedsVerification": false,
+              "captain": "Shannon M.",
+              "players": [
+                {
+                  "name": "Kyle B.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Nathan B.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Nick B.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Jackson G.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Lexi M.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Shannon M.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Andreea N.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 18,
+              "name": "Block Party",
+              "division": "BB #1",
+              "nameNeedsVerification": false,
+              "captain": "Ben C.",
+              "players": [
+                {
+                  "name": "Shannon B.",
+                  "gender": "F"
+                },
+                {
+                  "name": "David C.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Ben C.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Logan D.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Scott D.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Gianna L.",
+                  "gender": "F"
+                },
+                {
+                  "name": "John N.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            }
+          ],
+          "forecast": {
+            "mode": "baseline",
+            "iterations": 0,
+            "teams": [
+              {
+                "id": 9,
+                "placements": [
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1
+                ],
+                "playoff": 0.5,
+                "expected": 5.5
+              },
+              {
+                "id": 10,
+                "placements": [
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1
+                ],
+                "playoff": 0.5,
+                "expected": 5.5
+              },
+              {
+                "id": 11,
+                "placements": [
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1
+                ],
+                "playoff": 0.5,
+                "expected": 5.5
+              },
+              {
+                "id": 12,
+                "placements": [
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1
+                ],
+                "playoff": 0.5,
+                "expected": 5.5
+              },
+              {
+                "id": 13,
+                "placements": [
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1
+                ],
+                "playoff": 0.5,
+                "expected": 5.5
+              },
+              {
+                "id": 14,
+                "placements": [
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1
+                ],
+                "playoff": 0.5,
+                "expected": 5.5
+              },
+              {
+                "id": 15,
+                "placements": [
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1
+                ],
+                "playoff": 0.5,
+                "expected": 5.5
+              },
+              {
+                "id": 16,
+                "placements": [
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1
+                ],
+                "playoff": 0.5,
+                "expected": 5.5
+              },
+              {
+                "id": 17,
+                "placements": [
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1
+                ],
+                "playoff": 0.5,
+                "expected": 5.5
+              },
+              {
+                "id": 18,
+                "placements": [
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1
+                ],
+                "playoff": 0.5,
+                "expected": 5.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "BB #2",
+          "standings": [
+            {
+              "id": 19,
+              "name": "United For Christ (UFC)",
+              "division": "BB #2",
+              "nameNeedsVerification": false,
+              "captain": "Vitaliy E.",
+              "players": [
+                {
+                  "name": "Ruvym B.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Valentyna B.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Vitaliy E.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Kelsey P.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Alex T.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Ben T.",
+                  "gender": "M"
+                },
+                {
+                  "name": "David T.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 20,
+              "name": "Dig da Lord",
+              "division": "BB #2",
+              "nameNeedsVerification": false,
+              "captain": "Heather F.",
+              "players": [
+                {
+                  "name": "Mara B.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Tim B.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Josh C.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Michael D.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Heather F.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Jason H.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Maher W.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 21,
+              "name": "Writers Block",
+              "division": "BB #2",
+              "nameNeedsVerification": false,
+              "captain": "David M.",
+              "players": [
+                {
+                  "name": "Julia B.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Alex K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Yana K.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Bogdan K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "David M.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Danny O.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Oleksandr V.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 22,
+              "name": "Hidden Volley Ranch",
+              "division": "BB #2",
+              "nameNeedsVerification": false,
+              "captain": "David K.",
+              "players": [
+                {
+                  "name": "David K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Peter L.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Natalya S.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Pasha S.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Ruvym S.",
+                  "gender": "M"
+                },
+                {
+                  "name": "David T.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Jessica Y.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 23,
+              "name": "Serves You Right",
+              "division": "BB #2",
+              "nameNeedsVerification": false,
+              "captain": "Dan A.",
+              "captainGender": "M",
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 24,
+              "name": "Wright Stuff",
+              "division": "BB #2",
+              "nameNeedsVerification": false,
+              "captain": "Matt W.",
+              "players": [
+                {
+                  "name": "Savannah B.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Lynn F.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Amy W.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Colton W.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Grady W.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Jaremy W.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Matt W.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Vince W.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Whitney W.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 25,
+              "name": "Hallelujah Hustle",
+              "division": "BB #2",
+              "nameNeedsVerification": false,
+              "captain": "Maryana K.",
+              "captainGender": "F",
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 26,
+              "name": "Heavenly Hustlers",
+              "division": "BB #2",
+              "nameNeedsVerification": false,
+              "captain": "Kelsey S.",
+              "players": [
+                {
+                  "name": "Elissa C.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Daria H.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Franklin R.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Alex R.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Kelsey S.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Anthony S.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Alex Z.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            }
+          ],
+          "forecast": {
+            "mode": "baseline",
+            "iterations": 0,
+            "teams": [
+              {
+                "id": 19,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 20,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 21,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 22,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 23,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 24,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 25,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 26,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "B #1",
+          "standings": [
+            {
+              "id": 27,
+              "name": "White Hawks",
+              "division": "B #1",
+              "nameNeedsVerification": false,
+              "captain": "Igor M.",
+              "players": [
+                {
+                  "name": "Kelila B.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Wayne G.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Lina K.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Nazar K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Sergey K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Carenna L.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Igor M.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 28,
+              "name": "Net Ninjas",
+              "division": "B #1",
+              "nameNeedsVerification": false,
+              "captain": "Joshua C.",
+              "players": [
+                {
+                  "name": "Joshua C.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Paul C.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Denali E.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Jason H.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Kyle M.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Sandi M.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Ariana M.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 29,
+              "name": "How to Kill a Blocking Nerd",
+              "division": "B #1",
+              "nameNeedsVerification": false,
+              "captain": "Gregg C.",
+              "players": [
+                {
+                  "name": "Casey B.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Gregg C.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Allison K.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Walker K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Patrick M.",
+                  "gender": "M"
+                },
+                {
+                  "name": "John R.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Sophia V.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 30,
+              "name": "Trend Setters",
+              "division": "B #1",
+              "nameNeedsVerification": false,
+              "captain": "Chris H.",
+              "players": [
+                {
+                  "name": "Chris H.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Piper K.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Wade K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Victoria K.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Brandon K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Tiffany M.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Jorge R.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 31,
+              "name": "Set it up",
+              "division": "B #1",
+              "nameNeedsVerification": false,
+              "captain": "Hallie S.",
+              "players": [
+                {
+                  "name": "Rebecca E.",
+                  "gender": "F"
+                },
+                {
+                  "name": "John L.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Arina P.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Yuriy P.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Hallie S.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Matt S.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Yevhenii T.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 32,
+              "name": "Acing I.T.",
+              "division": "B #1",
+              "nameNeedsVerification": false,
+              "captain": "Jason L.",
+              "players": [
+                {
+                  "name": "John F.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Mariya F.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Mike K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Jason L.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Leah M.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Kirk S.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Tiffany W.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 33,
+              "name": "Revenge of the Spikes",
+              "division": "B #1",
+              "nameNeedsVerification": false,
+              "captain": "Oksana Z.",
+              "players": [
+                {
+                  "name": "Nika H.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Oleg H.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Nikita K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Ivan L.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Max M.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Veronika P.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Oksana Z.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 34,
+              "name": "Hit Me",
+              "division": "B #1",
+              "nameNeedsVerification": false,
+              "captain": "Galina S.",
+              "players": [
+                {
+                  "name": "Andrew D.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Jay K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Nick M.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Emma R.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Lana S.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Roman S.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Galina S.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 35,
+              "name": "How I set your mother",
+              "division": "B #1",
+              "nameNeedsVerification": false,
+              "captain": "Daniel R.",
+              "players": [
+                {
+                  "name": "Madelynn B.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Nadia C.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Gaven G.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Roman M.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Daniel R.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Carissa S.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Addison S.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 36,
+              "name": "The Great Unknown",
+              "division": "B #1",
+              "nameNeedsVerification": false,
+              "captain": "Sara H.",
+              "players": [
+                {
+                  "name": "Natalie E.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Sara H.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Justin P.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Allie R.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Ryan R.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Edward S.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Andrew V.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            }
+          ],
+          "forecast": {
+            "mode": "baseline",
+            "iterations": 0,
+            "teams": [
+              {
+                "id": 27,
+                "placements": [
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1
+                ],
+                "playoff": 0.5,
+                "expected": 5.5
+              },
+              {
+                "id": 28,
+                "placements": [
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1
+                ],
+                "playoff": 0.5,
+                "expected": 5.5
+              },
+              {
+                "id": 29,
+                "placements": [
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1
+                ],
+                "playoff": 0.5,
+                "expected": 5.5
+              },
+              {
+                "id": 30,
+                "placements": [
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1
+                ],
+                "playoff": 0.5,
+                "expected": 5.5
+              },
+              {
+                "id": 31,
+                "placements": [
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1
+                ],
+                "playoff": 0.5,
+                "expected": 5.5
+              },
+              {
+                "id": 32,
+                "placements": [
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1
+                ],
+                "playoff": 0.5,
+                "expected": 5.5
+              },
+              {
+                "id": 33,
+                "placements": [
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1
+                ],
+                "playoff": 0.5,
+                "expected": 5.5
+              },
+              {
+                "id": 34,
+                "placements": [
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1
+                ],
+                "playoff": 0.5,
+                "expected": 5.5
+              },
+              {
+                "id": 35,
+                "placements": [
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1
+                ],
+                "playoff": 0.5,
+                "expected": 5.5
+              },
+              {
+                "id": 36,
+                "placements": [
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1,
+                  0.1
+                ],
+                "playoff": 0.5,
+                "expected": 5.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "B #2",
+          "standings": [
+            {
+              "id": 37,
+              "name": "Noel-It-Alls",
+              "division": "B #2",
+              "nameNeedsVerification": false,
+              "captain": "Heidi C.",
+              "captainGender": "F",
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 38,
+              "name": "Ukrainian Block Party",
+              "division": "B #2",
+              "nameNeedsVerification": false,
+              "captain": "Bogdan V.",
+              "players": [
+                {
+                  "name": "Oscar B.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Oleg B.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Vadim B.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Andrey K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Liliya K.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Bogdan V.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Allison Y.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 39,
+              "name": "Peaky Blockers",
+              "division": "B #2",
+              "nameNeedsVerification": false,
+              "captain": "Zachary S.",
+              "players": [
+                {
+                  "name": "Shweta B.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Tyler F.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Carly H.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Angel J. Jr.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Charlie L.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Hannah P.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Zachary S.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 40,
+              "name": "Our Hits Don't Lie",
+              "division": "B #2",
+              "nameNeedsVerification": false,
+              "captain": "Julianna M.",
+              "players": [
+                {
+                  "name": "Macie H.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Candice J.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Thomas K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Nick M.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Julianna M.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Andrew S.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Austin T.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 41,
+              "name": "Block Ness Monsters",
+              "division": "B #2",
+              "nameNeedsVerification": false,
+              "captain": "Brandon B. Sr.",
+              "players": [
+                {
+                  "name": "Terah B.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Brandon B. Sr.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Aleksa D.",
+                  "gender": "F"
+                },
+                {
+                  "name": "John F.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Toby M.",
+                  "gender": "M"
+                },
+                {
+                  "name": "John S.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Kristina T.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 42,
+              "name": "Setting Stones",
+              "division": "B #2",
+              "nameNeedsVerification": false,
+              "captain": "Lara H.",
+              "captainGender": "F",
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 43,
+              "name": "DCuZ",
+              "division": "B #2",
+              "nameNeedsVerification": false,
+              "captain": "Kyle S.",
+              "captainGender": "M",
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 44,
+              "name": "Spike Wazowski",
+              "division": "B #2",
+              "nameNeedsVerification": false,
+              "captain": "Peter S.",
+              "captainGender": "M",
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            }
+          ],
+          "forecast": {
+            "mode": "baseline",
+            "iterations": 0,
+            "teams": [
+              {
+                "id": 37,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 38,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 39,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 40,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 41,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 42,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 43,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              },
+              {
+                "id": 44,
+                "placements": [
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125,
+                  0.125
+                ],
+                "playoff": 0.5,
+                "expected": 4.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "C+",
+          "standings": [
+            {
+              "id": 45,
+              "name": "Strike Force",
+              "division": "C+",
+              "nameNeedsVerification": false,
+              "captain": "Santosh A.",
+              "players": [
+                {
+                  "name": "Santosh A.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Subhash A.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Alyssa B.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Scott M.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Hannah N.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Phillip R.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Chad S.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 46,
+              "name": "Rise Up",
+              "division": "C+",
+              "nameNeedsVerification": false,
+              "captain": "Tom V.",
+              "players": [
+                {
+                  "name": "Sara B.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Clara G.",
+                  "gender": "F"
+                },
+                {
+                  "name": "David G.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Eli H.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Natalie S.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Liz V.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Tom V.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 47,
+              "name": "Savvy Servers",
+              "division": "C+",
+              "nameNeedsVerification": false,
+              "captain": "Jacob P.",
+              "players": [
+                {
+                  "name": "Elizabeth K.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Lori K.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Tom K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Lucille P.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Jacob P.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Josh R.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Liliia V.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Jeff W.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 48,
+              "name": "Block Lobsters",
+              "division": "C+",
+              "nameNeedsVerification": false,
+              "captain": "Ryan H.",
+              "players": [
+                {
+                  "name": "Amber B.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Hannah D.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Julia F.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Ryan H.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Alex M.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Aviva P.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Mark S.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 49,
+              "name": "Onward Christian Setters",
+              "division": "C+",
+              "nameNeedsVerification": false,
+              "captain": "Anthony F.",
+              "captainGender": "M",
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 50,
+              "name": "Slippery When Set",
+              "division": "C+",
+              "nameNeedsVerification": false,
+              "captain": "Matthew H.",
+              "players": [
+                {
+                  "name": "Robert A.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Michelle D.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Matthew H.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Aaron K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Karli K.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Solomiya V.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Christy W.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            }
+          ],
+          "forecast": {
+            "mode": "baseline",
+            "iterations": 0,
+            "teams": [
+              {
+                "id": 45,
+                "placements": [
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666
+                ],
+                "playoff": 0.5,
+                "expected": 3.5
+              },
+              {
+                "id": 46,
+                "placements": [
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666
+                ],
+                "playoff": 0.5,
+                "expected": 3.5
+              },
+              {
+                "id": 47,
+                "placements": [
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666
+                ],
+                "playoff": 0.5,
+                "expected": 3.5
+              },
+              {
+                "id": 48,
+                "placements": [
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666
+                ],
+                "playoff": 0.5,
+                "expected": 3.5
+              },
+              {
+                "id": 49,
+                "placements": [
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666
+                ],
+                "playoff": 0.5,
+                "expected": 3.5
+              },
+              {
+                "id": 50,
+                "placements": [
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666,
+                  0.16666666666666666
+                ],
+                "playoff": 0.5,
+                "expected": 3.5
+              }
+            ]
+          }
+        },
+        {
+          "id": "C",
+          "standings": [
+            {
+              "id": 51,
+              "name": "Free Birds",
+              "division": "C",
+              "nameNeedsVerification": false,
+              "captain": "Joshua J.",
+              "players": [
+                {
+                  "name": "Chris C.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Jordan C.",
+                  "gender": "F"
+                },
+                {
+                  "name": "David E.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Joshua J.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Elizabeth L.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Giju O.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Mikel R.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 52,
+              "name": "Cross Fire",
+              "division": "C",
+              "nameNeedsVerification": false,
+              "captain": "Michael Z.",
+              "players": [
+                {
+                  "name": "Alex H.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Mark H.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Emmalee H.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Glenda Y.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Micah Y.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Michael Z.",
+                  "gender": "M"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 53,
+              "name": "Net Dominance",
+              "division": "C",
+              "nameNeedsVerification": false,
+              "captain": "Wendi E.",
+              "players": [
+                {
+                  "name": "Joshua C.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Wendi E.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Kristin K.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Dean K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Prerak P.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Anna S.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Julie Z.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            },
+            {
+              "id": 54,
+              "name": "Net Positive",
+              "division": "C",
+              "nameNeedsVerification": false,
+              "captain": "Stephen W.",
+              "players": [
+                {
+                  "name": "Sam K.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Cindy K.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Elizabeth L.",
+                  "gender": "F"
+                },
+                {
+                  "name": "Luke R.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Stephen W.",
+                  "gender": "M"
+                },
+                {
+                  "name": "Molly Y.",
+                  "gender": "F"
+                }
+              ],
+              "w": 0,
+              "l": 0,
+              "pf": 0,
+              "pa": 0,
+              "nights": 0,
+              "elo": 1500,
+              "postW": 0,
+              "postL": 0,
+              "gp": 0,
+              "pct": null,
+              "diff": 0,
+              "rank": null
+            }
+          ],
+          "forecast": {
+            "mode": "baseline",
+            "iterations": 0,
+            "teams": [
+              {
+                "id": 51,
+                "placements": [
+                  0.25,
+                  0.25,
+                  0.25,
+                  0.25
+                ],
+                "playoff": 0.5,
+                "expected": 2.5
+              },
+              {
+                "id": 52,
+                "placements": [
+                  0.25,
+                  0.25,
+                  0.25,
+                  0.25
+                ],
+                "playoff": 0.5,
+                "expected": 2.5
+              },
+              {
+                "id": 53,
+                "placements": [
+                  0.25,
+                  0.25,
+                  0.25,
+                  0.25
+                ],
+                "playoff": 0.5,
+                "expected": 2.5
+              },
+              {
+                "id": 54,
+                "placements": [
+                  0.25,
+                  0.25,
+                  0.25,
+                  0.25
+                ],
+                "playoff": 0.5,
+                "expected": 2.5
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
   "subs": [
     {
       "name": "Josh A.",

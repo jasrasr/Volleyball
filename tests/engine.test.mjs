@@ -2,7 +2,7 @@ import {readFileSync} from 'node:fs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {validate,standings,rank,forecast,bounds,nightDistribution,bestOfFive,nextGame,eligibleSubs,subTeams,shortName,rosterOrder,readAddress,writeAddress,sortRows,preferenceKey,filterRows} from '../engine.mjs';
-const seed=()=>JSON.parse(readFileSync(new URL('../data/season.json',import.meta.url)));
+const seed=()=>{const s=JSON.parse(readFileSync(new URL('../data/season.json',import.meta.url)));s.matches=[];s.rules.scheduleComplete=false;return s};
 const match=(id,home,away,games,status='completed',phase='regular')=>({id,date:'2027-01-07',home,away,phase,status,games});
 test('54 teams, seven divisions, 27 playoff spots; neutral baseline',()=>{let s=validate(seed());assert.equal(s.teams.length,54);assert.equal(s.divisions.length,7);assert.equal(s.divisions.reduce((a,d)=>a+d.playoffSpots,0),27);let f=forecast(s,'B #1');assert.equal(f.teams.length,10);assert.equal(f.teams.find(t=>t.id===32).playoff,.5);assert.equal(f.teams[0].placements[0],.1);});
 test('rank by game percentage, not raw wins; ties share rank',()=>{let s=seed();s.matches=[match('a',32,27,[[25,20],[25,20],[25,20],[20,25]]),match('b',28,29,[[25,20],[25,20],[20,25],[20,25]]),match('c',28,30,[[25,20],[25,20],[25,20],[20,25]])];let r=rank(standings(validate(s)).filter(x=>x.division==='B #1'));assert.equal(r.find(x=>x.id===32).pct,.75);assert.equal(r.find(x=>x.id===28).pct,.625);assert.ok(r.find(x=>x.id===32).rank<r.find(x=>x.id===28).rank);assert.equal(forecast(s,'B #1').mode,'unavailable');});
