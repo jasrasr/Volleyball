@@ -186,6 +186,26 @@ def page_version(html):
     return found.group(1) if found else None
 
 
+def visitor_copy(fetch):
+    """Read the live files as a browser does, without what Cloudflare adds."""
+    page = fetch(URL + "index.html")
+    page = re.sub(rb'<meta name="agent:[^"]*" content="[^"]*">', b"", page)
+    page = re.sub(rb"<script>(?:(?!</script>).)*?__CF\$cv\$params.*?</script>", b"", page, flags=re.DOTALL)
+    page = re.sub(rb"<script[^>]*static\.cloudflareinsights\.com[^>]*></script>\r?\n?", b"", page)
+    files = {"index.html": page}
+
+    # Cloudflare keeps old copies under the plain names, so ask for the fingerprinted ones.
+    def get(name, referrer):
+        tag = re.search(re.escape(name.encode()) + rb"\?v=\w+", files[referrer])
+        files[name] = fetch(URL + (tag.group().decode() if tag else name))
+
+    get("app.js", "index.html")
+    get("styles.css", "index.html")
+    get("engine.js", "app.js")
+    get("data/season.json", "index.html")
+    return files
+
+
 def iso(moment):
     return moment.astimezone(UTC).isoformat(timespec="seconds")
 
@@ -221,7 +241,8 @@ def status(root, fetch=download, updated=last_updated):
     result = {"local": mine, "updated": iso(datetime.fromtimestamp((folder / "index.html").stat().st_mtime, UTC))}
     for key, base in (("github", GITHUB), ("live", URL)):
         try:
-            theirs = {name: same_newlines(fetch(base + name)) for name in SITE_FILES}
+            files = visitor_copy(fetch) if key == "live" else {name: fetch(base + name) for name in SITE_FILES}
+            theirs = {name: same_newlines(data) for name, data in files.items()}
         except OSError:
             result[key] = {"version": None, "state": "could not check", "updated": None}
             continue

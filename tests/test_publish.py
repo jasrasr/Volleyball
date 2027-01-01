@@ -167,6 +167,36 @@ class PublishTests(unittest.TestCase):
         self.assertEqual(result["github"], {"version": "0.1.5", "state": "different files", "updated": when["github"]})
         self.assertEqual(result["live"], {"version": "0.1.4", "state": "older", "updated": None})
 
+    def test_status_reads_the_live_site_the_way_a_visitor_does(self):
+        folder = self.root / "deploy/volleyball"
+        pages = {
+            "index.html": b'<head><title>V</title></head><body>v0.1.5 \xc2\xb7 Updated<link href="./styles.css?v=aaaa1111">'
+                          b'<script type="module" src="./app.js?v=bbbb2222"></script></body>',
+            "app.js": b"import {a} from './engine.js?v=cccc3333';",
+            "engine.js": b"engine", "styles.css": b"styles", "data/season.json": b"{}",
+        }
+        for name, data in pages.items():
+            (folder / name).parent.mkdir(parents=True, exist_ok=True)
+            (folder / name).write_bytes(data)
+        tagged = {"styles.css": "?v=aaaa1111", "app.js": "?v=bbbb2222", "engine.js": "?v=cccc3333"}
+
+        def fetch(url):
+            name = next(n for n in publish.SITE_FILES if url.split("?")[0].endswith(n))
+            if not url.startswith(publish.URL):
+                return pages[name]
+            if name in tagged and not url.endswith(tagged[name]):
+                return b"old cached copy"
+            if name != "index.html":
+                return pages[name]
+            # What Cloudflare adds on the way through.
+            return pages[name].replace(
+                b"</title>", b'</title><meta name="agent:method" content="GET">').replace(
+                b"</body>", b"<script>window.__CF$cv$params={r:'1'};(function(){})();</script>"
+                b'<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v1"'
+                b""" data-cf-beacon='{"r":1}' crossorigin="anonymous"></script>\n</body>""")
+
+        self.assertEqual(publish.status(self.root, fetch, lambda key: None)["live"]["state"], "matches")
+
     def test_status_reports_an_unreachable_site(self):
         folder = self.root / "deploy/volleyball"
         for name in publish.SITE_FILES:

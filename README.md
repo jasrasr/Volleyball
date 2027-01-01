@@ -1,6 +1,6 @@
 # Volleyball 2027
 
-Season tracker for 54 teams across seven divisions, with equal presentation for every team. Version 0.1.45 is a standalone, responsive, dependency-free web application suitable for shared hosting or GitHub Pages.
+Season tracker for 54 teams across seven divisions, with equal presentation for every team. Version 0.1.46 is a standalone, responsive, dependency-free web application suitable for shared hosting or GitHub Pages.
 
 ## Dashboard column guide
 

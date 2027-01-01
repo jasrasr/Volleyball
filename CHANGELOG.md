@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.46 — 2027-01-01
+- Fix the version table reporting "different files" for a live site that matches.
+
 ## 0.1.45 — 2027-01-01
 - Publish league data: announcement.
 
