@@ -160,10 +160,12 @@ class PublishTests(unittest.TestCase):
                 return b"edited\n"
             return (folder / name).read_bytes().replace(b"\r\n", b"\n")
 
-        result = publish.status(self.root, fetch)
+        when = {"github": "2027-01-01T07:56:00+00:00", "live": None}
+        result = publish.status(self.root, fetch, lambda key: when[key])
         self.assertEqual(result["local"], "0.1.5")
-        self.assertEqual(result["github"], {"version": "0.1.5", "state": "different files"})
-        self.assertEqual(result["live"], {"version": "0.1.4", "state": "older"})
+        self.assertRegex(result["updated"], r"^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d\+00:00$")
+        self.assertEqual(result["github"], {"version": "0.1.5", "state": "different files", "updated": when["github"]})
+        self.assertEqual(result["live"], {"version": "0.1.4", "state": "older", "updated": None})
 
     def test_status_reports_an_unreachable_site(self):
         folder = self.root / "deploy/volleyball"
@@ -174,7 +176,12 @@ class PublishTests(unittest.TestCase):
         def fetch(url):
             raise OSError("offline")
 
-        self.assertEqual(publish.status(self.root, fetch)["live"]["state"], "could not check")
+        self.assertEqual(publish.status(self.root, fetch, lambda key: None)["live"]["state"], "could not check")
+
+    def test_server_dates_are_converted_and_placeholder_dates_ignored(self):
+        self.assertEqual(publish.http_date("Fri, 01 Jan 2027 07:43:44 GMT"), "2027-01-01T07:43:44+00:00")
+        self.assertIsNone(publish.http_date("Thu, 01 Jan 1970 00:00:00 GMT"))
+        self.assertIsNone(publish.http_date(None))
 
 
 if __name__ == "__main__":

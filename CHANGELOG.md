@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.44 — 2027-01-01
+- Show the update date and time in the version table.
+
 ## 0.1.43 — 2027-01-01
 - Add an announcement banner, set on the Data page and shown on every page.
 

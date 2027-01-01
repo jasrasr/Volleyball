@@ -39,8 +39,9 @@ async function showStatus(){
  try{
   const r=await fetch(statusURL,{headers:draftHeaders,cache:'no-store'}),s=await r.json();
   if(!r.ok)throw Error(s.error??'Status check failed');
-  const row=(name,version,state)=>'<tr><td>'+name+'</td><td>'+esc(version?'v'+version:'—')+'</td><td>'+esc(state)+'</td></tr>';
-  target.innerHTML='<div class="table-scroll"><table><thead><tr><th>Where</th><th>Version</th><th>Compared with this computer</th></tr></thead><tbody>'+row('This computer',s.local,'—')+row('GitHub',s.github.version,s.github.state)+row('Live site',s.live.version,s.live.state)+'</tbody></table></div>';
+  const when=t=>t?new Date(t).toLocaleString([], {month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit'}):'—';
+  const row=(name,version,updated,state)=>'<tr><td>'+name+'</td><td>'+esc(version?'v'+version:'—')+'</td><td>'+esc(when(updated))+'</td><td>'+esc(state)+'</td></tr>';
+  target.innerHTML='<div class="table-scroll"><table><thead><tr><th>Where</th><th>Version</th><th>Updated</th><th>Compared with this computer</th></tr></thead><tbody>'+row('This computer',s.local,s.updated,'—')+row('GitHub',s.github.version,s.github.updated,s.github.state)+row('Live site',s.live.version,s.live.updated,s.live.state)+'</tbody></table></div><p class="mini">Updated means: last build on this computer, last commit on GitHub, last upload to the live site.</p>';
  }catch(err){target.innerHTML='<p class="mini">'+esc(err.message)+'</p>'}
 }
 // Public site only: tell visitors when GitHub holds a newer release than this page.

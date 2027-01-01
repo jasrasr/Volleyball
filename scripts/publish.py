@@ -12,13 +12,15 @@ import subprocess
 import tarfile
 import time
 import urllib.request
-from datetime import date
+from datetime import UTC, date, datetime
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 HOST = "hostinger"  # alias in ~/.ssh/config; key login only
 REMOTE = "domains/jasr.me/public_html/volleyball"
 URL = "https://jasr.me/volleyball/"
 GITHUB = "https://raw.githubusercontent.com/jasrasr/volleyball/main/deploy/volleyball/"
+COMMITS = "https://api.github.com/repos/jasrasr/volleyball/commits?sha=main&path=deploy/volleyball&per_page=1"
 SITE_FILES = ("index.html", "app.js", "engine.js", "styles.css", "data/season.json")
 TRACKED = ("data/season.json", "index.html", "README.md", "CHANGELOG.md", "scripts/build-public.mjs")
 
@@ -184,7 +186,31 @@ def page_version(html):
     return found.group(1) if found else None
 
 
-def status(root, fetch=download):
+def iso(moment):
+    return moment.astimezone(UTC).isoformat(timespec="seconds")
+
+
+def http_date(value):
+    if not value:
+        return None
+    moment = parsedate_to_datetime(value)
+    # 1970 means the server was given no date, not a real one.
+    return iso(moment) if moment.year > 2000 else None
+
+
+def last_updated(key):
+    """When GitHub got its last commit, or when the live page file was written."""
+    try:
+        if key == "github":
+            return iso(datetime.fromisoformat(json.loads(download(COMMITS))[0]["commit"]["committer"]["date"]))
+        request = urllib.request.Request(URL + "index.html", method="HEAD", headers={"User-Agent": "volleyball-status"})
+        with urllib.request.urlopen(request, timeout=20) as response:
+            return http_date(response.headers.get("Last-Modified"))
+    except (OSError, ValueError, LookupError):
+        return None
+
+
+def status(root, fetch=download, updated=last_updated):
     """Compare the public files on GitHub and the live site with this computer."""
     def same_newlines(data):
         return data.replace(b"\r\n", b"\n")
@@ -192,12 +218,12 @@ def status(root, fetch=download):
     folder = root / "deploy" / "volleyball"
     local = {name: same_newlines((folder / name).read_bytes()) for name in SITE_FILES}
     mine = page_version(local["index.html"])
-    result = {"local": mine}
+    result = {"local": mine, "updated": iso(datetime.fromtimestamp((folder / "index.html").stat().st_mtime, UTC))}
     for key, base in (("github", GITHUB), ("live", URL)):
         try:
             theirs = {name: same_newlines(fetch(base + name)) for name in SITE_FILES}
         except OSError:
-            result[key] = {"version": None, "state": "could not check"}
+            result[key] = {"version": None, "state": "could not check", "updated": None}
             continue
         found = page_version(theirs["index.html"])
         if theirs == local:
@@ -206,7 +232,7 @@ def status(root, fetch=download):
             state = "older" if [int(n) for n in found.split(".")] < [int(n) for n in mine.split(".")] else "newer"
         else:
             state = "different files"
-        result[key] = {"version": found, "state": state}
+        result[key] = {"version": found, "state": state, "updated": updated(key)}
     return result
 
 
