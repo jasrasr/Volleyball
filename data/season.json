@@ -5311,6 +5311,7 @@
       "gender": "F"
     }
   ],
+  "announcement": "test announcement",
   "history": {
     "2026": {
       "updated": "2026-04-30",

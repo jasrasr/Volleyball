@@ -3,10 +3,11 @@
     "File Name": "volleyball/data/season.json",
     "Author": "Jason Lamb (with help from ChatGPT and Claude)",
     "Description": "Public season data",
-    "Revision": "1.0.14",
+    "Revision": "1.0.15",
     "Created Date": "2026-12-31",
     "Modified Date": "2027-01-01",
     "Changelog": [
+      "Rev 1.0.15 - Publish league data for 0.1.45.",
       "Rev 1.0.14 - Publish league data for 0.1.40.",
       "Rev 1.0.13 - Publish league data for 0.1.38.",
       "Rev 1.0.12 - Publish league data for 0.1.36.",
@@ -6986,5 +6987,6 @@
       "gender": "F"
     }
   ],
+  "announcement": "test announcement",
   "snapshots": []
 }

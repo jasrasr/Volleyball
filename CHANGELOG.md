@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.45 — 2027-01-01
+- Publish league data: announcement.
+
 ## 0.1.44 — 2027-01-01
 - Show the update date and time in the version table.
 
