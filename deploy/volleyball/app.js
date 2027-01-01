@@ -2,12 +2,12 @@
 File Name: volleyball/app.js
 Author: Jason Lamb (with help from ChatGPT and Claude)
 Description: Read-only dashboard interactions
-Revision: 1.0.30
+Revision: 1.0.32
 Created Date: 2026-12-31
 Modified Date: 2027-01-01
-Changelog: Rev 1.0.30 - Load the calculations by fingerprinted address.; Rev 1.0.29 - Add the local Publish button.; Rev 1.0.28 - Confirm before removing a sub.; Rev 1.0.27 - Remember the dark mode choice.; Rev 1.0.26 - Add the Preferred priority button.; Rev 1.0.25 - Rank your division level first.; Rev 1.0.24 - Rank free players at your level higher.; Rev 1.0.23 - Note which team rosters are incomplete.; Rev 1.0.22 - Add column filters to the sub finder.; Rev 1.0.21 - Remove straight-line miles.; Rev 1.0.20 - Order other teams by drive time.; Rev 1.0.19 - Show drive minutes and straight-line miles.; Rev 1.0.18 - Order other teams by driving miles to the game.; Rev 1.0.17 - Prefer later games over earlier ones.; Rev 1.0.16 - Default other teams to same location, then closest start time.; Rev 1.0.15 - Show captain gender where there is no roster.; Rev 1.0.14 - Show the captain when a team has no roster.; Rev 1.0.13 - Sortable sub lists; list each player on free teams.; Rev 1.0.12 - Keep the page, division and team across a refresh.; Rev 1.0.11 - Add past champions to history.; Rev 1.0.10 - Show the combined league final in history.; Rev 1.0.9 - Add the 2026 history page, games-won results and later start times.; Rev 1.0.8 - Update the sub finder overlap note.; Rev 1.0.7 - Select team #32 by default.; Rev 1.0.6 - Add captain hover hint to the standings footnote.; Rev 1.0.5 - Show gender as (M) or (F) with a footnote.; Rev 1.0.4 - Show M/F on rosters and subs.; Rev 1.0.3 - Next game countdown, captains, rosters, sub finder and B #1 default division.; Rev 1.0.2 - Add visible column subtitles and accessible descriptions.; Rev 1.0.1 - Remove featured team and explain Elo.; Rev 1.0.0 - Initial public website mirror.
+Changelog: Rev 1.0.32 - Add the announcement banner.; Rev 1.0.31 - Check for a newer version; show version status on the local Data page.; Rev 1.0.30 - Load the calculations by fingerprinted address.; Rev 1.0.29 - Add the local Publish button.; Rev 1.0.28 - Confirm before removing a sub.; Rev 1.0.27 - Remember the dark mode choice.; Rev 1.0.26 - Add the Preferred priority button.; Rev 1.0.25 - Rank your division level first.; Rev 1.0.24 - Rank free players at your level higher.; Rev 1.0.23 - Note which team rosters are incomplete.; Rev 1.0.22 - Add column filters to the sub finder.; Rev 1.0.21 - Remove straight-line miles.; Rev 1.0.20 - Order other teams by drive time.; Rev 1.0.19 - Show drive minutes and straight-line miles.; Rev 1.0.18 - Order other teams by driving miles to the game.; Rev 1.0.17 - Prefer later games over earlier ones.; Rev 1.0.16 - Default other teams to same location, then closest start time.; Rev 1.0.15 - Show captain gender where there is no roster.; Rev 1.0.14 - Show the captain when a team has no roster.; Rev 1.0.13 - Sortable sub lists; list each player on free teams.; Rev 1.0.12 - Keep the page, division and team across a refresh.; Rev 1.0.11 - Add past champions to history.; Rev 1.0.10 - Show the combined league final in history.; Rev 1.0.9 - Add the 2026 history page, games-won results and later start times.; Rev 1.0.8 - Update the sub finder overlap note.; Rev 1.0.7 - Select team #32 by default.; Rev 1.0.6 - Add captain hover hint to the standings footnote.; Rev 1.0.5 - Show gender as (M) or (F) with a footnote.; Rev 1.0.4 - Show M/F on rosters and subs.; Rev 1.0.3 - Next game countdown, captains, rosters, sub finder and B #1 default division.; Rev 1.0.2 - Add visible column subtitles and accessible descriptions.; Rev 1.0.1 - Remove featured team and explain Elo.; Rev 1.0.0 - Initial public website mirror.
 */
-import {validate,standings,rank,forecast,bestOfFive,bounds,snapshot,nextGame,eligibleSubs,subTeams,levels,shortName,rosterOrder,readAddress,writeAddress,sortRows,preferenceKey,filterRows} from './engine.js?v=2e09d6fe';
+import {validate,standings,rank,forecast,bestOfFive,bounds,snapshot,nextGame,eligibleSubs,subTeams,levels,shortName,rosterOrder,readAddress,writeAddress,sortRows,preferenceKey,filterRows,versionFrom,isNewer} from './engine.js?v=8cc8457e';
 const KEY='volleyball-season-2027-v1';
 const publicMode=document.documentElement.dataset.mode==='public';
 const themeSwitch=document.getElementById('theme');
@@ -19,7 +19,8 @@ const base=await fetch('./data/season.json').then(r=>{if(!r.ok)throw new Error('
 let season=structuredClone(base),loadWarning='';
 let localDraft=false;
 const draftHeaders={'X-Volleyball-Local':'1','Content-Type':'application/json'};
-const draftURL='./__volleyball/draft',publishURL='./__volleyball/publish';
+const draftURL='./__volleyball/draft',publishURL='./__volleyball/publish',statusURL='./__volleyball/status';
+const githubPage='https://raw.githubusercontent.com/jasrasr/volleyball/main/deploy/volleyball/index.html';
 if(!publicMode){
  try{
   const response=await fetch(draftURL,{headers:draftHeaders,cache:'no-store'});
@@ -42,6 +43,25 @@ const team=id=>season.teams.find(t=>t.id===Number(id));
 const label=id=>{let t=team(id);return t?'#'+t.id+' '+t.name:'Unknown team'};
 const options=(values,selected)=>values.map(([v,l])=>'<option value="'+esc(v)+'" '+(String(v)===String(selected)?'selected':'')+'>'+esc(l)+'</option>').join('');
 async function save(next){if(publicMode)throw Error('Public dashboard is read-only');validate(next);if(localDraft){const res=await fetch(draftURL,{method:'PUT',headers:draftHeaders,body:JSON.stringify(next)});if(!res.ok)throw Error('Could not save local draft');}else localStorage.setItem(KEY,JSON.stringify(next));season=next;render()}
+async function showStatus(){
+ const target=el('version-status');target.innerHTML='<p class="mini">Checking versions…</p>';
+ try{
+  const r=await fetch(statusURL,{headers:draftHeaders,cache:'no-store'}),s=await r.json();
+  if(!r.ok)throw Error(s.error??'Status check failed');
+  const row=(name,version,state)=>'<tr><td>'+name+'</td><td>'+esc(version?'v'+version:'—')+'</td><td>'+esc(state)+'</td></tr>';
+  target.innerHTML='<div class="table-scroll"><table><thead><tr><th>Where</th><th>Version</th><th>Compared with this computer</th></tr></thead><tbody>'+row('This computer',s.local,'—')+row('GitHub',s.github.version,s.github.state)+row('Live site',s.live.version,s.live.state)+'</tbody></table></div>';
+ }catch(err){target.innerHTML='<p class="mini">'+esc(err.message)+'</p>'}
+}
+// Public site only: tell visitors when GitHub holds a newer release than this page.
+async function checkForUpdate(){
+ try{
+  const mine=versionFrom(document.querySelector?.('footer')?.textContent),r=await fetch(githubPage,{cache:'no-store'});
+  if(!r.ok)return;
+  const latest=versionFrom(await r.text());
+  if(!isNewer(latest,mine))return;
+  const alert=el('update-alert');alert.textContent='A newer version (v'+latest+') of this page is on the way.';alert.classList.remove('hidden');
+ }catch{/* offline or blocked: show nothing */}
+}
 async function publishSite(){
  const button=el('publish'),message=el('publish-message');
  const post=async token=>{const r=await fetch(publishURL,{method:'POST',headers:draftHeaders,body:JSON.stringify({token})});const body=await r.json();if(!r.ok)throw Error(body.error??'Publish failed');return body};
@@ -175,7 +195,7 @@ function render(){
  const all=standings(season),rows=rank(all.filter(t=>t.division===division)),d=season.divisions.find(x=>x.id===division),f=forecast(season,division);
  if(!rows.some(r=>r.id===selected))selected=rows[0]?.id;
  el('division').innerHTML=options(season.divisions.map(d=>[d.id,'Division '+d.id]),division);
- el('page-title').textContent=({standings:'Division '+division,forecasts:'Forecasts — '+division,schedule:'Schedule & results',subs:'Find a sub',history:'History',data:'Season data'})[view];
+ const banner=el('announcement');banner.textContent=season.announcement??'';banner.hidden=!season.announcement;el('page-title').textContent=({standings:'Division '+division,forecasts:'Forecasts — '+division,schedule:'Schedule & results',subs:'Find a sub',history:'History',data:'Season data'})[view];
  document.querySelectorAll('nav button').forEach(b=>{b.classList.toggle('active',b.dataset.view===view);b.setAttribute('aria-current',b.dataset.view===view?'page':'false')});
  const short=gameNight('short'),long=gameNight('long');
  el('metrics').innerHTML=metric('Teams',rows.length)+metric('Playoff spots',d.playoffSpots)+metric(short.label,short.text,short.countdown)+metric('Games played',rows.reduce((a,r)=>a+r.gp,0)/2);
@@ -192,7 +212,7 @@ function render(){
  if(view==='subs')html=subsView(rows);
  if(view==='history')html=historyView()+championsPanel();
  if(view==='data'){
-  html='<section class="panel"><h2>League data</h2><p>54 teams · 7 divisions · 6 venues · 27 provisional playoff spots. Source roster contains private contacts; no contact information is included in this project. Team labels transcribed from the screenshot need confirmation.</p><p class="info">Changes are stored locally (in your local draft when using the launcher, or this browser otherwise). '+(localDraft?'Publish saves them, rebuilds the site and uploads it to jasr.me/volleyball/.':'Export JSON and commit it to data/season.json to publish verified updates.')+'</p><label><input id="complete" type="checkbox" '+(season.rules.scheduleComplete?'checked':'')+'> Complete regular-season schedule verified</label>'+(localDraft?'<div class="actions"><button class="primary" id="publish">Publish to jasr.me</button></div><p id="publish-message" class="message" role="status"></p>':'')+'<div class="actions"><button class="primary" id="export">Export season JSON</button><button id="snap">Save dated snapshot</button><button id="import">Import JSON</button><input id="file" type="file" accept=".json,application/json" hidden><button id="reset" class="danger">Reset local changes</button></div><p id="data-message" class="message">'+esc(loadWarning)+'</p><h3>Saved snapshots ('+season.snapshots.length+')</h3><div class="table-scroll"><table><thead><tr><th>Date</th><th>Action</th></tr></thead><tbody>'+season.snapshots.map((s,i)=>'<tr><td>'+esc(s.date)+'</td><td><button data-snapshot="'+i+'">Download</button></td></tr>').join('')+'</tbody></table></div></section><section class="panel"><h2>Team labels</h2><p>Select a team, then enter its verified published name and captain. Captain names are published on the public dashboard.</p><form id="rename" class="data-row"><select name="team">'+options(rows.map(r=>[r.id,label(r.id)]),selected)+'</select><input name="name" required maxlength="100" placeholder="Confirmed team name" aria-label="Team name" value="'+esc(team(selected)?.name)+'"><input name="captain" maxlength="100" placeholder="Team captain (optional)" aria-label="Team captain" value="'+esc(team(selected)?.captain)+'"><button class="primary">Save team</button></form></section>'+subsEditor()+'<section class="panel"><h2>Venues</h2>'+season.venues.map(v=>'<p><strong>'+esc(v.name)+'</strong> — '+esc(v.address)+'</p>').join('')+'</section><section class="panel"><h2>Rules</h2><p>Thursday evenings · Four games against one opponent · Standings by game win percentage · Top half advances · Best-of-five single elimination · last two weeks reserved for playoffs.</p><p>Official tiebreakers and bracket seeding still pending. Simulated ties are randomized, not official. Bye weeks need no fixture; canceled fixtures are excluded; postponed fixtures remain pending.</p></section>';
+  html='<section class="panel"><h2>League data</h2><p>54 teams · 7 divisions · 6 venues · 27 provisional playoff spots. Source roster contains private contacts; no contact information is included in this project. Team labels transcribed from the screenshot need confirmation.</p><p class="info">Changes are stored locally (in your local draft when using the launcher, or this browser otherwise). '+(localDraft?'Publish saves them, rebuilds the site and uploads it to jasr.me/volleyball/.':'Export JSON and commit it to data/season.json to publish verified updates.')+'</p><label><input id="complete" type="checkbox" '+(season.rules.scheduleComplete?'checked':'')+'> Complete regular-season schedule verified</label><form id="announce" class="data-row"><input name="text" maxlength="200" placeholder="Announcement banner (public), e.g. No games Jan 14" aria-label="Announcement banner" value="'+esc(season.announcement??'')+'"><button class="primary">Save banner</button><button type="button" id="clear-banner">Clear</button></form>'+(localDraft?'<div class="actions"><button class="primary" id="publish">Publish to jasr.me</button></div><p id="publish-message" class="message" role="status"></p><div id="version-status" role="status"></div>':'')+'<div class="actions"><button class="primary" id="export">Export season JSON</button><button id="snap">Save dated snapshot</button><button id="import">Import JSON</button><input id="file" type="file" accept=".json,application/json" hidden><button id="reset" class="danger">Reset local changes</button></div><p id="data-message" class="message">'+esc(loadWarning)+'</p><h3>Saved snapshots ('+season.snapshots.length+')</h3><div class="table-scroll"><table><thead><tr><th>Date</th><th>Action</th></tr></thead><tbody>'+season.snapshots.map((s,i)=>'<tr><td>'+esc(s.date)+'</td><td><button data-snapshot="'+i+'">Download</button></td></tr>').join('')+'</tbody></table></div></section><section class="panel"><h2>Team labels</h2><p>Select a team, then enter its verified published name and captain. Captain names are published on the public dashboard.</p><form id="rename" class="data-row"><select name="team">'+options(rows.map(r=>[r.id,label(r.id)]),selected)+'</select><input name="name" required maxlength="100" placeholder="Confirmed team name" aria-label="Team name" value="'+esc(team(selected)?.name)+'"><input name="captain" maxlength="100" placeholder="Team captain (optional)" aria-label="Team captain" value="'+esc(team(selected)?.captain)+'"><button class="primary">Save team</button></form></section>'+subsEditor()+'<section class="panel"><h2>Venues</h2>'+season.venues.map(v=>'<p><strong>'+esc(v.name)+'</strong> — '+esc(v.address)+'</p>').join('')+'</section><section class="panel"><h2>Rules</h2><p>Thursday evenings · Four games against one opponent · Standings by game win percentage · Top half advances · Best-of-five single elimination · last two weeks reserved for playoffs.</p><p>Official tiebreakers and bracket seeding still pending. Simulated ties are randomized, not official. Bye weeks need no fixture; canceled fixtures are excluded; postponed fixtures remain pending.</p></section>';
  }
  el('content').innerHTML=html;
  globalThis.history?.replaceState(null,'',writeAddress({view,division,team:selected}));
@@ -222,7 +242,8 @@ function wire(){
  if(el('export')){
   el('add-sub').onsubmit=async e=>{e.preventDefault();const v=new FormData(e.target),next=structuredClone(season);next.subs=[...(next.subs??[]),{name:shortName(v.get('name')),division:v.get('division'),gender:v.get('gender')}];try{await save(next)}catch(err){report(err)}};
   document.querySelectorAll('[data-remove-sub]').forEach(b=>b.onclick=async()=>{const i=Number(b.dataset.removeSub),sub=season.subs[i];if(!confirm('Remove '+sub.name+' ('+sub.division+') from the sub list?'))return;const next=structuredClone(season);next.subs.splice(i,1);try{await save(next)}catch(err){report(err)}});
-  const publishButton=el('publish');if(publishButton)publishButton.onclick=publishSite;
+  const publishButton=el('publish');if(publishButton){publishButton.onclick=publishSite;showStatus()}
+  const announce=el('announce');if(announce){const put=async text=>{try{await save({...structuredClone(season),announcement:text})}catch(err){report(err)}};announce.onsubmit=e=>{e.preventDefault();return put(String(new FormData(e.target).get('text')).trim())};el('clear-banner').onclick=()=>put('')}
   el('export').onclick=()=>download('season.json',{...season,history:season.history??base.history,venues:season.venues.map(v=>({...v,...base.venues.find(b=>b.name===v.name)}))});
   el('complete').onchange=async e=>{let next=structuredClone(season);next.rules.scheduleComplete=e.target.checked;try{await save(next)}catch(err){e.target.checked=season.rules.scheduleComplete;report(err)}};
   el('snap').onclick=async()=>{let next=structuredClone(season);next.snapshots.push(snapshot(season,new Date().toISOString()));try{await save(next)}catch(err){report(err)}};
@@ -237,3 +258,4 @@ function wire(){
 el('division').onchange=e=>{division=e.target.value;editing=null;selected=defaultTeam(division);render()};
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{if(publicMode&&b.dataset.view==='data')return;view=b.dataset.view;editing=null;render()});
 render();
+if(publicMode)checkForUpdate();

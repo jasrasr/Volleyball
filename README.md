@@ -1,6 +1,6 @@
 # Volleyball 2027
 
-Season tracker for 54 teams across seven divisions, with equal presentation for every team. Version 0.1.40 is a standalone, responsive, dependency-free web application suitable for shared hosting or GitHub Pages.
+Season tracker for 54 teams across seven divisions, with equal presentation for every team. Version 0.1.43 is a standalone, responsive, dependency-free web application suitable for shared hosting or GitHub Pages.
 
 ## Dashboard column guide
 
@@ -57,6 +57,10 @@ The **Dark mode** switch in the header is remembered in each browser. Until it i
 2. On the **Data** page, click **Publish to jasr.me**, review the list and confirm.
 
 Publish saves your draft to `data/season.json`, rebuilds `deploy/volleyball/`, runs the tests and uploads the five site files over SSH. When the data changed, it also bumps the version, changelog and file history. It refuses while test games are in the draft, and it never deletes anything on the server or touches `docs/`. It needs Node, and key login for the `hostinger` SSH alias. Commit afterwards to keep GitHub current; the repository is public.
+
+The Data page shows whether this computer, GitHub and the live site hold the same files. The live page shows a short notice when GitHub has a newer version than the site; to do that, a visitor's browser reads the public `index.html` from GitHub.
+
+For a notice such as a canceled night, type it in the banner box on the **Data** page, click **Save banner**, then **Publish**. It is public and stays until you **Clear** it and publish again.
 
 ## Run locally
 

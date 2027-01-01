@@ -3,6 +3,7 @@
 Used by the Publish button in the local editor. Only SITE_FILES are replaced on
 the server; nothing is deleted, so hand-uploaded folders there are left alone.
 """
+import gzip
 import hashlib
 import io
 import json
@@ -10,12 +11,14 @@ import re
 import subprocess
 import tarfile
 import time
+import urllib.request
 from datetime import date
 from pathlib import Path
 
 HOST = "hostinger"  # alias in ~/.ssh/config; key login only
 REMOTE = "domains/jasr.me/public_html/volleyball"
 URL = "https://jasr.me/volleyball/"
+GITHUB = "https://raw.githubusercontent.com/jasrasr/volleyball/main/deploy/volleyball/"
 SITE_FILES = ("index.html", "app.js", "engine.js", "styles.css", "data/season.json")
 TRACKED = ("data/season.json", "index.html", "README.md", "CHANGELOG.md", "scripts/build-public.mjs")
 
@@ -54,6 +57,9 @@ def candidate(root, draft):
     for key in ("history", "champions"):
         if key in base:
             season[key] = base[key]
+    # Clearing the banner stores "", so a missing value means an older draft.
+    if "announcement" in base:
+        season.setdefault("announcement", base["announcement"])
     venues = {venue["name"]: venue for venue in base["venues"]}
     season["venues"] = [{**venue, **venues.get(venue["name"], {})} for venue in season["venues"]]
     return base, season
@@ -80,6 +86,8 @@ def changes(base, season):
             lines.append(f"Games {label}: {count}")
     if base["rules"].get("scheduleComplete") != season["rules"].get("scheduleComplete"):
         lines.append(f"Schedule verified: {'yes' if season['rules'].get('scheduleComplete') else 'no'}")
+    if base.get("announcement", "") != season.get("announcement", ""):
+        lines.append(f"Announcement: {season.get('announcement') or 'removed'}")
     if not lines and base != season:
         lines.append("Other league data changed")
     return lines
@@ -162,6 +170,44 @@ def upload_files(root):
     actual = {line.split()[1].lstrip("*"): line.split()[0] for line in output.splitlines() if line.strip()}
     if actual != expected:
         raise PublishError("The files on the server do not match the local build. Publish again.")
+
+
+def download(url):
+    request = urllib.request.Request(url, headers={"User-Agent": "volleyball-status", "Accept-Encoding": "gzip"})
+    with urllib.request.urlopen(request, timeout=20) as response:
+        data = response.read()
+        return gzip.decompress(data) if response.headers.get("Content-Encoding") == "gzip" else data
+
+
+def page_version(html):
+    found = re.search(r"v(\d+\.\d+\.\d+) \u00b7 Updated", html.decode("utf-8", "replace"))
+    return found.group(1) if found else None
+
+
+def status(root, fetch=download):
+    """Compare the public files on GitHub and the live site with this computer."""
+    def same_newlines(data):
+        return data.replace(b"\r\n", b"\n")
+
+    folder = root / "deploy" / "volleyball"
+    local = {name: same_newlines((folder / name).read_bytes()) for name in SITE_FILES}
+    mine = page_version(local["index.html"])
+    result = {"local": mine}
+    for key, base in (("github", GITHUB), ("live", URL)):
+        try:
+            theirs = {name: same_newlines(fetch(base + name)) for name in SITE_FILES}
+        except OSError:
+            result[key] = {"version": None, "state": "could not check"}
+            continue
+        found = page_version(theirs["index.html"])
+        if theirs == local:
+            state = "matches"
+        elif found and mine and found != mine:
+            state = "older" if [int(n) for n in found.split(".")] < [int(n) for n in mine.split(".")] else "newer"
+        else:
+            state = "different files"
+        result[key] = {"version": found, "state": state}
+    return result
 
 
 def publish(root, draft, token, run=build_and_test, upload=upload_files, validate=check_season):

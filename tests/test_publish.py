@@ -112,6 +112,14 @@ class PublishTests(unittest.TestCase):
         merged = publish.candidate(self.root, self.draft)[1]
         self.assertEqual(merged, base)
 
+    def test_announcement_is_listed_and_survives_an_older_draft(self):
+        self.write_draft(lambda s: s.update(announcement="No games Jan 14."))
+        self.assertIn("Announcement: No games Jan 14.", self.preview()["changes"])
+        self.run_publish(self.preview()["token"])
+        self.assertEqual(self.season()["announcement"], "No games Jan 14.")
+        self.write_draft(lambda s: s.pop("announcement"))
+        self.assertEqual(self.preview()["changes"], [])
+
     def test_uploaded_files_carry_the_current_time(self):
         # A fixed 1970 date leaves the server's compressed copy looking current.
         for name in publish.SITE_FILES:
@@ -133,6 +141,40 @@ class PublishTests(unittest.TestCase):
         self.assertNotIn("--delete", script)
         self.assertEqual(script.count("rm -rf"), 1)
         self.assertIn('rm -rf "$t"', script)
+
+
+    def test_status_compares_github_and_live_with_this_computer(self):
+        folder = self.root / "deploy/volleyball"
+        for name in publish.SITE_FILES:
+            (folder / name).parent.mkdir(parents=True, exist_ok=True)
+            (folder / name).write_bytes(b"x\r\n")
+        (folder / "index.html").write_bytes(b"v0.1.5 \xc2\xb7 Updated\r\n")
+
+        def fetch(url):
+            name = next(n for n in publish.SITE_FILES if url.split("?")[0].endswith(n))
+            if url.startswith(publish.URL):
+                if name == "index.html":
+                    return "v0.1.4 \u00b7 Updated\n".encode()
+                return b"x\n"
+            if name == "app.js":
+                return b"edited\n"
+            return (folder / name).read_bytes().replace(b"\r\n", b"\n")
+
+        result = publish.status(self.root, fetch)
+        self.assertEqual(result["local"], "0.1.5")
+        self.assertEqual(result["github"], {"version": "0.1.5", "state": "different files"})
+        self.assertEqual(result["live"], {"version": "0.1.4", "state": "older"})
+
+    def test_status_reports_an_unreachable_site(self):
+        folder = self.root / "deploy/volleyball"
+        for name in publish.SITE_FILES:
+            (folder / name).parent.mkdir(parents=True, exist_ok=True)
+            (folder / name).write_bytes(b"v0.1.5 \xc2\xb7 Updated")
+
+        def fetch(url):
+            raise OSError("offline")
+
+        self.assertEqual(publish.status(self.root, fetch)["live"]["state"], "could not check")
 
 
 if __name__ == "__main__":

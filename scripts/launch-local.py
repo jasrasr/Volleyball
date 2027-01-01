@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DRAFT = Path.home() / ".volleyball" / "season-draft.json"
 API = "/__volleyball/draft"
 PUBLISH = "/__volleyball/publish"
+STATUS = "/__volleyball/status"
 LIMIT = 16 * 1024 * 1024
 
 _spec = importlib.util.spec_from_file_location("publish", ROOT / "scripts" / "publish.py")
@@ -50,6 +51,13 @@ def create_server(draft=DRAFT):
         def do_GET(self):
             if not self.valid_host():
                 return self.reply(403, {"error": "Invalid host"})
+            if self.path == STATUS:
+                if self.headers.get("X-Volleyball-Local") != "1":
+                    return self.reply(403, {"error": "Local editor header required"})
+                try:
+                    return self.reply(200, publisher.status(ROOT))
+                except (OSError, ValueError) as error:
+                    return self.reply(500, {"error": f"Status check failed: {error}"})
             if self.path == API:
                 # Only a same-origin JS request can add this header.
                 if self.headers.get("X-Volleyball-Local") != "1":

@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.43 — 2027-01-01
+- Add an announcement banner, set on the Data page and shown on every page.
+
+## 0.1.42 — 2027-01-01
+- Data page: compare this computer, GitHub and the live site.
+- Live site: show a short notice when GitHub has a newer version.
+
+## 0.1.41 — 2027-01-01
+- Make the sub list Remove buttons smaller.
+
 ## 0.1.40 — 2027-01-01
 - Publish league data: other league data changed.
 

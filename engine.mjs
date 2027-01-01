@@ -87,6 +87,13 @@ export function filterRows(rows,filters){
  const active=Object.entries(filters).map(([i,v])=>[Number(i),Number(i)?v:v.trim().toLowerCase()]).filter(([,v])=>v);
  return rows.filter(r=>active.every(([i,v])=>i?r.values[i]===v:r.values[i].toLowerCase().includes(v)));
 }
+// The page footer reads "v1.2.3 · Updated …".
+export function versionFrom(html){return /v(\d+\.\d+\.\d+) · Updated/.exec(String(html))?.[1]??null}
+export function isNewer(candidate,current){
+ if(!candidate||!current)return false;
+ const a=candidate.split('.').map(Number),b=current.split('.').map(Number),i=a.findIndex((n,j)=>n!==b[j]);
+ return i>=0&&a[i]>b[i];
+}
 export function sortRows(rows,column,direction){
  return [...rows].sort((a,b)=>{const x=a.keys[column],y=b.keys[column];return direction*(typeof x==='number'?x-y:String(x).localeCompare(String(y),'en',{sensitivity:'base'}))});
 }
@@ -95,6 +102,7 @@ export function validate(s){
  const ids=new Set(s.teams.map(t=>t.id)), divs=new Set(s.divisions.map(d=>d.id)), matchIds=new Set();
  if(ids.size!==s.teams.length||divs.size!==s.divisions.length)fail('Duplicate team or division');
  for(const t of s.teams)if(!Number.isInteger(t.id)||!t.name||!divs.has(t.division)||(t.captain!==undefined&&(typeof t.captain!=='string'||t.captain.length>100))||![undefined,'M','F'].includes(t.captainGender)||(t.players!==undefined&&(!Array.isArray(t.players)||!t.players.every(x=>typeof x?.name==='string'&&x.name.length<=100&&[undefined,'M','F'].includes(x.gender)))))fail('Invalid team');
+ if(s.announcement!==undefined&&(typeof s.announcement!=='string'||s.announcement.length>200))fail('Invalid announcement');
  if(s.subs!==undefined&&(!Array.isArray(s.subs)||!s.subs.every(p=>typeof p?.name==='string'&&p.name.trim()&&p.name.length<=100&&typeof p.division==='string'&&lowest(levels(s),p.division)>=0&&[undefined,'M','F'].includes(p.gender))))fail('Invalid sub');
  for(const d of s.divisions){const n=s.teams.filter(t=>t.division===d.id).length;if(!Number.isInteger(d.playoffSpots)||d.playoffSpots<0||d.playoffSpots>n)fail('Invalid playoff spots')}
  for(const m of s.matches){

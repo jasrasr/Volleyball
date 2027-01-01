@@ -101,3 +101,8 @@ test('asset addresses carry a fingerprint, so a cached old copy is never used',(
  assert.ok(html.includes('src="./app.js?v='+stamp('app.js')+'"'));
  assert.ok(read('deploy/volleyball/app.js').includes("'./engine.js?v="+stamp('engine.js')+"'"));
 });
+test('public export publishes the announcement and the page has a place for it',()=>{
+ const s=JSON.parse(read('data/season.json'));s.announcement='No games Jan 14.';
+ assert.equal(publicSeason(s).announcement,'No games Jan 14.');
+ assert.match(read('deploy/volleyball/index.html'),/<p id="announcement" class="announcement" role="status" hidden><\/p>/);
+});

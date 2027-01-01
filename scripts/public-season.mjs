@@ -17,6 +17,7 @@ export function publicSeason(s){
    matches:h.matches.map(m=>pick(m,['date','time','venue','home','away','phase','wins']))
   }]))}:{}),
   ...(s.subs?{subs:s.subs.map(p=>({name:shortName(p.name),division:p.division,...pick(p,['gender'])}))}:{}),
+  ...(s.announcement?{announcement:s.announcement}:{}),
   snapshots:[]
  };
 }

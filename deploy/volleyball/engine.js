@@ -2,10 +2,10 @@
 File Name: volleyball/engine.js
 Author: Jason Lamb (with help from ChatGPT and Claude)
 Description: Standings and forecast calculations
-Revision: 1.0.13
+Revision: 1.0.15
 Created Date: 2026-12-31
-Modified Date: 2026-12-31
-Changelog: Rev 1.0.13 - Rank your division level first.; Rev 1.0.12 - Rank free players at your level higher.; Rev 1.0.11 - Add table column filtering.; Rev 1.0.10 - Order by drive time.; Rev 1.0.9 - Add the preferred-order key with venue distance.; Rev 1.0.8 - Validate captain gender.; Rev 1.0.7 - Sort table rows.; Rev 1.0.6 - Read and write the page address.; Rev 1.0.5 - Offer two-level subs to the lower level.; Rev 1.0.4 - Support games-won results.; Rev 1.0.3 - Exclude teams with overlapping games from the sub finder.; Rev 1.0.2 - Validate and order players with gender.; Rev 1.0.1 - Next game dates, sub eligibility, short names and roster order.; Rev 1.0.0 - Initial public website mirror.
+Modified Date: 2027-01-01
+Changelog: Rev 1.0.15 - Add the announcement banner.; Rev 1.0.14 - Read and compare page versions.; Rev 1.0.13 - Rank your division level first.; Rev 1.0.12 - Rank free players at your level higher.; Rev 1.0.11 - Add table column filtering.; Rev 1.0.10 - Order by drive time.; Rev 1.0.9 - Add the preferred-order key with venue distance.; Rev 1.0.8 - Validate captain gender.; Rev 1.0.7 - Sort table rows.; Rev 1.0.6 - Read and write the page address.; Rev 1.0.5 - Offer two-level subs to the lower level.; Rev 1.0.4 - Support games-won results.; Rev 1.0.3 - Exclude teams with overlapping games from the sub finder.; Rev 1.0.2 - Validate and order players with gender.; Rev 1.0.1 - Next game dates, sub eligibility, short names and roster order.; Rev 1.0.0 - Initial public website mirror.
 */
 // League calculations are independent of the UI. No historical season inputs.
 export const BASE_ELO=1500;
@@ -96,6 +96,13 @@ export function filterRows(rows,filters){
  const active=Object.entries(filters).map(([i,v])=>[Number(i),Number(i)?v:v.trim().toLowerCase()]).filter(([,v])=>v);
  return rows.filter(r=>active.every(([i,v])=>i?r.values[i]===v:r.values[i].toLowerCase().includes(v)));
 }
+// The page footer reads "v1.2.3 · Updated …".
+export function versionFrom(html){return /v(\d+\.\d+\.\d+) · Updated/.exec(String(html))?.[1]??null}
+export function isNewer(candidate,current){
+ if(!candidate||!current)return false;
+ const a=candidate.split('.').map(Number),b=current.split('.').map(Number),i=a.findIndex((n,j)=>n!==b[j]);
+ return i>=0&&a[i]>b[i];
+}
 export function sortRows(rows,column,direction){
  return [...rows].sort((a,b)=>{const x=a.keys[column],y=b.keys[column];return direction*(typeof x==='number'?x-y:String(x).localeCompare(String(y),'en',{sensitivity:'base'}))});
 }
@@ -104,6 +111,7 @@ export function validate(s){
  const ids=new Set(s.teams.map(t=>t.id)), divs=new Set(s.divisions.map(d=>d.id)), matchIds=new Set();
  if(ids.size!==s.teams.length||divs.size!==s.divisions.length)fail('Duplicate team or division');
  for(const t of s.teams)if(!Number.isInteger(t.id)||!t.name||!divs.has(t.division)||(t.captain!==undefined&&(typeof t.captain!=='string'||t.captain.length>100))||![undefined,'M','F'].includes(t.captainGender)||(t.players!==undefined&&(!Array.isArray(t.players)||!t.players.every(x=>typeof x?.name==='string'&&x.name.length<=100&&[undefined,'M','F'].includes(x.gender)))))fail('Invalid team');
+ if(s.announcement!==undefined&&(typeof s.announcement!=='string'||s.announcement.length>200))fail('Invalid announcement');
  if(s.subs!==undefined&&(!Array.isArray(s.subs)||!s.subs.every(p=>typeof p?.name==='string'&&p.name.trim()&&p.name.length<=100&&typeof p.division==='string'&&lowest(levels(s),p.division)>=0&&[undefined,'M','F'].includes(p.gender))))fail('Invalid sub');
  for(const d of s.divisions){const n=s.teams.filter(t=>t.division===d.id).length;if(!Number.isInteger(d.playoffSpots)||d.playoffSpots<0||d.playoffSpots>n)fail('Invalid playoff spots')}
  for(const m of s.matches){
