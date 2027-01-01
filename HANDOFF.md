@@ -4,7 +4,7 @@ Updated 2027-01-01 Eastern
 
 ## State
 
-Version 0.1.31. Node tests (36) and Python tests (3) pass; ESLint and ruff clean.
+Version 0.1.32. Node tests (36) and Python tests (3) pass; ESLint and ruff clean.
 **Nothing since v0.1.4 is committed, pushed or uploaded.** The live site is still v0.1.4.
 
 Added since v0.1.4 (detail in `CHANGELOG.md`): next-game countdown, captains and
@@ -36,7 +36,7 @@ Deleting only the matches whose id starts with `test-` (and setting
 - New data fields must be added to the allowlist in `scripts/public-season.mjs`.
 - Names are first name and last initial. No contact details for anyone.
 - Captain-only documents are confidential; never publish their phones or emails.
-- An old roster PDF once sat in the public docs folder. Keep rosters in the protected folder.
+- `deploy/volleyball/docs/` is for files uploaded by hand. It is public once uploaded.
 
 ## Commands
 

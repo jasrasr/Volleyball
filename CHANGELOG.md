@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.32 — 2027-01-01
+- Add `deploy/volleyball/docs/` for team review files; git ignores everything in it except `.gitkeep`.
+
 ## 0.1.31 — 2027-01-01
 - Add league links to the schedule sheet, standings sheet and Grace Church volleyball.
 

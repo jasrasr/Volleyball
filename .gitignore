@@ -5,3 +5,6 @@ node_modules/
 *.log
 .DS_Store
 __pycache__/
+# Files uploaded by hand for the team: never commit them.
+deploy/volleyball/docs/*
+!deploy/volleyball/docs/.gitkeep
