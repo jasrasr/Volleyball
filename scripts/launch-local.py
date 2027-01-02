@@ -1,10 +1,10 @@
 # File Name: scripts/launch-local.py
 # Author: Jason Lamb (with help from ChatGPT)
 # Description: Start a loopback-only editor on a random available port.
-# Revision: 1.0.0
+# Revision: 1.0.1
 # Created Date: 2026-12-31
-# Modified Date: 2026-12-31
-# Changelog: 1.0.0 - Random port, browser launch and persistent local draft.
+# Modified Date: 2027-01-01
+# Changelog: 1.0.1 - Stop the browser caching page files.; 1.0.0 - Random port, browser launch and persistent local draft.
 import argparse
 import importlib.util
 import json
@@ -33,6 +33,10 @@ def create_server(draft=DRAFT):
     class Handler(SimpleHTTPRequestHandler):
         def __init__(self, *args, **kwargs):
             super().__init__(*args, directory=str(ROOT), **kwargs)
+        def end_headers(self):
+            # Otherwise F5 can keep an old stylesheet next to a new page.
+            self.send_header("Cache-Control", "no-store")
+            super().end_headers()
         def valid_host(self):
             return self.headers.get("Host") == f"127.0.0.1:{self.server.server_port}"
         def authorized(self):
@@ -43,7 +47,6 @@ def create_server(draft=DRAFT):
             data = json.dumps(payload).encode()
             self.send_response(status)
             self.send_header("Content-Type", "application/json")
-            self.send_header("Cache-Control", "no-store")
             self.send_header("X-Content-Type-Options", "nosniff")
             self.send_header("Content-Length", str(len(data)))
             self.end_headers()

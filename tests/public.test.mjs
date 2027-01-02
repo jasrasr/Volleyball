@@ -24,7 +24,7 @@ test('all teams have equal public presentation and Elo is explained',()=>{
 
 test('column subtitles and detailed explanations are published',()=>{
  const js=read('deploy/volleyball/app.js'),css=read('deploy/volleyball/styles.css'),docs=read('README.md');
- for(const caption of ['Division position','Number & name','Games played','Games won','Games lost','Win rate','Strength rating','Qualify chance','Game night','Opponents','Season stage','Fixture state','Game scores']){
+ for(const caption of ['Division position','Number & name','Games played','Games won','Games lost','Win rate','Strength rating','Qualify chance','Game night','Opponents','Season stage','Match state','Game scores']){
   assert.ok(js.includes(caption),caption);assert.ok(docs.includes(caption),caption);
  }
  assert.ok(js.includes('scope="col"'));assert.ok(css.includes('.col-subtitle'));assert.ok(js.includes('standingsHead'));assert.ok(js.includes('fixtureHead'));

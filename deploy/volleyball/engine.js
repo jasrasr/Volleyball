@@ -2,10 +2,10 @@
 File Name: volleyball/engine.js
 Author: Jason Lamb (with help from ChatGPT and Claude)
 Description: Standings and forecast calculations
-Revision: 1.0.15
+Revision: 1.0.18
 Created Date: 2026-12-31
 Modified Date: 2027-01-01
-Changelog: Rev 1.0.15 - Add the announcement banner.; Rev 1.0.14 - Read and compare page versions.; Rev 1.0.13 - Rank your division level first.; Rev 1.0.12 - Rank free players at your level higher.; Rev 1.0.11 - Add table column filtering.; Rev 1.0.10 - Order by drive time.; Rev 1.0.9 - Add the preferred-order key with venue distance.; Rev 1.0.8 - Validate captain gender.; Rev 1.0.7 - Sort table rows.; Rev 1.0.6 - Read and write the page address.; Rev 1.0.5 - Offer two-level subs to the lower level.; Rev 1.0.4 - Support games-won results.; Rev 1.0.3 - Exclude teams with overlapping games from the sub finder.; Rev 1.0.2 - Validate and order players with gender.; Rev 1.0.1 - Next game dates, sub eligibility, short names and roster order.; Rev 1.0.0 - Initial public website mirror.
+Changelog: Rev 1.0.18 - Count games won.; Rev 1.0.17 - Decide the winner of a game.; Rev 1.0.16 - Say match instead of fixture in messages.; Rev 1.0.15 - Add the announcement banner.; Rev 1.0.14 - Read and compare page versions.; Rev 1.0.13 - Rank your division level first.; Rev 1.0.12 - Rank free players at your level higher.; Rev 1.0.11 - Add table column filtering.; Rev 1.0.10 - Order by drive time.; Rev 1.0.9 - Add the preferred-order key with venue distance.; Rev 1.0.8 - Validate captain gender.; Rev 1.0.7 - Sort table rows.; Rev 1.0.6 - Read and write the page address.; Rev 1.0.5 - Offer two-level subs to the lower level.; Rev 1.0.4 - Support games-won results.; Rev 1.0.3 - Exclude teams with overlapping games from the sub finder.; Rev 1.0.2 - Validate and order players with gender.; Rev 1.0.1 - Next game dates, sub eligibility, short names and roster order.; Rev 1.0.0 - Initial public website mirror.
 */
 // League calculations are independent of the UI. No historical season inputs.
 export const BASE_ELO=1500;
@@ -16,6 +16,16 @@ export const bestOfFive=p=>p**3*(1+3*(1-p)+6*(1-p)**2);
 export const nightDistribution=p=>[0,1,2,3,4].map(w=>[1,4,6,4,1][w]*p**w*(1-p)**(4-w));
 const fail=m=>{throw new Error(m)};
 const scoreGames=m=>m.games??[];
+// Games won by the first and second team.
+export function gamesWon(games){
+ const winners=games.map(([home,away])=>gameWinner(home,away));
+ return ['home','away'].map(side=>winners.filter(w=>w===side).length);
+}
+// Who took a game. No 25-point minimum: games can be cut short for time.
+export function gameWinner(home,away){
+ if(String(home)===''||String(away)===''||Number(home)===Number(away))return null;
+ return Number(home)>Number(away)?'home':'away';
+}
 // League nights are weekly from the start date, so they fall on Thursdays.
 // A game night stays "next" for the whole of that day, in the viewer's local date.
 export function nextGame(startDate,endMonth,now=new Date()){
@@ -115,12 +125,12 @@ export function validate(s){
  if(s.subs!==undefined&&(!Array.isArray(s.subs)||!s.subs.every(p=>typeof p?.name==='string'&&p.name.trim()&&p.name.length<=100&&typeof p.division==='string'&&lowest(levels(s),p.division)>=0&&[undefined,'M','F'].includes(p.gender))))fail('Invalid sub');
  for(const d of s.divisions){const n=s.teams.filter(t=>t.division===d.id).length;if(!Number.isInteger(d.playoffSpots)||d.playoffSpots<0||d.playoffSpots>n)fail('Invalid playoff spots')}
  for(const m of s.matches){
-  if(!m.id||matchIds.has(m.id))fail('Duplicate or missing fixture ID');matchIds.add(m.id);
+  if(!m.id||matchIds.has(m.id))fail('Duplicate or missing match ID');matchIds.add(m.id);
   if(!ids.has(m.home)||!ids.has(m.away)||m.home===m.away)fail('Invalid teams');
-  if(s.teams.find(t=>t.id===m.home).division!==s.teams.find(t=>t.id===m.away).division)fail('Cross-division fixture not supported until rules confirmed');
-  if(!/^\d{4}-\d{2}-\d{2}$/.test(m.date)||Number.isNaN(Date.parse(m.date)))fail('Invalid fixture date');
-  if(!['regular','semifinal','final'].includes(m.phase)||!['scheduled','completed','postponed','cancelled'].includes(m.status))fail('Invalid fixture phase/status');
-  if(m.status!=='completed'&&scoreGames(m).length)fail('Only completed fixtures may have results');
+  if(s.teams.find(t=>t.id===m.home).division!==s.teams.find(t=>t.id===m.away).division)fail('Cross-division match not supported until rules confirmed');
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(m.date)||Number.isNaN(Date.parse(m.date)))fail('Invalid match date');
+  if(!['regular','semifinal','final'].includes(m.phase)||!['scheduled','completed','postponed','cancelled'].includes(m.status))fail('Invalid match phase/status');
+  if(m.status!=='completed'&&scoreGames(m).length)fail('Only completed matches may have results');
   const games=scoreGames(m);let w=0,l=0;
   // "wins" records games won per side when point scores are not kept.
   if(m.wins!==undefined){

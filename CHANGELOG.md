@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.1.52 — 2027-01-01
+- Show Game 5 only for semifinals and finals.
+- Colour the winner's score box in dark mode too.
+- Local editor: stop the browser keeping old page files.
+
+## 0.1.51 — 2027-01-01
+- Show each match result as games won and lost, in the form and the results list.
+
+## 0.1.50 — 2027-01-01
+- Put each game's two scores in their own box.
+
+## 0.1.49 — 2027-01-01
+- Label the score boxes with each team's number.
+- Highlight the winner of each game.
+
+## 0.1.48 — 2027-01-01
+- Show "Team 1" and "Team 2" instead of home and away.
+
+## 0.1.47 — 2027-01-01
+- Use "match" instead of "fixture" in the site's wording.
+
 ## 0.1.46 — 2027-01-01
 - Fix the version table reporting "different files" for a live site that matches.
 

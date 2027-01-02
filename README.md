@@ -1,6 +1,6 @@
 # Volleyball 2027
 
-Season tracker for 54 teams across seven divisions, with equal presentation for every team. Version 0.1.46 is a standalone, responsive, dependency-free web application suitable for shared hosting or GitHub Pages.
+Season tracker for 54 teams across seven divisions, with equal presentation for every team. Version 0.1.52 is a standalone, responsive, dependency-free web application suitable for shared hosting or GitHub Pages.
 
 ## Dashboard column guide
 
@@ -24,10 +24,10 @@ A dash means a value is unavailable. Forecasts are estimates, not official stand
 | Column | Subtitle | Meaning |
 |---|---|---|
 | Date | Game night | Date and scheduled start time. |
-| Teams | Opponents | Home and away teams playing the fixture. |
+| Teams | Opponents | The two teams playing the match. |
 | Phase | Season stage | Regular season, semifinal or final. |
-| Status | Fixture state | Scheduled, completed, postponed or cancelled. |
-| Results | Game scores | Individual game scores in home–away order. A dash means no recorded scores. |
+| Status | Match state | Scheduled, completed, postponed or cancelled. |
+| Results | Game scores | Who won the match and by how many games, then each score in the same order as the teams. A dash means no result. |
 
 ## Find a sub
 
@@ -45,7 +45,7 @@ uv run --with openpyxl python scripts/import-workbook.py "C:\path\Standings 2027
 node scripts/build-public.mjs
 ```
 
-`--check` only reports. A 2027 workbook fills team names, the schedule and games won; importing again replaces the earlier imported rows and keeps fixtures typed in by hand. Rosters and captains are not changed. Afterwards, mark the schedule complete on the Data page once every remaining fixture is in, and reset the local draft so it does not hide the import.
+`--check` only reports. A 2027 workbook fills team names, the schedule and games won; importing again replaces the earlier imported rows and keeps matches typed in by hand. Rosters and captains are not changed. Afterwards, mark the schedule complete on the Data page once every remaining match is in, and reset the local draft so it does not hide the import.
 
 The address records the page, division and team, so refreshing or bookmarking returns to the same view.
 
@@ -74,9 +74,9 @@ The launcher binds to loopback and selects a free port automatically, prints the
 
 ## Updating the league
 
-1. Choose the division. In Schedule & results, add the official fixtures with date, time, venue and teams.
-2. Mark a fixture completed to enter each game score. The regular-season night must have four games. A playoff series ends immediately when one side wins three.
-3. Choose Data and check **Complete regular-season schedule verified** only after all remaining fixtures across the league are entered.
+1. Choose the division. In Schedule & results, add the official matches with date, time, venue and teams.
+2. Mark a match completed to enter each game score. The regular-season night must have four games. A playoff series ends immediately when one side wins three.
+3. Choose Data and check **Complete regular-season schedule verified** only after all remaining matches across the league are entered.
 4. After each weekly results update, save a snapshot. Then use **Publish** (above). Export season JSON is still there for backups and moving data between computers.
 5. Drafts saved by the launcher persist in `~/.volleyball/season-draft.json` across random ports. Existing fixed-port browser drafts must be exported from the old browser session and imported once into the new editor; after a new shared dataset is published, export any outstanding edits before resetting local changes. Import/export supports transferring data between devices.
 
@@ -84,9 +84,9 @@ The Data page is a local editing utility, not an authenticated multi-user admin 
 
 ## Rules and source limitations
 
-- Season starts January 7, 2027. Thursdays 6:30, 7:50 or 9:10 PM; last two weeks of April season reserved for semifinals/finals (exact dates pending). The dashboard shows "Season starts Jan 7" through January 7, then "Next game" with the coming Thursday and a countdown, and "Season complete" after April. It assumes a game every Thursday and does not read fixtures, so skipped weeks are not reflected.
+- Season starts January 7, 2027. Thursdays 6:30, 7:50 or 9:10 PM; last two weeks of April season reserved for semifinals/finals (exact dates pending). The dashboard shows "Season starts Jan 7" through January 7, then "Next game" with the coming Thursday and a countdown, and "Season complete" after April. It assumes a game every Thursday and does not read the schedule, so skipped weeks are not reflected.
 - Four games/night against the same team; official ranking by individual-game winning percentage, not nightly record. Equal percentages share displayed rank; official tiebreakers pending.
-- Bye weeks need no fixture. Postponed fixtures remain pending; canceled fixtures are excluded.
+- Bye weeks need no match. Postponed matches remain pending; canceled matches are excluded.
 - Top half of divisions qualify (27 spots). Best-of-five single-elimination playoff series. Bracket/seeding rules pending, so championship probabilities are **not** fabricated.
 - Seven divisions, 54 numbered teams and six venues. Team names come from the league's 2027 teams listing. Seven teams from other churches have a captain but no roster. Team captain names are optional, entered on the Data page and published on the public dashboard. Team rosters and the sub list come from the 2027 team listing and hold first names and last initials only. Rosters list the captain first, then players A–Z by first name, each marked (M) male or (F) female, as are subs; each captain is shown in bold blue. No contact information or source roster PDFs are included.
 - No previous-season results: each team starts on equal Elo 1500. Elo estimates relative strength for forecasts only; rankings still use official winning percentage. Before a complete schedule, show neutral preseason probabilities only; after any results but before the complete schedule, placement forecasts are unavailable.
@@ -95,7 +95,7 @@ The Data page is a local editing utility, not an authenticated multi-user admin 
 
 ## Files
 
-- `data/season.json`: versioned shared season data, fixtures and snapshots
+- `data/season.json`: versioned shared season data, matches and snapshots
 - `engine.mjs`: validation, game stats, Elo, percentage ranks and forecasts
 - `index.html`, `app.mjs`, `styles.css`: responsive dashboard and local data editor
 - `tests/engine.test.mjs`: calculation tests
@@ -108,7 +108,7 @@ document-root subdirectory named `volleyball` (for example, `public_html/volleyb
 if that is the correct document root for jasr.me). Keep the `data/` directory intact.
 
 The deployment folder is a read-only public dashboard. Browser-local editing,
-fixture entry and the Data navigation are disabled; it reads the published JSON.
+match entry and the Data navigation are disabled; it reads the published JSON.
 The separate source application remains the local editor. This is not yet a
 server-side authenticated admin panel.
 

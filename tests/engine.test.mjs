@@ -1,7 +1,7 @@
 import {readFileSync} from 'node:fs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {validate,standings,rank,forecast,bounds,nightDistribution,bestOfFive,nextGame,eligibleSubs,subTeams,shortName,rosterOrder,readAddress,writeAddress,sortRows,preferenceKey,filterRows,versionFrom,isNewer} from '../engine.mjs';
+import {validate,standings,rank,forecast,bounds,nightDistribution,bestOfFive,nextGame,eligibleSubs,subTeams,shortName,rosterOrder,readAddress,writeAddress,sortRows,preferenceKey,filterRows,versionFrom,isNewer,gameWinner,gamesWon} from '../engine.mjs';
 const seed=()=>{const s=JSON.parse(readFileSync(new URL('../data/season.json',import.meta.url)));s.matches=[];s.rules.scheduleComplete=false;return s};
 const match=(id,home,away,games,status='completed',phase='regular')=>({id,date:'2027-01-07',home,away,phase,status,games});
 test('54 teams, seven divisions, 27 playoff spots; neutral baseline',()=>{let s=validate(seed());assert.equal(s.teams.length,54);assert.equal(s.divisions.length,7);assert.equal(s.divisions.reduce((a,d)=>a+d.playoffSpots,0),27);let f=forecast(s,'B #1');assert.equal(f.teams.length,10);assert.equal(f.teams.find(t=>t.id===32).playoff,.5);assert.equal(f.teams[0].placements[0],.1);});
@@ -133,3 +133,5 @@ test('announcement is optional short text',()=>{
  const s=seed();s.announcement='No games Jan 14.';assert.doesNotThrow(()=>validate(s));
  for(const bad of [5,'x'.repeat(201)]){s.announcement=bad;assert.throws(()=>validate(s),/Invalid announcement/)}
 });
+test('game winner needs no minimum score, so time-shortened games count',()=>{assert.equal(gameWinner(25,23),'home');assert.equal(gameWinner('12','18'),'away');assert.equal(gameWinner(20,20),null);assert.equal(gameWinner('','18'),null);});
+test('games won counts finished games and ignores blank ones',()=>{assert.deepEqual(gamesWon([[25,20],[18,25],[27,25],[14,11],['','']]),[3,1]);assert.deepEqual(gamesWon([]),[0,0]);});

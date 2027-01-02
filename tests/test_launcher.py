@@ -47,5 +47,16 @@ class LauncherTests(unittest.TestCase):
                     server.shutdown()
                     server.server_close()
 
+    def test_page_files_are_never_cached(self):
+        server = launcher.create_server(Path("unused.json"))
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        try:
+            for name in ("styles.css", "app.mjs", "engine.mjs", "index.html"):
+                with urlopen(f"http://127.0.0.1:{server.server_port}/{name}") as response:
+                    self.assertEqual(response.headers.get_all("Cache-Control"), ["no-store"], name)
+        finally:
+            server.shutdown()
+            server.server_close()
+
 if __name__ == "__main__":
     unittest.main()
