@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.55 — 2027-01-02
+- Publish league data: announcement.
+
+## 0.1.54 — 2027-01-02
+- Load the 2027 schedule (378 matches) and final rosters, and mark the schedule complete.
+- Match form: offer the later start times the schedule uses, and allow double-headers.
+
+## 0.1.53 — 2027-01-02
+- Offer only the 6:30, 7:50 and 9:10 PM start times for a match.
+
 ## 0.1.52 — 2027-01-01
 - Show Game 5 only for semifinals and finals.
 - Colour the winner's score box in dark mode too.

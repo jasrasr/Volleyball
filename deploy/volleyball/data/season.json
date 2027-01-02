@@ -3,10 +3,12 @@
     "File Name": "volleyball/data/season.json",
     "Author": "Jason Lamb (with help from ChatGPT and Claude)",
     "Description": "Public season data",
-    "Revision": "1.0.15",
+    "Revision": "1.0.17",
     "Created Date": "2026-12-31",
-    "Modified Date": "2027-01-01",
+    "Modified Date": "2027-01-02",
     "Changelog": [
+      "Rev 1.0.17 - Publish league data for 0.1.55.",
+      "Rev 1.0.16 - Add the 2027 schedule and final rosters.",
       "Rev 1.0.15 - Publish league data for 0.1.45.",
       "Rev 1.0.14 - Publish league data for 0.1.40.",
       "Rev 1.0.13 - Publish league data for 0.1.38.",
@@ -37,7 +39,7 @@
     "playoffWeeks": 2,
     "playoffBestOf": 5,
     "playoffBracket": null,
-    "scheduleComplete": false
+    "scheduleComplete": true
   },
   "divisions": [
     {
@@ -256,7 +258,7 @@
         },
         {
           "gender": "F",
-          "name": "Grace N."
+          "name": "Grace V."
         },
         {
           "gender": "M",
@@ -632,38 +634,46 @@
     },
     {
       "id": 17,
-      "name": "Setting Ducks",
+      "name": "Wright Stuff",
       "division": "BB #1",
       "nameNeedsVerification": false,
-      "captain": "Shannon M.",
+      "captain": "Matt W.",
       "players": [
         {
-          "gender": "M",
-          "name": "Kyle B."
-        },
-        {
-          "gender": "M",
-          "name": "Nathan B."
-        },
-        {
-          "gender": "M",
-          "name": "Nick B."
-        },
-        {
-          "gender": "M",
-          "name": "Jackson G."
+          "gender": "F",
+          "name": "Savannah B."
         },
         {
           "gender": "F",
-          "name": "Lexi M."
+          "name": "Lynn F."
         },
         {
           "gender": "F",
-          "name": "Shannon M."
+          "name": "Amy W."
+        },
+        {
+          "gender": "M",
+          "name": "Colton W."
+        },
+        {
+          "gender": "M",
+          "name": "Grady W."
+        },
+        {
+          "gender": "M",
+          "name": "Jaremy W."
+        },
+        {
+          "gender": "M",
+          "name": "Matt W."
+        },
+        {
+          "gender": "M",
+          "name": "Vince W."
         },
         {
           "gender": "F",
-          "name": "Andreea N."
+          "name": "Whitney W."
         }
       ]
     },
@@ -862,46 +872,38 @@
     },
     {
       "id": 24,
-      "name": "Wright Stuff",
+      "name": "Setting Ducks",
       "division": "BB #2",
       "nameNeedsVerification": false,
-      "captain": "Matt W.",
+      "captain": "Shannon M.",
       "players": [
         {
-          "gender": "F",
-          "name": "Savannah B."
-        },
-        {
-          "gender": "F",
-          "name": "Lynn F."
-        },
-        {
-          "gender": "F",
-          "name": "Amy W."
+          "gender": "M",
+          "name": "Kyle B."
         },
         {
           "gender": "M",
-          "name": "Colton W."
+          "name": "Nathan B."
         },
         {
           "gender": "M",
-          "name": "Grady W."
+          "name": "Nick B."
         },
         {
           "gender": "M",
-          "name": "Jaremy W."
-        },
-        {
-          "gender": "M",
-          "name": "Matt W."
-        },
-        {
-          "gender": "M",
-          "name": "Vince W."
+          "name": "Jackson G."
         },
         {
           "gender": "F",
-          "name": "Whitney W."
+          "name": "Lexi M."
+        },
+        {
+          "gender": "F",
+          "name": "Shannon M."
+        },
+        {
+          "gender": "F",
+          "name": "Andreea N."
         }
       ]
     },
@@ -1520,10 +1522,6 @@
           "name": "Alyssa B."
         },
         {
-          "gender": "M",
-          "name": "Scott M."
-        },
-        {
           "gender": "F",
           "name": "Hannah N."
         },
@@ -1534,6 +1532,10 @@
         {
           "gender": "M",
           "name": "Chad S."
+        },
+        {
+          "gender": "M",
+          "name": "Jeff W."
         }
       ]
     },
@@ -1594,6 +1596,10 @@
           "name": "Tom K."
         },
         {
+          "gender": "M",
+          "name": "Scott M."
+        },
+        {
           "gender": "F",
           "name": "Lucille P."
         },
@@ -1607,11 +1613,7 @@
         },
         {
           "gender": "F",
-          "name": "Liliia V."
-        },
-        {
-          "gender": "M",
-          "name": "Jeff W."
+          "name": "Christy W."
         }
       ]
     },
@@ -1693,7 +1695,7 @@
         },
         {
           "gender": "F",
-          "name": "Christy W."
+          "name": "Liliia V."
         }
       ]
     },
@@ -1743,7 +1745,7 @@
       "players": [
         {
           "gender": "M",
-          "name": "Alex H."
+          "name": "Scott G."
         },
         {
           "gender": "M",
@@ -1751,7 +1753,7 @@
         },
         {
           "gender": "F",
-          "name": "Emmalee H."
+          "name": "Cindy K."
         },
         {
           "gender": "F",
@@ -1797,10 +1799,6 @@
         {
           "gender": "F",
           "name": "Anna S."
-        },
-        {
-          "gender": "F",
-          "name": "Julie Z."
         }
       ]
     },
@@ -1813,19 +1811,19 @@
       "players": [
         {
           "gender": "M",
+          "name": "Alex H."
+        },
+        {
+          "gender": "F",
+          "name": "Emmalee H."
+        },
+        {
+          "gender": "M",
           "name": "Sam K."
         },
         {
           "gender": "F",
-          "name": "Cindy K."
-        },
-        {
-          "gender": "F",
           "name": "Elizabeth L."
-        },
-        {
-          "gender": "M",
-          "name": "Luke R."
         },
         {
           "gender": "M",
@@ -1948,7 +1946,4166 @@
       }
     }
   ],
-  "matches": [],
+  "matches": [
+    {
+      "id": "s27-2027-01-07-1830-28-31",
+      "date": "2027-01-07",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 28,
+      "away": 31,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-1830-33-36",
+      "date": "2027-01-07",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 33,
+      "away": 36,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-1830-5-6",
+      "date": "2027-01-07",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 5,
+      "away": 6,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-1830-13-14",
+      "date": "2027-01-07",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 13,
+      "away": 14,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-1830-9-18",
+      "date": "2027-01-07",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 9,
+      "away": 18,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-1830-12-16",
+      "date": "2027-01-07",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 12,
+      "away": 16,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-1830-40-42",
+      "date": "2027-01-07",
+      "time": "18:30",
+      "venue": "Parma Park Church of God",
+      "home": 40,
+      "away": 42,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-1950-43-44",
+      "date": "2027-01-07",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 43,
+      "away": 44,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-1950-48-50",
+      "date": "2027-01-07",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 48,
+      "away": 50,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-1950-3-8",
+      "date": "2027-01-07",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 3,
+      "away": 8,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-1950-20-23",
+      "date": "2027-01-07",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 20,
+      "away": 23,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-1950-21-25",
+      "date": "2027-01-07",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 21,
+      "away": 25,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-1950-29-32",
+      "date": "2027-01-07",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 29,
+      "away": 32,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-1950-34-35",
+      "date": "2027-01-07",
+      "time": "19:50",
+      "venue": "Parma Park Church of God",
+      "home": 34,
+      "away": 35,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-2015-19-24",
+      "date": "2027-01-07",
+      "time": "20:15",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 19,
+      "away": 24,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-2015-22-26",
+      "date": "2027-01-07",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 22,
+      "away": 26,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-2015-51-52",
+      "date": "2027-01-07",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 51,
+      "away": 52,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-2110-45-49",
+      "date": "2027-01-07",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 45,
+      "away": 49,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-2110-46-47",
+      "date": "2027-01-07",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 46,
+      "away": 47,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-2110-1-2",
+      "date": "2027-01-07",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 1,
+      "away": 2,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-2110-4-7",
+      "date": "2027-01-07",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 4,
+      "away": 7,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-2110-27-30",
+      "date": "2027-01-07",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 27,
+      "away": 30,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-2110-39-41",
+      "date": "2027-01-07",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 39,
+      "away": 41,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-2110-37-38",
+      "date": "2027-01-07",
+      "time": "21:10",
+      "venue": "Parma Park Church of God",
+      "home": 37,
+      "away": 38,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-2135-15-17",
+      "date": "2027-01-07",
+      "time": "21:35",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 15,
+      "away": 17,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-2135-10-11",
+      "date": "2027-01-07",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 10,
+      "away": 11,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-07-2135-53-54",
+      "date": "2027-01-07",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 53,
+      "away": 54,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-1830-27-36",
+      "date": "2027-01-14",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 27,
+      "away": 36,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-1830-40-43",
+      "date": "2027-01-14",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 40,
+      "away": 43,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-1830-9-16",
+      "date": "2027-01-14",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 9,
+      "away": 16,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-1830-51-54",
+      "date": "2027-01-14",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 51,
+      "away": 54,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-1830-21-26",
+      "date": "2027-01-14",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 21,
+      "away": 26,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-1830-38-41",
+      "date": "2027-01-14",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 38,
+      "away": 41,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-1830-30-34",
+      "date": "2027-01-14",
+      "time": "18:30",
+      "venue": "Parma Park Church of God",
+      "home": 30,
+      "away": 34,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-1950-28-32",
+      "date": "2027-01-14",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 28,
+      "away": 32,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-1950-45-46",
+      "date": "2027-01-14",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 45,
+      "away": 46,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-1950-11-13",
+      "date": "2027-01-14",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 11,
+      "away": 13,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-1950-52-53",
+      "date": "2027-01-14",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 52,
+      "away": 53,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-1950-19-22",
+      "date": "2027-01-14",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 19,
+      "away": 22,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-1950-31-35",
+      "date": "2027-01-14",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 31,
+      "away": 35,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-1950-37-42",
+      "date": "2027-01-14",
+      "time": "19:50",
+      "venue": "Parma Park Church of God",
+      "home": 37,
+      "away": 42,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-2015-14-15",
+      "date": "2027-01-14",
+      "time": "20:15",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 14,
+      "away": 15,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-2110-47-48",
+      "date": "2027-01-14",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 47,
+      "away": 48,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-2110-49-50",
+      "date": "2027-01-14",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 49,
+      "away": 50,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-2110-10-12",
+      "date": "2027-01-14",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 10,
+      "away": 12,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-2110-23-24",
+      "date": "2027-01-14",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 23,
+      "away": 24,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-2110-20-25",
+      "date": "2027-01-14",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 20,
+      "away": 25,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-2110-29-33",
+      "date": "2027-01-14",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 29,
+      "away": 33,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-2110-39-44",
+      "date": "2027-01-14",
+      "time": "21:10",
+      "venue": "Parma Park Church of God",
+      "home": 39,
+      "away": 44,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-14-2135-17-18",
+      "date": "2027-01-14",
+      "time": "21:35",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 17,
+      "away": 18,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-1830-31-36",
+      "date": "2027-01-21",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 31,
+      "away": 36,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-1830-32-33",
+      "date": "2027-01-21",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 32,
+      "away": 33,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-1830-2-7",
+      "date": "2027-01-21",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 2,
+      "away": 7,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-1830-3-6",
+      "date": "2027-01-21",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 3,
+      "away": 6,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-1830-27-35",
+      "date": "2027-01-21",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 27,
+      "away": 35,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-1830-45-50",
+      "date": "2027-01-21",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 45,
+      "away": 50,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-1830-38-42",
+      "date": "2027-01-21",
+      "time": "18:30",
+      "venue": "Parma Park Church of God",
+      "home": 38,
+      "away": 42,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-1950-19-20",
+      "date": "2027-01-21",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 19,
+      "away": 20,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-1950-39-40",
+      "date": "2027-01-21",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 39,
+      "away": 40,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-1950-1-8",
+      "date": "2027-01-21",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 1,
+      "away": 8,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-1950-13-16",
+      "date": "2027-01-21",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 13,
+      "away": 16,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-1950-28-30",
+      "date": "2027-01-21",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 28,
+      "away": 30,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-1950-47-49",
+      "date": "2027-01-21",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 47,
+      "away": 49,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-1950-41-44",
+      "date": "2027-01-21",
+      "time": "19:50",
+      "venue": "Parma Park Church of God",
+      "home": 41,
+      "away": 44,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-2015-9-14",
+      "date": "2027-01-21",
+      "time": "20:15",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 9,
+      "away": 14,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-2015-21-22",
+      "date": "2027-01-21",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 21,
+      "away": 22,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-2015-51-53",
+      "date": "2027-01-21",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 51,
+      "away": 53,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-2110-11-12",
+      "date": "2027-01-21",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 11,
+      "away": 12,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-2110-15-18",
+      "date": "2027-01-21",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 15,
+      "away": 18,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-2110-4-5",
+      "date": "2027-01-21",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 4,
+      "away": 5,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-2110-23-25",
+      "date": "2027-01-21",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 23,
+      "away": 25,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-2110-29-34",
+      "date": "2027-01-21",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 29,
+      "away": 34,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-2110-46-48",
+      "date": "2027-01-21",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 46,
+      "away": 48,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-2110-37-43",
+      "date": "2027-01-21",
+      "time": "21:10",
+      "venue": "Parma Park Church of God",
+      "home": 37,
+      "away": 43,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-2135-24-26",
+      "date": "2027-01-21",
+      "time": "21:35",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 24,
+      "away": 26,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-2135-10-17",
+      "date": "2027-01-21",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 10,
+      "away": 17,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-21-2135-52-54",
+      "date": "2027-01-21",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 52,
+      "away": 54,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-1830-22-25",
+      "date": "2027-01-28",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 22,
+      "away": 25,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-1830-38-43",
+      "date": "2027-01-28",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 38,
+      "away": 43,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-1830-20-24",
+      "date": "2027-01-28",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 20,
+      "away": 24,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-1830-23-26",
+      "date": "2027-01-28",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 23,
+      "away": 26,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-1830-1-5",
+      "date": "2027-01-28",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 1,
+      "away": 5,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-1830-2-4",
+      "date": "2027-01-28",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 2,
+      "away": 4,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-1830-39-42",
+      "date": "2027-01-28",
+      "time": "18:30",
+      "venue": "Parma Park Church of God",
+      "home": 39,
+      "away": 42,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-1950-11-14",
+      "date": "2027-01-28",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 11,
+      "away": 14,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-1950-31-32",
+      "date": "2027-01-28",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 31,
+      "away": 32,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-1950-9-15",
+      "date": "2027-01-28",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 9,
+      "away": 15,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-1950-46-49",
+      "date": "2027-01-28",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 46,
+      "away": 49,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-1950-3-7",
+      "date": "2027-01-28",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 3,
+      "away": 7,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-1950-27-28",
+      "date": "2027-01-28",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 27,
+      "away": 28,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-1950-30-36",
+      "date": "2027-01-28",
+      "time": "19:50",
+      "venue": "Parma Park Church of God",
+      "home": 30,
+      "away": 36,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-2015-13-17",
+      "date": "2027-01-28",
+      "time": "20:15",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 13,
+      "away": 17,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-2015-10-16",
+      "date": "2027-01-28",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 10,
+      "away": 16,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-2015-53-54",
+      "date": "2027-01-28",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 53,
+      "away": 54,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-2110-33-34",
+      "date": "2027-01-28",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 33,
+      "away": 34,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-2110-40-44",
+      "date": "2027-01-28",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 40,
+      "away": 44,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-2110-45-48",
+      "date": "2027-01-28",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 45,
+      "away": 48,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-2110-47-50",
+      "date": "2027-01-28",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 47,
+      "away": 50,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-2110-6-8",
+      "date": "2027-01-28",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 6,
+      "away": 8,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-2110-29-35",
+      "date": "2027-01-28",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 29,
+      "away": 35,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-2110-37-41",
+      "date": "2027-01-28",
+      "time": "21:10",
+      "venue": "Parma Park Church of God",
+      "home": 37,
+      "away": 41,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-2135-12-18",
+      "date": "2027-01-28",
+      "time": "21:35",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 12,
+      "away": 18,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-2135-19-21",
+      "date": "2027-01-28",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 19,
+      "away": 21,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-01-28-2135-51-52",
+      "date": "2027-01-28",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 51,
+      "away": 52,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-1830-30-32",
+      "date": "2027-02-04",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 30,
+      "away": 32,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-1830-31-34",
+      "date": "2027-02-04",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 31,
+      "away": 34,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-1830-22-23",
+      "date": "2027-02-04",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 22,
+      "away": 23,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-1830-48-49",
+      "date": "2027-02-04",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 48,
+      "away": 49,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-1830-12-13",
+      "date": "2027-02-04",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 12,
+      "away": 13,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-1830-24-25",
+      "date": "2027-02-04",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 24,
+      "away": 25,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-1830-41-42",
+      "date": "2027-02-04",
+      "time": "18:30",
+      "venue": "Parma Park Church of God",
+      "home": 41,
+      "away": 42,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-1950-2-5",
+      "date": "2027-02-04",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 2,
+      "away": 5,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-1950-39-43",
+      "date": "2027-02-04",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 39,
+      "away": 43,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-1950-1-3",
+      "date": "2027-02-04",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 1,
+      "away": 3,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-1950-45-47",
+      "date": "2027-02-04",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 45,
+      "away": 47,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-1950-9-11",
+      "date": "2027-02-04",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 9,
+      "away": 11,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-1950-27-29",
+      "date": "2027-02-04",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 27,
+      "away": 29,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-1950-33-35",
+      "date": "2027-02-04",
+      "time": "19:50",
+      "venue": "Parma Park Church of God",
+      "home": 33,
+      "away": 35,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-2015-14-17",
+      "date": "2027-02-04",
+      "time": "20:15",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 14,
+      "away": 17,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-2015-10-18",
+      "date": "2027-02-04",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 10,
+      "away": 18,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-2015-52-54",
+      "date": "2027-02-04",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 52,
+      "away": 54,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-2110-4-8",
+      "date": "2027-02-04",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 4,
+      "away": 8,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-2110-28-36",
+      "date": "2027-02-04",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 28,
+      "away": 36,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-2110-6-7",
+      "date": "2027-02-04",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 6,
+      "away": 7,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-2110-46-50",
+      "date": "2027-02-04",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 46,
+      "away": 50,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-2110-19-26",
+      "date": "2027-02-04",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 19,
+      "away": 26,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-2110-38-40",
+      "date": "2027-02-04",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 38,
+      "away": 40,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-2110-37-44",
+      "date": "2027-02-04",
+      "time": "21:10",
+      "venue": "Parma Park Church of God",
+      "home": 37,
+      "away": 44,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-2135-20-21",
+      "date": "2027-02-04",
+      "time": "21:35",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 20,
+      "away": 21,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-2135-15-16",
+      "date": "2027-02-04",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 15,
+      "away": 16,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-04-2135-51-53",
+      "date": "2027-02-04",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 51,
+      "away": 53,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-1830-9-16",
+      "date": "2027-02-11",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 9,
+      "away": 16,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-1830-27-34",
+      "date": "2027-02-11",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 27,
+      "away": 34,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-1830-1-6",
+      "date": "2027-02-11",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 1,
+      "away": 6,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-1830-29-36",
+      "date": "2027-02-11",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 29,
+      "away": 36,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-1830-46-48",
+      "date": "2027-02-11",
+      "time": "18:30",
+      "venue": "Parma Park Church of God",
+      "home": 46,
+      "away": 48,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-1950-19-25",
+      "date": "2027-02-11",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 19,
+      "away": 25,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-1950-32-35",
+      "date": "2027-02-11",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 32,
+      "away": 35,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-1950-2-8",
+      "date": "2027-02-11",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 2,
+      "away": 8,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-1950-28-33",
+      "date": "2027-02-11",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 28,
+      "away": 33,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-1950-47-49",
+      "date": "2027-02-11",
+      "time": "19:50",
+      "venue": "Parma Park Church of God",
+      "home": 47,
+      "away": 49,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-2015-17-18",
+      "date": "2027-02-11",
+      "time": "20:15",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 17,
+      "away": 18,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-2015-11-13",
+      "date": "2027-02-11",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 11,
+      "away": 13,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-2015-20-26",
+      "date": "2027-02-11",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 20,
+      "away": 26,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-2110-21-23",
+      "date": "2027-02-11",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 21,
+      "away": 23,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-2110-30-31",
+      "date": "2027-02-11",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 30,
+      "away": 31,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-2110-3-4",
+      "date": "2027-02-11",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 3,
+      "away": 4,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-2110-5-7",
+      "date": "2027-02-11",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 5,
+      "away": 7,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-2110-45-50",
+      "date": "2027-02-11",
+      "time": "21:10",
+      "venue": "Parma Park Church of God",
+      "home": 45,
+      "away": 50,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-2135-14-15",
+      "date": "2027-02-11",
+      "time": "21:35",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 14,
+      "away": 15,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-2135-10-12",
+      "date": "2027-02-11",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 10,
+      "away": 12,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-11-2135-22-24",
+      "date": "2027-02-11",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 22,
+      "away": 24,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-1830-27-35",
+      "date": "2027-02-18",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 27,
+      "away": 35,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-1830-45-48",
+      "date": "2027-02-18",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 45,
+      "away": 48,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-1830-3-5",
+      "date": "2027-02-18",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 3,
+      "away": 5,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-1830-19-23",
+      "date": "2027-02-18",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 19,
+      "away": 23,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-1830-29-34",
+      "date": "2027-02-18",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 29,
+      "away": 34,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-1830-52-53",
+      "date": "2027-02-18",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 52,
+      "away": 53,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-1830-42-43",
+      "date": "2027-02-18",
+      "time": "18:30",
+      "venue": "Parma Park Church of God",
+      "home": 42,
+      "away": 43,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-1950-32-33",
+      "date": "2027-02-18",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 32,
+      "away": 33,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-1950-46-49",
+      "date": "2027-02-18",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 46,
+      "away": 49,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-1950-2-6",
+      "date": "2027-02-18",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 2,
+      "away": 6,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-1950-12-14",
+      "date": "2027-02-18",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 12,
+      "away": 14,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-1950-38-44",
+      "date": "2027-02-18",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 38,
+      "away": 44,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-1950-51-54",
+      "date": "2027-02-18",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 51,
+      "away": 54,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-1950-31-36",
+      "date": "2027-02-18",
+      "time": "19:50",
+      "venue": "Parma Park Church of God",
+      "home": 31,
+      "away": 36,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-2015-13-18",
+      "date": "2027-02-18",
+      "time": "20:15",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 13,
+      "away": 18,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-2015-20-22",
+      "date": "2027-02-18",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 20,
+      "away": 22,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-2015-21-24",
+      "date": "2027-02-18",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 21,
+      "away": 24,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-2110-28-30",
+      "date": "2027-02-18",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 28,
+      "away": 30,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-2110-47-50",
+      "date": "2027-02-18",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 47,
+      "away": 50,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-2110-7-8",
+      "date": "2027-02-18",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 7,
+      "away": 8,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-2110-11-16",
+      "date": "2027-02-18",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 11,
+      "away": 16,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-2110-1-4",
+      "date": "2027-02-18",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 1,
+      "away": 4,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-2110-40-41",
+      "date": "2027-02-18",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 40,
+      "away": 41,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-2110-37-39",
+      "date": "2027-02-18",
+      "time": "21:10",
+      "venue": "Parma Park Church of God",
+      "home": 37,
+      "away": 39,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-2135-9-17",
+      "date": "2027-02-18",
+      "time": "21:35",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 9,
+      "away": 17,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-2135-10-15",
+      "date": "2027-02-18",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 10,
+      "away": 15,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-18-2135-25-26",
+      "date": "2027-02-18",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 25,
+      "away": 26,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-1830-27-33",
+      "date": "2027-02-25",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 27,
+      "away": 33,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-1830-51-52",
+      "date": "2027-02-25",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 51,
+      "away": 52,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-1830-19-26",
+      "date": "2027-02-25",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 19,
+      "away": 26,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-1830-22-23",
+      "date": "2027-02-25",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 22,
+      "away": 23,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-1830-30-35",
+      "date": "2027-02-25",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 30,
+      "away": 35,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-1830-46-47",
+      "date": "2027-02-25",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 46,
+      "away": 47,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-1830-42-44",
+      "date": "2027-02-25",
+      "time": "18:30",
+      "venue": "Parma Park Church of God",
+      "home": 42,
+      "away": 44,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-1950-41-43",
+      "date": "2027-02-25",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 41,
+      "away": 43,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-1950-53-54",
+      "date": "2027-02-25",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 53,
+      "away": 54,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-1950-5-8",
+      "date": "2027-02-25",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 5,
+      "away": 8,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-1950-16-18",
+      "date": "2027-02-25",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 16,
+      "away": 18,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-1950-29-31",
+      "date": "2027-02-25",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 29,
+      "away": 31,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-1950-48-50",
+      "date": "2027-02-25",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 48,
+      "away": 50,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-1950-38-39",
+      "date": "2027-02-25",
+      "time": "19:50",
+      "venue": "Parma Park Church of God",
+      "home": 38,
+      "away": 39,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-2015-24-25",
+      "date": "2027-02-25",
+      "time": "20:15",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 24,
+      "away": 25,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-2015-1-7",
+      "date": "2027-02-25",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 1,
+      "away": 7,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-2015-12-15",
+      "date": "2027-02-25",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 12,
+      "away": 15,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-2110-9-13",
+      "date": "2027-02-25",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 9,
+      "away": 13,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-2110-32-36",
+      "date": "2027-02-25",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 32,
+      "away": 36,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-2110-2-3",
+      "date": "2027-02-25",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 2,
+      "away": 3,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-2110-20-21",
+      "date": "2027-02-25",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 20,
+      "away": 21,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-2110-28-34",
+      "date": "2027-02-25",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 28,
+      "away": 34,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-2110-45-49",
+      "date": "2027-02-25",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 45,
+      "away": 49,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-2110-37-40",
+      "date": "2027-02-25",
+      "time": "21:10",
+      "venue": "Parma Park Church of God",
+      "home": 37,
+      "away": 40,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-2135-11-17",
+      "date": "2027-02-25",
+      "time": "21:35",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 11,
+      "away": 17,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-2135-4-6",
+      "date": "2027-02-25",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 4,
+      "away": 6,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-02-25-2135-10-14",
+      "date": "2027-02-25",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 10,
+      "away": 14,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-1830-40-41",
+      "date": "2027-03-04",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 40,
+      "away": 41,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-1830-45-47",
+      "date": "2027-03-04",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 45,
+      "away": 47,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-1830-1-3",
+      "date": "2027-03-04",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 1,
+      "away": 3,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-1830-4-8",
+      "date": "2027-03-04",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 4,
+      "away": 8,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-1830-11-15",
+      "date": "2027-03-04",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 11,
+      "away": 15,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-1830-29-32",
+      "date": "2027-03-04",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 29,
+      "away": 32,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-1830-42-43",
+      "date": "2027-03-04",
+      "time": "18:30",
+      "venue": "Parma Park Church of God",
+      "home": 42,
+      "away": 43,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-1950-33-36",
+      "date": "2027-03-04",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 33,
+      "away": 36,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-1950-46-50",
+      "date": "2027-03-04",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 46,
+      "away": 50,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-1950-6-7",
+      "date": "2027-03-04",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 6,
+      "away": 7,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-1950-23-26",
+      "date": "2027-03-04",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 23,
+      "away": 26,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-1950-22-25",
+      "date": "2027-03-04",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 22,
+      "away": 25,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-1950-38-44",
+      "date": "2027-03-04",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 38,
+      "away": 44,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-1950-34-35",
+      "date": "2027-03-04",
+      "time": "19:50",
+      "venue": "Parma Park Church of God",
+      "home": 34,
+      "away": 35,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-2015-16-17",
+      "date": "2027-03-04",
+      "time": "20:15",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 16,
+      "away": 17,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-2015-10-13",
+      "date": "2027-03-04",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 10,
+      "away": 13,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-2015-52-53",
+      "date": "2027-03-04",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 52,
+      "away": 53,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-2110-27-30",
+      "date": "2027-03-04",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 27,
+      "away": 30,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-2110-48-49",
+      "date": "2027-03-04",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 48,
+      "away": 49,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-2110-2-5",
+      "date": "2027-03-04",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 2,
+      "away": 5,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-2110-14-18",
+      "date": "2027-03-04",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 14,
+      "away": 18,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-2110-9-12",
+      "date": "2027-03-04",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 9,
+      "away": 12,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-2110-28-31",
+      "date": "2027-03-04",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 28,
+      "away": 31,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-2110-37-39",
+      "date": "2027-03-04",
+      "time": "21:10",
+      "venue": "Parma Park Church of God",
+      "home": 37,
+      "away": 39,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-2135-20-24",
+      "date": "2027-03-04",
+      "time": "21:35",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 20,
+      "away": 24,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-2135-19-21",
+      "date": "2027-03-04",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 19,
+      "away": 21,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-04-2135-51-54",
+      "date": "2027-03-04",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 51,
+      "away": 54,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-1830-28-35",
+      "date": "2027-03-11",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 28,
+      "away": 35,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-1830-49-50",
+      "date": "2027-03-11",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 49,
+      "away": 50,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-1830-2-8",
+      "date": "2027-03-11",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 2,
+      "away": 8,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-1830-5-7",
+      "date": "2027-03-11",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 5,
+      "away": 7,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-1830-11-18",
+      "date": "2027-03-11",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 11,
+      "away": 18,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-1830-40-44",
+      "date": "2027-03-11",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 40,
+      "away": 44,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-1830-39-42",
+      "date": "2027-03-11",
+      "time": "18:30",
+      "venue": "Parma Park Church of God",
+      "home": 39,
+      "away": 42,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-1950-38-43",
+      "date": "2027-03-11",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 38,
+      "away": 43,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-1950-47-48",
+      "date": "2027-03-11",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 47,
+      "away": 48,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-1950-1-6",
+      "date": "2027-03-11",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 1,
+      "away": 6,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-1950-21-23",
+      "date": "2027-03-11",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 21,
+      "away": 23,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-1950-22-24",
+      "date": "2027-03-11",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 22,
+      "away": 24,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-1950-29-30",
+      "date": "2027-03-11",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 29,
+      "away": 30,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-1950-34-36",
+      "date": "2027-03-11",
+      "time": "19:50",
+      "venue": "Parma Park Church of God",
+      "home": 34,
+      "away": 36,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-2015-12-17",
+      "date": "2027-03-11",
+      "time": "20:15",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 12,
+      "away": 17,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-2015-9-10",
+      "date": "2027-03-11",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 9,
+      "away": 10,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-2015-52-54",
+      "date": "2027-03-11",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 52,
+      "away": 54,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-2110-27-32",
+      "date": "2027-03-11",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 27,
+      "away": 32,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-2110-45-46",
+      "date": "2027-03-11",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 45,
+      "away": 46,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-2110-3-4",
+      "date": "2027-03-11",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 3,
+      "away": 4,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-2110-14-16",
+      "date": "2027-03-11",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 14,
+      "away": 16,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-2110-19-25",
+      "date": "2027-03-11",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 19,
+      "away": 25,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-2110-31-33",
+      "date": "2027-03-11",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 31,
+      "away": 33,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-2110-37-41",
+      "date": "2027-03-11",
+      "time": "21:10",
+      "venue": "Parma Park Church of God",
+      "home": 37,
+      "away": 41,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-2135-20-26",
+      "date": "2027-03-11",
+      "time": "21:35",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 20,
+      "away": 26,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-2135-13-15",
+      "date": "2027-03-11",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 13,
+      "away": 15,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-11-2135-51-53",
+      "date": "2027-03-11",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 51,
+      "away": 53,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-1830-39-43",
+      "date": "2027-03-18",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 39,
+      "away": 43,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-1830-48-50",
+      "date": "2027-03-18",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 48,
+      "away": 50,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-1830-1-8",
+      "date": "2027-03-18",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 1,
+      "away": 8,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-1830-21-22",
+      "date": "2027-03-18",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 21,
+      "away": 22,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-1830-41-42",
+      "date": "2027-03-18",
+      "time": "18:30",
+      "venue": "Parma Park Church of God",
+      "home": 41,
+      "away": 42,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-1950-45-49",
+      "date": "2027-03-18",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 45,
+      "away": 49,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-1950-51-54",
+      "date": "2027-03-18",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 51,
+      "away": 54,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-1950-2-7",
+      "date": "2027-03-18",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 2,
+      "away": 7,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-1950-12-16",
+      "date": "2027-03-18",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 12,
+      "away": 16,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-1950-38-40",
+      "date": "2027-03-18",
+      "time": "19:50",
+      "venue": "Parma Park Church of God",
+      "home": 38,
+      "away": 40,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-2015-15-17",
+      "date": "2027-03-18",
+      "time": "20:15",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 15,
+      "away": 17,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-2015-3-6",
+      "date": "2027-03-18",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 3,
+      "away": 6,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-2015-10-11",
+      "date": "2027-03-18",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 10,
+      "away": 11,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-2110-46-47",
+      "date": "2027-03-18",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 46,
+      "away": 47,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-2110-52-53",
+      "date": "2027-03-18",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 52,
+      "away": 53,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-2110-19-20",
+      "date": "2027-03-18",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 19,
+      "away": 20,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-2110-23-25",
+      "date": "2027-03-18",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 23,
+      "away": 25,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-2110-37-44",
+      "date": "2027-03-18",
+      "time": "21:10",
+      "venue": "Parma Park Church of God",
+      "home": 37,
+      "away": 44,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-2135-9-18",
+      "date": "2027-03-18",
+      "time": "21:35",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 9,
+      "away": 18,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-2135-4-5",
+      "date": "2027-03-18",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 4,
+      "away": 5,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-18-2135-13-14",
+      "date": "2027-03-18",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 13,
+      "away": 14,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-25-1830-3-7",
+      "date": "2027-03-25",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 3,
+      "away": 7,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-25-1830-6-8",
+      "date": "2027-03-25",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 6,
+      "away": 8,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-25-1830-28-32",
+      "date": "2027-03-25",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 28,
+      "away": 32,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-25-1830-53-54",
+      "date": "2027-03-25",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 53,
+      "away": 54,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-25-1830-40-42",
+      "date": "2027-03-25",
+      "time": "18:30",
+      "venue": "Parma Park Church of God",
+      "home": 40,
+      "away": 42,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-25-1950-1-5",
+      "date": "2027-03-25",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 1,
+      "away": 5,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-25-1950-30-34",
+      "date": "2027-03-25",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 30,
+      "away": 34,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-25-1950-39-41",
+      "date": "2027-03-25",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 39,
+      "away": 41,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-25-1950-51-52",
+      "date": "2027-03-25",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 51,
+      "away": 52,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-25-1950-43-44",
+      "date": "2027-03-25",
+      "time": "19:50",
+      "venue": "Parma Park Church of God",
+      "home": 43,
+      "away": 44,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-25-2110-2-4",
+      "date": "2027-03-25",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 2,
+      "away": 4,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-25-2110-27-36",
+      "date": "2027-03-25",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 27,
+      "away": 36,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-25-2110-29-33",
+      "date": "2027-03-25",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 29,
+      "away": 33,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-25-2110-31-35",
+      "date": "2027-03-25",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 31,
+      "away": 35,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-03-25-2110-37-38",
+      "date": "2027-03-25",
+      "time": "21:10",
+      "venue": "Parma Park Church of God",
+      "home": 37,
+      "away": 38,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-1830-45-46",
+      "date": "2027-04-01",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 45,
+      "away": 46,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-1830-49-50",
+      "date": "2027-04-01",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 49,
+      "away": 50,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-1830-1-7",
+      "date": "2027-04-01",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 1,
+      "away": 7,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-1830-11-14",
+      "date": "2027-04-01",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 11,
+      "away": 14,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-1830-20-25",
+      "date": "2027-04-01",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 20,
+      "away": 25,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-1830-29-35",
+      "date": "2027-04-01",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 29,
+      "away": 35,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-1830-39-44",
+      "date": "2027-04-01",
+      "time": "18:30",
+      "venue": "Parma Park Church of God",
+      "home": 39,
+      "away": 44,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-1900-9-15",
+      "date": "2027-04-01",
+      "time": "19:00",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 9,
+      "away": 15,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-1950-40-43",
+      "date": "2027-04-01",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 40,
+      "away": 43,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-1950-47-48",
+      "date": "2027-04-01",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 47,
+      "away": 48,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-1950-21-26",
+      "date": "2027-04-01",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 21,
+      "away": 26,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-1950-23-24",
+      "date": "2027-04-01",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 23,
+      "away": 24,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-1950-12-18",
+      "date": "2027-04-01",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 12,
+      "away": 18,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-1950-27-28",
+      "date": "2027-04-01",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 27,
+      "away": 28,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-1950-37-42",
+      "date": "2027-04-01",
+      "time": "19:50",
+      "venue": "Parma Park Church of God",
+      "home": 37,
+      "away": 42,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-2015-5-8",
+      "date": "2027-04-01",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 5,
+      "away": 8,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-2015-19-22",
+      "date": "2027-04-01",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 19,
+      "away": 22,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-2030-13-17",
+      "date": "2027-04-01",
+      "time": "20:30",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 13,
+      "away": 17,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-2110-31-32",
+      "date": "2027-04-01",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 31,
+      "away": 32,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-2110-33-34",
+      "date": "2027-04-01",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 33,
+      "away": 34,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-2110-4-6",
+      "date": "2027-04-01",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 4,
+      "away": 6,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-2110-24-26",
+      "date": "2027-04-01",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 24,
+      "away": 26,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-2110-30-36",
+      "date": "2027-04-01",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 30,
+      "away": 36,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-2110-38-41",
+      "date": "2027-04-01",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 38,
+      "away": 41,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-2110-51-53",
+      "date": "2027-04-01",
+      "time": "21:10",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 51,
+      "away": 53,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-2110-52-54",
+      "date": "2027-04-01",
+      "time": "21:10",
+      "venue": "Parma Park Church of God",
+      "home": 52,
+      "away": 54,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-2135-2-3",
+      "date": "2027-04-01",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 2,
+      "away": 3,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-01-2135-10-16",
+      "date": "2027-04-01",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 10,
+      "away": 16,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-1830-46-49",
+      "date": "2027-04-08",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 46,
+      "away": 49,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-1830-47-50",
+      "date": "2027-04-08",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 47,
+      "away": 50,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-1830-19-23",
+      "date": "2027-04-08",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 19,
+      "away": 23,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-1830-20-22",
+      "date": "2027-04-08",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 20,
+      "away": 22,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-1830-1-4",
+      "date": "2027-04-08",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 1,
+      "away": 4,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-1830-41-44",
+      "date": "2027-04-08",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 41,
+      "away": 44,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-1830-38-42",
+      "date": "2027-04-08",
+      "time": "18:30",
+      "venue": "Parma Park Church of God",
+      "home": 38,
+      "away": 42,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-1950-39-40",
+      "date": "2027-04-08",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 39,
+      "away": 40,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-1950-45-48",
+      "date": "2027-04-08",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 45,
+      "away": 48,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-1950-25-26",
+      "date": "2027-04-08",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 25,
+      "away": 26,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-1950-52-53",
+      "date": "2027-04-08",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 52,
+      "away": 53,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-1950-3-5",
+      "date": "2027-04-08",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 3,
+      "away": 5,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-1950-27-31",
+      "date": "2027-04-08",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 27,
+      "away": 31,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-1950-15-18",
+      "date": "2027-04-08",
+      "time": "19:50",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 15,
+      "away": 18,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-1950-30-33",
+      "date": "2027-04-08",
+      "time": "19:50",
+      "venue": "Parma Park Church of God",
+      "home": 30,
+      "away": 33,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-2015-11-12",
+      "date": "2027-04-08",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 11,
+      "away": 12,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-2015-21-24",
+      "date": "2027-04-08",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 21,
+      "away": 24,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-2110-32-34",
+      "date": "2027-04-08",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 32,
+      "away": 34,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-2110-35-36",
+      "date": "2027-04-08",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 35,
+      "away": 36,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-2110-13-16",
+      "date": "2027-04-08",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 13,
+      "away": 16,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-2110-51-54",
+      "date": "2027-04-08",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 51,
+      "away": 54,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-2110-2-6",
+      "date": "2027-04-08",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 2,
+      "away": 6,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-2110-28-29",
+      "date": "2027-04-08",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 28,
+      "away": 29,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-2110-9-14",
+      "date": "2027-04-08",
+      "time": "21:10",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 9,
+      "away": 14,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-2110-37-43",
+      "date": "2027-04-08",
+      "time": "21:10",
+      "venue": "Parma Park Church of God",
+      "home": 37,
+      "away": 43,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-2135-7-8",
+      "date": "2027-04-08",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 7,
+      "away": 8,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-08-2135-10-17",
+      "date": "2027-04-08",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 10,
+      "away": 17,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-1830-21-25",
+      "date": "2027-04-15",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 21,
+      "away": 25,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-1830-30-31",
+      "date": "2027-04-15",
+      "time": "18:30",
+      "venue": "Christ Church",
+      "home": 30,
+      "away": 31,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-1830-1-2",
+      "date": "2027-04-15",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 1,
+      "away": 2,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-1830-12-14",
+      "date": "2027-04-15",
+      "time": "18:30",
+      "venue": "Cross of Hope Church",
+      "home": 12,
+      "away": 14,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-1830-28-33",
+      "date": "2027-04-15",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 28,
+      "away": 33,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-1830-45-47",
+      "date": "2027-04-15",
+      "time": "18:30",
+      "venue": "Grace Church",
+      "home": 45,
+      "away": 47,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-1830-42-44",
+      "date": "2027-04-15",
+      "time": "18:30",
+      "venue": "Parma Park Church of God",
+      "home": 42,
+      "away": 44,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-1900-9-17",
+      "date": "2027-04-15",
+      "time": "19:00",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 9,
+      "away": 17,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-1950-22-26",
+      "date": "2027-04-15",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 22,
+      "away": 26,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-1950-41-43",
+      "date": "2027-04-15",
+      "time": "19:50",
+      "venue": "Christ Church",
+      "home": 41,
+      "away": 43,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-1950-4-7",
+      "date": "2027-04-15",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 4,
+      "away": 7,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-1950-20-23",
+      "date": "2027-04-15",
+      "time": "19:50",
+      "venue": "Cross of Hope Church",
+      "home": 20,
+      "away": 23,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-1950-29-36",
+      "date": "2027-04-15",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 29,
+      "away": 36,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-1950-46-50",
+      "date": "2027-04-15",
+      "time": "19:50",
+      "venue": "Grace Church",
+      "home": 46,
+      "away": 50,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-1950-27-34",
+      "date": "2027-04-15",
+      "time": "19:50",
+      "venue": "Parma Park Church of God",
+      "home": 27,
+      "away": 34,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-2015-10-15",
+      "date": "2027-04-15",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 10,
+      "away": 15,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-2015-51-53",
+      "date": "2027-04-15",
+      "time": "20:15",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 51,
+      "away": 53,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-2030-13-18",
+      "date": "2027-04-15",
+      "time": "20:30",
+      "venue": "North Olmsted Evangelical Friends Church",
+      "home": 13,
+      "away": 18,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-2110-11-16",
+      "date": "2027-04-15",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 11,
+      "away": 16,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-2110-32-35",
+      "date": "2027-04-15",
+      "time": "21:10",
+      "venue": "Christ Church",
+      "home": 32,
+      "away": 35,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-2110-3-8",
+      "date": "2027-04-15",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 3,
+      "away": 8,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-2110-5-6",
+      "date": "2027-04-15",
+      "time": "21:10",
+      "venue": "Cross of Hope Church",
+      "home": 5,
+      "away": 6,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-2110-38-39",
+      "date": "2027-04-15",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 38,
+      "away": 39,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-2110-48-49",
+      "date": "2027-04-15",
+      "time": "21:10",
+      "venue": "Grace Church",
+      "home": 48,
+      "away": 49,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-2110-37-40",
+      "date": "2027-04-15",
+      "time": "21:10",
+      "venue": "Parma Park Church of God",
+      "home": 37,
+      "away": 40,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-2135-19-24",
+      "date": "2027-04-15",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 19,
+      "away": 24,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    },
+    {
+      "id": "s27-2027-04-15-2135-52-54",
+      "date": "2027-04-15",
+      "time": "21:35",
+      "venue": "Royal Redeemer Lutheran Church",
+      "home": 52,
+      "away": 54,
+      "phase": "regular",
+      "status": "scheduled",
+      "games": []
+    }
+  ],
   "champions": {
     "2023": {
       "uBB": "Serves You Right",
@@ -6982,11 +11139,16 @@
       "gender": "M"
     },
     {
+      "name": "Julie Z.",
+      "division": "C+",
+      "gender": "F"
+    },
+    {
       "name": "Sue D.",
       "division": "C+/C",
       "gender": "F"
     }
   ],
-  "announcement": "test announcement",
+  "announcement": "Actual 2027 Schedule with Demo/Sample Data for Win/Loss for Week 1 and 2",
   "snapshots": []
 }

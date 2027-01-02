@@ -1,6 +1,6 @@
 # Volleyball 2027
 
-Season tracker for 54 teams across seven divisions, with equal presentation for every team. Version 0.1.52 is a standalone, responsive, dependency-free web application suitable for shared hosting or GitHub Pages.
+Season tracker for 54 teams across seven divisions, with equal presentation for every team. Version 0.1.55 is a standalone, responsive, dependency-free web application suitable for shared hosting or GitHub Pages.
 
 ## Dashboard column guide
 
@@ -84,7 +84,7 @@ The Data page is a local editing utility, not an authenticated multi-user admin 
 
 ## Rules and source limitations
 
-- Season starts January 7, 2027. Thursdays 6:30, 7:50 or 9:10 PM; last two weeks of April season reserved for semifinals/finals (exact dates pending). The dashboard shows "Season starts Jan 7" through January 7, then "Next game" with the coming Thursday and a countdown, and "Season complete" after April. It assumes a game every Thursday and does not read the schedule, so skipped weeks are not reflected.
+- Season starts January 7, 2027. Thursdays 6:30, 7:50 or 9:10 PM, 80 minutes each (two sites use 7:00, 8:15, 8:30 or 9:35 PM); some teams play double-headers; last two weeks of April season reserved for semifinals/finals (exact dates pending). The dashboard shows "Season starts Jan 7" through January 7, then "Next game" with the coming Thursday and a countdown, and "Season complete" after April. It assumes a game every Thursday and does not read the schedule, so skipped weeks are not reflected.
 - Four games/night against the same team; official ranking by individual-game winning percentage, not nightly record. Equal percentages share displayed rank; official tiebreakers pending.
 - Bye weeks need no match. Postponed matches remain pending; canceled matches are excluded.
 - Top half of divisions qualify (27 spots). Best-of-five single-elimination playoff series. Bracket/seeding rules pending, so championship probabilities are **not** fabricated.
